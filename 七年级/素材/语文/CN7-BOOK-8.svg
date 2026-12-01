@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a">
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle">读书报告五部分 · 两类书的读法</text>
+<g font-size="15" font-weight="bold">
+<rect x="20" y="46" width="300" height="40" rx="6" fill="#d9e9f8"/><text x="32" y="71">1 书目信息</text>
+<rect x="20" y="92" width="300" height="40" rx="6" fill="#d9e9f8"/><text x="32" y="117">2 关键情节</text>
+<rect x="20" y="138" width="300" height="40" rx="6" fill="#d8eddf"/><text x="32" y="163">3 人物分析</text>
+<rect x="20" y="184" width="300" height="40" rx="6" fill="#f6d7a7"/><text x="32" y="209">4 感受</text>
+<rect x="20" y="230" width="300" height="40" rx="6" fill="#e5dcf2"/><text x="32" y="255">5 疑问</text>
+</g>
+<g font-size="13" fill="#3976ae">
+<text x="140" y="71">书名·作者·版本·范围</text>
+<text x="140" y="117">事件卡概括一两句</text>
+<text x="140" y="163">证据 → 解释 → 评价</text>
+<text x="140" y="209">联系自己，说具体</text>
+<text x="140" y="255">问“为什么”“如果”</text>
+</g>
+<text x="170" y="298" font-size="14" text-anchor="middle" fill="#c0392b">情节少写，分析多写</text>
+<rect x="340" y="46" width="360" height="118" rx="8" fill="#ffffff" stroke="#9fbad3"/>
+<text x="356" y="70" font-size="15" font-weight="bold">长篇小说（如《西游记》）</text>
+<g font-size="13" text-anchor="middle">
+<rect x="356" y="82" width="86" height="34" rx="6" fill="#d9e9f8"/><text x="399" y="104">第27回</text>
+<rect x="472" y="82" width="86" height="34" rx="6" fill="#d9e9f8"/><text x="515" y="104">第28回</text>
+<rect x="588" y="82" width="86" height="34" rx="6" fill="#d9e9f8"/><text x="631" y="104">第29回</text>
+</g>
+<g stroke="#3976ae" stroke-width="2"><path d="M444 99h22"/><path d="M560 99h22"/></g><g fill="#3976ae"><path d="M464 94l7 5-7 5z"/><path d="M580 94l7 5-7 5z"/></g>
+<text x="356" y="146" font-size="13" fill="#3976ae">章回前后相连 → 事件卡、情节线</text>
+<rect x="340" y="176" width="360" height="128" rx="8" fill="#ffffff" stroke="#9fbad3"/>
+<text x="356" y="200" font-size="15" font-weight="bold">回忆性散文集（如《朝花夕拾》）</text>
+<g font-size="13" text-anchor="middle">
+<rect x="356" y="212" width="96" height="34" rx="6" fill="#d8eddf"/><text x="404" y="234">《五猖会》</text>
+<rect x="468" y="212" width="96" height="34" rx="6" fill="#d8eddf"/><text x="516" y="234">《无常》</text>
+<rect x="580" y="212" width="96" height="34" rx="6" fill="#d8eddf"/><text x="628" y="234">《琐记》</text>
+</g>
+<text x="356" y="272" font-size="13" fill="#2e7d4f">每篇独立 → 一篇一张篇目卡</text>
+<text x="356" y="292" font-size="13" fill="#2e7d4f">留意童年的“我”与写作时的“我”</text>
+</g></svg>

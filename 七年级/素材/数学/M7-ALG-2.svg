@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3976ae"/></marker><marker id="rr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">单项式的“零件”与多项式的“项”</text>
+<rect x="20" y="46" width="320" height="200" rx="10" fill="#ffffff" stroke="#9fbad3"/><text x="180" y="70" font-size="16" font-weight="bold" fill="#3976ae">单项式 −5ab²</text>
+<text x="105" y="150" font-size="44" fill="#c0392b">−5</text><text x="175" y="150" font-size="44">a</text><text x="210" y="150" font-size="44">b</text><text x="231" y="124" font-size="24">2</text>
+<text x="175" y="98" font-size="14" fill="#2e7d4f">指数 1</text><text x="248" y="98" font-size="14" fill="#2e7d4f">指数 2</text>
+<path d="M80 165H130M80 165V158M130 165V158" stroke="#c0392b" stroke-width="2" fill="none"/><text x="105" y="186" font-size="14" fill="#c0392b">系数 −5</text><text x="105" y="204" font-size="14" fill="#c0392b">（连同符号）</text>
+<path d="M160 165H250M160 165V158M250 165V158" stroke="#3976ae" stroke-width="2" fill="none"/><text x="205" y="186" font-size="14" fill="#3976ae">字母部分</text>
+<text x="180" y="234" font-size="15" font-weight="bold">次数 = 1 + 2 = 3（指数相加）</text>
+<rect x="360" y="46" width="340" height="200" rx="10" fill="#ffffff" stroke="#9fbad3"/><text x="530" y="70" font-size="16" font-weight="bold" fill="#3976ae">多项式 2x² − x + 4</text>
+<rect x="378" y="88" width="94" height="44" rx="6" fill="#d9e9f8"/><text x="425" y="117" font-size="20">2x²</text>
+<rect x="483" y="88" width="94" height="44" rx="6" fill="#d8eddf"/><text x="530" y="117" font-size="20">−x</text>
+<rect x="588" y="88" width="94" height="44" rx="6" fill="#f6d7a7"/><text x="635" y="117" font-size="20">+4</text>
+<text x="425" y="156" font-size="14">二次项</text><text x="425" y="176" font-size="14">系数 2</text>
+<text x="530" y="156" font-size="14">一次项</text><text x="530" y="176" font-size="14">系数 −1</text>
+<text x="635" y="156" font-size="14">常数项</text><text x="635" y="176" font-size="14">4（次数 0）</text>
+<text x="530" y="208" font-size="15">最高次项 2x² 的次数是 2</text><text x="530" y="232" font-size="15" font-weight="bold">→ 二次三项式</text>
+<text x="360" y="276" font-size="15">每一项都带着前面的符号；常数也是单项式；1/x 分母含字母，不是整式。</text></g></svg>

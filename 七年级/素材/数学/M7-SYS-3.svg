@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><rect width="720" height="330" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="30" font-size="18" font-weight="bold">解二元一次方程组的总路线</text>
+<rect x="220" y="44" width="280" height="56" rx="8" fill="#e5dcf2" stroke="#9fbad3"/>
+<text x="360" y="66" font-size="15" font-weight="bold">方程组（两个未知数）</text>
+<text x="360" y="90" font-size="15">① x + y = 9　　② x − y = 3</text>
+<rect x="30" y="128" width="300" height="62" rx="8" fill="#d9e9f8" stroke="#9fbad3"/>
+<text x="180" y="152" font-size="16" font-weight="bold" fill="#3976ae">代入消元</text>
+<text x="180" y="178" font-size="15">由①：x = 9 − y，代入②</text>
+<rect x="390" y="128" width="300" height="62" rx="8" fill="#d8eddf" stroke="#9fbad3"/>
+<text x="540" y="152" font-size="16" font-weight="bold" fill="#2e7d4f">加减消元</text>
+<text x="540" y="178" font-size="15">① + ②：y 被抵消</text>
+<rect x="45" y="214" width="270" height="40" rx="8" fill="#ffffff" stroke="#9fbad3"/>
+<text x="180" y="240" font-size="15">(9 − y) − y = 3 → y = 3</text>
+<rect x="405" y="214" width="270" height="40" rx="8" fill="#ffffff" stroke="#9fbad3"/>
+<text x="540" y="240" font-size="15">2x = 12 → x = 6</text>
+<text x="360" y="240" font-size="14" fill="#3976ae">一元一次</text>
+<rect x="120" y="272" width="480" height="44" rx="22" fill="#f6d7a7" stroke="#9fbad3"/>
+<text x="360" y="300" font-size="15">回代求另一个：x = 6，y = 3；代回①②都成立，才算解完</text>
+</g>
+<g stroke="#3976ae" stroke-width="2" fill="none"><path d="M300 100L200 124M420 100L520 124M180 190V208M540 190V208M180 254L250 268M540 254L470 268"/></g>
+<g fill="#3976ae"><path d="M204 123l-11 3 8 7zM516 123l11 3-8 7zM180 212l-5-9h10zM540 212l-5-9h10zM254 270l-10-1 4-8zM466 270l10-1-4-8z"/></g>
+</svg>

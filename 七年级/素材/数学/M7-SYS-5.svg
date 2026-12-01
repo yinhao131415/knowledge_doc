@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310"><rect width="720" height="310" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="30" font-size="18" font-weight="bold">代入消元：用一个式子替换一个字母</text>
+<text x="360" y="56" font-size="15">例：① x + y = 9　② x − y = 3</text>
+<g stroke="#9fbad3"><rect x="20" y="70" width="155" height="104" rx="8" fill="#d9e9f8"/><rect x="195" y="70" width="155" height="104" rx="8" fill="#e7efdc"/><rect x="370" y="70" width="155" height="104" rx="8" fill="#d8eddf"/><rect x="545" y="70" width="155" height="104" rx="8" fill="#f6d7a7"/></g>
+<g font-size="16" font-weight="bold"><text x="97" y="96">① 变形</text><text x="272" y="96">② 代入</text><text x="447" y="96">③ 求解</text><text x="622" y="96">④ 回代检验</text></g>
+<g font-size="15"><text x="97" y="126">由①得</text><text x="97" y="152">x = 9 − y</text>
+<text x="272" y="126">(9 − y) − y = 3</text><text x="272" y="152" font-size="14" fill="#c0392b">整体代入，带括号</text>
+<text x="447" y="126">9 − 2y = 3</text><text x="447" y="152">y = 3</text>
+<text x="622" y="126">x = 9 − 3 = 6</text><text x="622" y="152" font-size="14">①②都成立</text></g>
+<g fill="#3976ae"><path d="M177 122l12 0-4-5M189 122l-4 5" stroke="#3976ae" stroke-width="2" fill="none"/><path d="M352 122l12 0-4-5M364 122l-4 5" stroke="#3976ae" stroke-width="2" fill="none"/><path d="M527 122l12 0-4-5M539 122l-4 5" stroke="#3976ae" stroke-width="2" fill="none"/></g>
+<g stroke="#9fbad3"><rect x="20" y="194" width="332" height="100" rx="8" fill="#f9dedc"/><rect x="368" y="194" width="332" height="100" rx="8" fill="#d8eddf"/></g>
+<text x="186" y="220" font-size="16" font-weight="bold" fill="#c0392b">错：代回自己</text>
+<text x="186" y="246" font-size="15">把 x = 9 − y 代回①：</text>
+<text x="186" y="272" font-size="15">(9 − y) + y = 9，即 9 = 9，求不出</text>
+<text x="534" y="220" font-size="16" font-weight="bold" fill="#2e7d4f">对：代入另一个方程，加括号</text>
+<text x="534" y="246" font-size="15">2x − 3y = 1 中代入 y = x − 1：</text>
+<text x="534" y="272" font-size="15">2x − 3(x − 1) = 1，−3 乘到每一项</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310"><rect width="720" height="310" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a">
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle">阅读记录卡 · 原著与改编</text>
+<rect x="20" y="46" width="330" height="214" rx="10" fill="#ffffff" stroke="#9fbad3"/>
+<rect x="20" y="46" width="330" height="34" rx="10" fill="#d9e9f8"/><text x="185" y="69" font-size="16" font-weight="bold" text-anchor="middle">阅读记录卡（示例）</text>
+<g font-size="14">
+<text x="34" y="106"><tspan font-weight="bold" fill="#3976ae">书名</tspan>　《西游记》</text>
+<text x="34" y="134"><tspan font-weight="bold" fill="#3976ae">作者</tspan>　吴承恩</text>
+<text x="34" y="162"><tspan font-weight="bold" fill="#3976ae">版本</tspan>　照手中书的版权页填写</text>
+<text x="34" y="190"><tspan font-weight="bold" fill="#3976ae">范围</tspan>　第二十七回，页码待查</text>
+<text x="34" y="218"><tspan font-weight="bold" fill="#3976ae">回目</tspan>　尸魔三戏唐三藏　圣僧恨逐美猴王</text>
+<text x="34" y="246"><tspan font-weight="bold" fill="#3976ae">一句话</tspan>　悟空三次打妖，被唐僧逐走</text>
+</g>
+<g font-size="14" text-anchor="middle">
+<rect x="370" y="46" width="70" height="36" fill="#e5dcf2" stroke="#9fbad3"/>
+<rect x="440" y="46" width="130" height="36" fill="#d8eddf" stroke="#9fbad3"/><text x="505" y="69" font-weight="bold" fill="#2e7d4f">原著</text>
+<rect x="570" y="46" width="130" height="36" fill="#f9dedc" stroke="#9fbad3"/><text x="635" y="69" font-weight="bold" fill="#c0392b">影视改编</text>
+<rect x="370" y="82" width="70" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="405" y="107">单位</text>
+<rect x="440" y="82" width="130" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="505" y="107">第几回 / 篇目</text>
+<rect x="570" y="82" width="130" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="635" y="107">第几集</text>
+<rect x="370" y="122" width="70" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="405" y="147">创作者</text>
+<rect x="440" y="122" width="130" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="505" y="147">原书作者</text>
+<rect x="570" y="122" width="130" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="635" y="147" font-size="13">编剧、导演、演员</text>
+<rect x="370" y="162" width="70" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="405" y="187">情节</text>
+<rect x="440" y="162" width="130" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="505" y="187">以原文为准</text>
+<rect x="570" y="162" width="130" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="635" y="187">可能删改、新增</text>
+<rect x="370" y="202" width="70" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="405" y="227">答题</text>
+<rect x="440" y="202" width="130" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="505" y="227" fill="#2e7d4f">✓ 依据</text>
+<rect x="570" y="202" width="130" height="40" fill="#ffffff" stroke="#9fbad3"/><text x="635" y="227" fill="#c0392b">✗ 不能作依据</text>
+</g>
+<text x="360" y="292" font-size="15" text-anchor="middle" fill="#c0392b">记不清页码就写“待查”，回书核对后补上，绝不编造</text>
+</g></svg>

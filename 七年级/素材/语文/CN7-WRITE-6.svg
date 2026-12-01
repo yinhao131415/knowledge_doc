@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a">
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle">五种细节描写：把“我很着急”写出来</text>
+<rect x="20" y="100" width="130" height="120" rx="8" fill="#f9dedc"/><text x="85" y="140" font-size="15" text-anchor="middle" fill="#c0392b">告诉读者：</text><text x="85" y="172" font-size="18" font-weight="bold" text-anchor="middle" fill="#c0392b">我很着急</text><text x="85" y="200" font-size="13" text-anchor="middle" fill="#c0392b">（读者感受不到）</text>
+<g stroke="#3976ae" stroke-width="1.5" fill="none"><path d="M150 160L180 66"/><path d="M150 160L180 114"/><path d="M150 160L180 162"/><path d="M150 160L180 210"/><path d="M150 160L180 258"/></g>
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<rect x="180" y="46" width="70" height="40" rx="6" fill="#d9e9f8"/><text x="215" y="71">动作</text>
+<rect x="180" y="94" width="70" height="40" rx="6" fill="#d8eddf"/><text x="215" y="119">语言</text>
+<rect x="180" y="142" width="70" height="40" rx="6" fill="#f6d7a7"/><text x="215" y="167">神态</text>
+<rect x="180" y="190" width="70" height="40" rx="6" fill="#e5dcf2"/><text x="215" y="215">心理</text>
+<rect x="180" y="238" width="70" height="40" rx="6" fill="#e7efdc"/><text x="215" y="263">环境</text>
+</g>
+<g font-size="15">
+<rect x="258" y="46" width="442" height="40" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="270" y="71">我把书包翻了个底朝天，又一本本塞回去</text>
+<rect x="258" y="94" width="442" height="40" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="270" y="119">“谁看见我的准考证了？”我声音都变了</text>
+<rect x="258" y="142" width="442" height="40" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="270" y="167">我的额头冒出一层细汗，嘴唇发白</text>
+<rect x="258" y="190" width="442" height="40" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="270" y="215">完了，进不了考场怎么办？</text>
+<rect x="258" y="238" width="442" height="40" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="270" y="263">墙上的钟“嗒、嗒”地走，响得刺耳</text>
+</g>
+<text x="360" y="304" font-size="15" text-anchor="middle" fill="#2e7d4f">展示给读者：全段不出现“着急”二字，读者自己看得出来</text>
+</g></svg>

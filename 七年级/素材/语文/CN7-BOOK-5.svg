@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="28" font-size="18" font-weight="bold">从事件卡到情节线（第二十七回至第三十一回）</text>
+<text x="30" y="56" font-size="14" font-weight="bold" fill="#3976ae" text-anchor="start">事件卡：三打白骨精</text>
+<rect x="30" y="64" width="165" height="30" fill="#d9e9f8" stroke="#9fbad3"/><text x="112.5" y="84" font-size="14" font-weight="bold">谁</text>
+<rect x="195" y="64" width="165" height="30" fill="#d9e9f8" stroke="#9fbad3"/><text x="277.5" y="84" font-size="14" font-weight="bold">遇到什么</text>
+<rect x="360" y="64" width="165" height="30" fill="#d9e9f8" stroke="#9fbad3"/><text x="442.5" y="84" font-size="14" font-weight="bold">做了什么</text>
+<rect x="525" y="64" width="165" height="30" fill="#d9e9f8" stroke="#9fbad3"/><text x="607.5" y="84" font-size="14" font-weight="bold">结果怎样</text>
+<g font-size="13">
+<rect x="30" y="94" width="165" height="58" fill="#ffffff" stroke="#9fbad3"/><text x="112.5" y="118">唐僧师徒</text><text x="112.5" y="139">白骨精</text>
+<rect x="195" y="94" width="165" height="58" fill="#ffffff" stroke="#9fbad3"/><text x="277.5" y="118">白骨精想吃唐僧肉</text><text x="277.5" y="139">三次变化成人接近</text>
+<rect x="360" y="94" width="165" height="58" fill="#ffffff" stroke="#9fbad3"/><text x="442.5" y="118">悟空三次识破打妖</text><text x="442.5" y="139">八戒挑拨，唐僧念咒</text>
+<rect x="525" y="94" width="165" height="58" fill="#f6d7a7" stroke="#9fbad3"/><text x="607.5" y="118">唐僧写下贬书</text><text x="607.5" y="139">逐走悟空</text>
+</g>
+<path d="M607 154V166H100V190" stroke="#3976ae" stroke-width="2" fill="none" stroke-dasharray="5 4"/><path d="M94 186l6 9 6-9z" fill="#3976ae"/>
+<text x="360" y="186" font-size="13" fill="#3976ae">一张卡的“结果”= 情节线上的一个节点</text>
+<g font-size="13">
+<rect x="30" y="198" width="140" height="60" rx="8" fill="#f6d7a7"/><text x="100" y="222" font-weight="bold">第27回 起因</text><text x="100" y="244">悟空被逐</text>
+<rect x="205" y="198" width="140" height="60" rx="8" fill="#f9dedc"/><text x="275" y="222" font-weight="bold">第28–30回 后果</text><text x="275" y="244">唐僧被变成老虎</text>
+<rect x="380" y="198" width="140" height="60" rx="8" fill="#e5dcf2"/><text x="450" y="222" font-weight="bold">第31回 转折</text><text x="450" y="244">八戒激将请悟空</text>
+<rect x="555" y="198" width="140" height="60" rx="8" fill="#d8eddf"/><text x="625" y="222" font-weight="bold">第31回 结果</text><text x="625" y="244">悟空救师，和好</text>
+</g>
+<g stroke="#3976ae" stroke-width="2"><path d="M172 228h28"/><path d="M347 228h28"/><path d="M522 228h28"/></g>
+<g fill="#3976ae"><path d="M198 223l7 5-7 5z"/><path d="M373 223l7 5-7 5z"/><path d="M548 223l7 5-7 5z"/></g>
+<g font-size="12" fill="#3976ae"><text x="187" y="217">所以</text><text x="362" y="217">于是</text><text x="537" y="217">最终</text></g>
+<text x="360" y="292" font-size="15" fill="#c0392b">删掉“悟空被逐”，后面的情节都无法发生 → 它是关键节点</text>
+</g></svg>

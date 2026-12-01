@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="30" font-size="18" font-weight="bold">读一本名著：从原著到读书报告</text>
+<rect x="20" y="56" width="100" height="70" rx="8" fill="#f6d7a7"/><text x="70" y="85" font-size="15" font-weight="bold">读原著</text><text x="70" y="108" font-size="13">记版本章回</text>
+<rect x="135" y="56" width="100" height="70" rx="8" fill="#d9e9f8"/><text x="185" y="85" font-size="15" font-weight="bold">事件卡</text><text x="185" y="108" font-size="13">谁·遇·做·果</text>
+<rect x="250" y="56" width="100" height="70" rx="8" fill="#d9e9f8"/><text x="300" y="85" font-size="15" font-weight="bold">情节线</text><text x="300" y="108" font-size="13">卡与卡连因果</text>
+<rect x="365" y="56" width="100" height="70" rx="8" fill="#d8eddf"/><text x="415" y="85" font-size="15" font-weight="bold">人物卡</text><text x="415" y="108" font-size="12">证据·解释·评价</text>
+<rect x="480" y="56" width="100" height="70" rx="8" fill="#d8eddf"/><text x="530" y="85" font-size="15" font-weight="bold">关系图</text><text x="530" y="108" font-size="12">关系·冲突·变化</text>
+<rect x="595" y="56" width="105" height="70" rx="8" fill="#e5dcf2"/><text x="647.5" y="85" font-size="15" font-weight="bold">读书报告</text><text x="647.5" y="108" font-size="13">五部分成文</text>
+<g stroke="#3976ae" stroke-width="2"><path d="M121 91h10"/><path d="M236 91h10"/><path d="M351 91h10"/><path d="M466 91h10"/><path d="M581 91h10"/></g>
+<g fill="#3976ae"><path d="M129 87l5 4-5 4z"/><path d="M244 87l5 4-5 4z"/><path d="M359 87l5 4-5 4z"/><path d="M474 87l5 4-5 4z"/><path d="M589 87l5 4-5 4z"/></g>
+<path d="M20 136v8h330v-8" stroke="#3976ae" stroke-width="2" fill="none"/><text x="185" y="162" font-size="14" fill="#3976ae">梳理“事”</text>
+<path d="M365 136v8h215v-8" stroke="#2e7d4f" stroke-width="2" fill="none"/><text x="472" y="162" font-size="14" fill="#2e7d4f">分析“人”</text>
+<path d="M595 136v8h105v-8" stroke="#6a4c93" stroke-width="2" fill="none"/><text x="647.5" y="162" font-size="14" fill="#6a4c93">写成“文”</text>
+<g stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 4"><path d="M185 170v38"/><path d="M300 170v38"/><path d="M415 170v38"/><path d="M530 170v38"/><path d="M647 170v38"/></g>
+<rect x="60" y="210" width="600" height="46" rx="8" fill="#f9dedc"/><text x="360" y="239" font-size="16" font-weight="bold" fill="#c0392b">拿不准？回到原著核对（不凭影视、不凭记忆、不编页码）</text>
+<text x="360" y="284" font-size="14">每一步都留下可以核对的记录：章回、页码、原文细节</text>
+</g></svg>

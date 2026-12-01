@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">先化简再求值：答案相同，计算少很多</text>
+<text x="360" y="60" font-size="16">2(a²b + ab²) − 3(a²b − 1) − 2ab² − 2，其中 a = −2，b = 3</text>
+<rect x="20" y="76" width="330" height="190" rx="10" fill="#f6d7a7"/><text x="185" y="102" font-size="16" font-weight="bold">路线一：直接代入</text>
+<g font-size="15"><text x="185" y="130">a²b = (−2)²×3 = 12</text><text x="185" y="154">ab² = (−2)×3² = −18</text><text x="185" y="178">原式 = 2(12 − 18) − 3(12 − 1)</text><text x="185" y="202">− 2×(−18) − 2</text><text x="185" y="226">= −12 − 33 + 36 − 2</text><text x="185" y="252" font-weight="bold">= −11（步骤多，易错）</text></g>
+<rect x="370" y="76" width="330" height="190" rx="10" fill="#d8eddf"/><text x="535" y="102" font-size="16" font-weight="bold">路线二：先化简</text>
+<g font-size="15"><text x="535" y="130">去括号：2a²b + 2ab² − 3a²b + 3</text><text x="535" y="154">− 2ab² − 2</text><text x="535" y="178">合并：= −a²b + 1</text><text x="535" y="202">代入：−(−2)²×3 + 1</text><text x="535" y="226">= −12 + 1</text><text x="535" y="252" font-weight="bold" fill="#2e7d4f">= −11（只代入一次）</text></g>
+<text x="360" y="298" font-size="16"><tspan fill="#c0392b" font-weight="bold">代入负数要加括号：</tspan>(−2)² = 4，而 −2² = −4</text></g></svg>

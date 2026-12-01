@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="32" font-size="18" font-weight="bold">平方与立方：符号怎么变</text>
+<g stroke="#9fbad3"><rect x="20" y="48" width="120" height="40" fill="#e7efdc"/><rect x="20" y="88" width="120" height="40" fill="#d9e9f8"/><rect x="20" y="128" width="120" height="40" fill="#d8eddf"/>
+<rect x="140" y="48" width="560" height="40" fill="#ffffff"/><rect x="140" y="88" width="560" height="40" fill="#ffffff"/><rect x="140" y="128" width="560" height="40" fill="#ffffff"/>
+<path d="M220 48V168M300 48V168M380 48V168M460 48V168M540 48V168M620 48V168"/></g>
+<g font-size="17" font-weight="bold"><text x="80" y="74">x</text><text x="80" y="114">x²</text><text x="80" y="154">x³</text></g>
+<g font-size="17"><text x="180" y="74">−3</text><text x="260" y="74">−2</text><text x="340" y="74">−1</text><text x="420" y="74">0</text><text x="500" y="74">1</text><text x="580" y="74">2</text><text x="660" y="74">3</text>
+<g fill="#3976ae"><text x="180" y="114">9</text><text x="260" y="114">4</text><text x="340" y="114">1</text><text x="420" y="114">0</text><text x="500" y="114">1</text><text x="580" y="114">4</text><text x="660" y="114">9</text></g>
+<g fill="#c0392b"><text x="180" y="154">−27</text><text x="260" y="154">−8</text><text x="340" y="154">−1</text></g><text x="420" y="154">0</text>
+<g fill="#2e7d4f"><text x="500" y="154">1</text><text x="580" y="154">8</text><text x="660" y="154">27</text></g></g>
+<g stroke="#9fbad3"><rect x="20" y="190" width="332" height="92" rx="8" fill="#d9e9f8"/><rect x="368" y="190" width="332" height="92" rx="8" fill="#d8eddf"/></g>
+<text x="186" y="216" font-size="16" font-weight="bold" fill="#3976ae">平方：左右对称，没有负数</text>
+<text x="186" y="242" font-size="15">9 由 3 和 −3 得到 → 两个平方根</text>
+<text x="186" y="266" font-size="15">负数不会出现 → 负数无平方根</text>
+<text x="534" y="216" font-size="16" font-weight="bold" fill="#2e7d4f">立方：保留原来的符号</text>
+<text x="534" y="242" font-size="15">−8 只由 −2 得到 → 立方根唯一</text>
+<text x="534" y="266" font-size="15">∛(−a) = −∛a</text>
+</g></svg>

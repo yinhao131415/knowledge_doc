@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a">
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle">评价唐僧：证据 → 解释 → 评价</text>
+<rect x="20" y="44" width="210" height="160" rx="8" fill="#d9e9f8"/>
+<text x="125" y="68" font-size="16" font-weight="bold" text-anchor="middle">① 证据（第27回）</text>
+<g font-size="14"><text x="34" y="96">白骨精三次变成人，</text><text x="34" y="120">唐僧都信以为真；</text><text x="34" y="144">听了八戒的话，</text><text x="34" y="168">念咒、写贬书，</text><text x="34" y="192">逐走悟空。</text></g>
+<rect x="255" y="44" width="210" height="160" rx="8" fill="#d8eddf"/>
+<text x="360" y="68" font-size="16" font-weight="bold" text-anchor="middle">② 解释</text>
+<g font-size="14"><text x="269" y="96">只看外表，</text><text x="269" y="120">不信悟空的判断；</text><text x="269" y="144">一心不愿伤害“人”，</text><text x="269" y="168">所以格外反感</text><text x="269" y="192">“打死人”。</text></g>
+<rect x="490" y="44" width="210" height="160" rx="8" fill="#f6d7a7"/>
+<text x="595" y="68" font-size="16" font-weight="bold" text-anchor="middle">③ 评价</text>
+<g font-size="14"><text x="504" y="96">心地慈悲，</text><text x="504" y="120">但不辨真假、</text><text x="504" y="144">容易听信谗言。</text><text x="504" y="176" fill="#c0392b" font-size="13">一个情节只证明一面，</text><text x="504" y="194" fill="#c0392b" font-size="13">还要看更多情节</text></g>
+<g stroke="#3976ae" stroke-width="2"><path d="M232 124h18"/><path d="M467 124h18"/></g><g fill="#3976ae"><path d="M246 119l7 5-7 5z"/><path d="M481 119l7 5-7 5z"/></g>
+<rect x="20" y="220" width="330" height="62" rx="8" fill="#f9dedc"/>
+<text x="34" y="245" font-size="14" fill="#c0392b">✗ 唐僧是坏人，因为他赶走了悟空</text><text x="34" y="268" font-size="13">只凭一个情节，下绝对结论</text>
+<rect x="370" y="220" width="330" height="62" rx="8" fill="#d8eddf"/>
+<text x="384" y="245" font-size="14" fill="#2e7d4f">✓ 既慈悲、意志坚定，又不辨真假</text><text x="384" y="268" font-size="13">多个情节，用“既……又……”说多面</text>
+</g></svg>

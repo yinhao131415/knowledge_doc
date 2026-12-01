@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"><rect width="720" height="340" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a">
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle">两个方程的公共解 = 两条直线的交点</text>
+<g stroke="#d4e0ec" stroke-width="1">
+<path d="M74 60V300M98 60V300M122 60V300M146 60V300M170 60V300M194 60V300M218 60V300M242 60V300M266 60V300M290 60V300M314 60V300"/>
+<path d="M50 276H322M50 252H322M50 228H322M50 204H322M50 180H322M50 156H322M50 132H322M50 108H322M50 84H322M50 60H322"/></g>
+<g stroke="#20354a" stroke-width="2"><line x1="50" y1="300" x2="330" y2="300"/><line x1="50" y1="300" x2="50" y2="48"/></g>
+<path d="M334 300l-9-4v8zM50 44l-4 9h8z"/>
+<g font-size="12" text-anchor="middle"><text x="98" y="316">2</text><text x="146" y="316">4</text><text x="194" y="316">6</text><text x="242" y="316">8</text><text x="290" y="316">10</text><text x="44" y="316">0</text><text x="336" y="316">x</text>
+<text x="40" y="256">2</text><text x="40" y="208">4</text><text x="40" y="160">6</text><text x="40" y="112">8</text><text x="38" y="64">10</text><text x="62" y="48">y</text></g>
+<line x1="50" y1="60" x2="170" y2="300" stroke="#3976ae" stroke-width="2.5"/>
+<line x1="50" y1="168" x2="314" y2="300" stroke="#2e7d4f" stroke-width="2.5"/>
+<g fill="#3976ae"><circle cx="50" cy="60" r="3.5"/><circle cx="74" cy="108" r="3.5"/><circle cx="98" cy="156" r="3.5"/><circle cx="146" cy="252" r="3.5"/><circle cx="170" cy="300" r="3.5"/></g>
+<g fill="#2e7d4f"><circle cx="74" cy="180" r="3.5"/><circle cx="170" cy="228" r="3.5"/><circle cx="218" cy="252" r="3.5"/><circle cx="266" cy="276" r="3.5"/><circle cx="314" cy="300" r="3.5"/></g>
+<circle cx="122" cy="204" r="7" fill="#c0392b"/>
+<text x="130" y="190" font-size="15" fill="#c0392b" font-weight="bold">(3, 4)</text>
+<text x="80" y="82" font-size="14" fill="#3976ae">2x + y = 10</text>
+<text x="200" y="232" font-size="14" fill="#2e7d4f">x + 2y = 11</text>
+<g font-size="15" text-anchor="middle">
+<text x="540" y="62" fill="#3976ae" font-weight="bold">2x + y = 10 的部分解</text>
+<g stroke="#9fbad3" fill="#ffffff"><rect x="380" y="72" width="320" height="56"/></g>
+<rect x="545" y="72" width="45" height="56" fill="#f9dedc"/>
+<g stroke="#9fbad3"><path d="M380 100H700M410 72V128M455 72V128M500 72V128M545 72V128M590 72V128M635 72V128"/><rect x="380" y="72" width="320" height="56" fill="none"/></g>
+<text x="395" y="92">x</text><text x="395" y="120">y</text>
+<text x="432" y="92">0</text><text x="477" y="92">1</text><text x="522" y="92">2</text><text x="567" y="92">3</text><text x="612" y="92">4</text><text x="667" y="92">5</text>
+<text x="432" y="120">10</text><text x="477" y="120">8</text><text x="522" y="120">6</text><text x="567" y="120">4</text><text x="612" y="120">2</text><text x="667" y="120">0</text>
+<text x="540" y="162" fill="#2e7d4f" font-weight="bold">x + 2y = 11 的部分解</text>
+<rect x="380" y="172" width="320" height="56" fill="#ffffff"/>
+<rect x="455" y="172" width="45" height="56" fill="#f9dedc"/>
+<g stroke="#9fbad3"><path d="M380 200H700M410 172V228M455 172V228M500 172V228M545 172V228M590 172V228M635 172V228"/><rect x="380" y="172" width="320" height="56" fill="none"/></g>
+<text x="395" y="192">x</text><text x="395" y="220">y</text>
+<text x="432" y="192">1</text><text x="477" y="192">3</text><text x="522" y="192">5</text><text x="567" y="192">7</text><text x="612" y="192">9</text><text x="667" y="192">11</text>
+<text x="432" y="220">5</text><text x="477" y="220">4</text><text x="522" y="220">3</text><text x="567" y="220">2</text><text x="612" y="220">1</text><text x="667" y="220">0</text>
+<text x="540" y="264">每个方程单独都有很多组解</text>
+<text x="540" y="290" fill="#c0392b">只有 (3, 4) 同时出现在两张表里</text>
+<text x="540" y="316">它就是方程组的解：两线交点</text>
+</g></g></svg>

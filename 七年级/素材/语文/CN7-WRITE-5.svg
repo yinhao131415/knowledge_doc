@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a">
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle">详略对照：同样 500 字，重心放在哪里</text>
+<text x="90" y="62" font-size="15" font-weight="bold" fill="#c0392b">✗ 流水账：开头结尾长，中间短</text>
+<g text-anchor="middle" font-size="14">
+<rect x="90" y="90" width="240" height="44" fill="#d9e9f8" stroke="#9fbad3"/><text x="210" y="117">起因 200</text>
+<rect x="330" y="90" width="24" height="44" fill="#f9dedc" stroke="#9fbad3"/>
+<rect x="354" y="90" width="24" height="44" fill="#f6d7a7" stroke="#9fbad3"/>
+<rect x="378" y="90" width="72" height="44" fill="#d8eddf" stroke="#9fbad3"/><text x="414" y="117">结果 60</text>
+<rect x="450" y="90" width="240" height="44" fill="#e5dcf2" stroke="#9fbad3"/><text x="570" y="117">认识 200</text>
+<text x="330" y="84" font-size="13" fill="#c0392b">困难 20</text>
+<text x="378" y="152" font-size="13" fill="#c0392b">行动 20</text>
+</g>
+<text x="20" y="117" font-size="14">改前</text>
+<text x="90" y="186" font-size="15" font-weight="bold" fill="#2e7d4f">✓ 有重点：困难和行动写足</text>
+<g text-anchor="middle" font-size="14">
+<rect x="90" y="198" width="72" height="44" fill="#d9e9f8" stroke="#9fbad3"/><text x="126" y="225">起因 60</text>
+<rect x="162" y="198" width="144" height="44" fill="#f9dedc" stroke="#9fbad3"/><text x="234" y="225">困难 120</text>
+<rect x="306" y="198" width="216" height="44" fill="#f6d7a7" stroke="#9fbad3"/><text x="414" y="225" font-weight="bold">行动 180</text>
+<rect x="522" y="198" width="96" height="44" fill="#d8eddf" stroke="#9fbad3"/><text x="570" y="225">结果 80</text>
+<rect x="618" y="198" width="72" height="44" fill="#e5dcf2" stroke="#9fbad3"/><text x="654" y="225">认识 60</text>
+</g>
+<text x="20" y="225" font-size="14">改后</text>
+<text x="360" y="276" font-size="15" text-anchor="middle" fill="#3976ae">困难 + 行动：流水账只占 8%，有重点的提纲占 60%</text>
+</g></svg>

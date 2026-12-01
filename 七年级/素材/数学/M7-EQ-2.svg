@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a"><text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle">用天平看等式性质：解 3x + 2 = 11</text>
+<rect x="16" y="46" width="218" height="262" rx="10" fill="#ffffff" stroke="#9fbad3"/><rect x="251" y="46" width="218" height="262" rx="10" fill="#ffffff" stroke="#9fbad3"/><rect x="486" y="46" width="218" height="262" rx="10" fill="#ffffff" stroke="#9fbad3"/>
+<g font-size="14" text-anchor="middle"><text x="125" y="72">图例：<tspan fill="#3976ae">x</tspan> = 一个未知数，○ = 1</text><text x="360" y="72" fill="#c0392b">左右各拿走 2 个 ○</text><text x="595" y="72" fill="#c0392b">左右都平均分成 3 份</text></g>
+<polygon points="125,202 109,230 141,230" fill="#9fbad3"/><line x1="20" y1="202" x2="230" y2="202" stroke="#20354a" stroke-width="4"/>
+<polygon points="360,202 344,230 376,230" fill="#9fbad3"/><line x1="255" y1="202" x2="465" y2="202" stroke="#20354a" stroke-width="4"/>
+<polygon points="595,202 579,230 611,230" fill="#9fbad3"/><line x1="490" y1="202" x2="700" y2="202" stroke="#20354a" stroke-width="4"/>
+<rect x="32" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="43" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<rect x="57" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="68" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<rect x="82" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="93" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<circle cx="50" cy="168" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="64" cy="168" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="140" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="154" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="168" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="182" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="196" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="210" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="140" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="154" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="168" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="182" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="196" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<rect x="267" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="278" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<rect x="292" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="303" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<rect x="317" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="328" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<circle cx="285" cy="168" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="299" cy="168" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="375" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="389" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="403" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="417" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="431" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="375" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="389" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="403" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="417" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<path d="M281 162L289 174M289 162L281 174M295 162L303 174M303 162L295 174" stroke="#c0392b" stroke-width="2"/>
+<circle cx="431" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/><path d="M427 174L435 182M435 174L427 182" stroke="#c0392b" stroke-width="2"/><circle cx="445" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/><path d="M441 174L449 182M449 174L441 182" stroke="#c0392b" stroke-width="2"/>
+<rect x="527" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="538" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<rect x="552" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="563" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<rect x="577" y="178" width="22" height="22" rx="3" fill="#d9e9f8" stroke="#3976ae" stroke-width="1.5"/><text x="588" y="194" font-size="14" text-anchor="middle" fill="#3976ae">x</text>
+<rect x="550" y="174" width="28" height="30" fill="none" stroke="#2e7d4f" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="612" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="626" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="640" cy="192" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="612" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="626" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="640" cy="178" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="612" cy="164" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="626" cy="164" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<circle cx="640" cy="164" r="6" fill="#f6d7a7" stroke="#b9770e" stroke-width="1.5"/>
+<rect x="604" y="184" width="44" height="16" fill="none" stroke="#2e7d4f" stroke-width="2" stroke-dasharray="4 3"/>
+<g text-anchor="middle"><text x="125" y="258" font-size="18" font-weight="bold">3x + 2 = 11</text><text x="360" y="258" font-size="18" font-weight="bold">3x = 9</text><text x="595" y="258" font-size="18" font-weight="bold" fill="#2e7d4f">x = 3</text>
+<text x="125" y="286" font-size="14">原方程：天平平衡</text><text x="360" y="286" font-size="14">两边都减 2（等式性质1）</text><text x="595" y="286" font-size="14">两边都除以 3（等式性质2）</text></g>
+<text x="595" y="110" font-size="14" text-anchor="middle" fill="#2e7d4f">每份：1 个 x 对 3 个 ○</text></g></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="30" font-size="18" font-weight="bold">列表找等量关系：鸡兔共 10 只，腿共 28 条</text>
+<rect x="30" y="46" width="440" height="160" fill="#ffffff"/>
+<rect x="30" y="46" width="440" height="40" fill="#d9e9f8"/>
+<rect x="370" y="86" width="100" height="120" fill="#f6d7a7"/>
+<g stroke="#9fbad3"><rect x="30" y="46" width="440" height="160" fill="none"/><path d="M30 86H470M30 126H470M30 166H470M170 46V206M270 46V206M370 46V206"/></g>
+<g font-size="16" font-weight="bold"><text x="100" y="72">项目</text><text x="220" y="72">鸡</text><text x="320" y="72">兔</text><text x="420" y="72">合计</text></g>
+<g font-size="16"><text x="100" y="112">只数</text><text x="220" y="112">x</text><text x="320" y="112">y</text><text x="420" y="112">10</text>
+<text x="100" y="152">每只腿数</text><text x="220" y="152">2</text><text x="320" y="152">4</text><text x="420" y="152">—</text>
+<text x="100" y="192">腿数</text><text x="220" y="192">2x</text><text x="320" y="192">4y</text><text x="420" y="192">28</text></g>
+<g stroke="#3976ae" stroke-width="2" fill="none"><path d="M472 106H512M472 186H512"/></g>
+<g fill="#3976ae"><path d="M516 106l-9-5v10zM516 186l-9-5v10z"/></g>
+<g stroke="#9fbad3"><rect x="522" y="86" width="178" height="40" rx="8" fill="#d8eddf"/><rect x="522" y="166" width="178" height="40" rx="8" fill="#d8eddf"/></g>
+<g font-size="16"><text x="611" y="112">x + y = 10　①</text><text x="611" y="192">2x + 4y = 28　②</text></g>
+<text x="611" y="152" font-size="14" fill="#3976ae">每一行合计 → 一个方程</text>
+<rect x="30" y="224" width="670" height="80" rx="8" fill="#e7efdc" stroke="#9fbad3"/>
+<text x="365" y="252" font-size="15">②÷2 得 x + 2y = 14，减去①得 y = 4，于是 x = 6</text>
+<text x="365" y="282" font-size="15">检验：6 + 4 = 10，2×6 + 4×4 = 28；只数是正整数，符合实际</text>
+</g></svg>

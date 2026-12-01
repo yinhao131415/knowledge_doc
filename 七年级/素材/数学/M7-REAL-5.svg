@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="32" font-size="18" font-weight="bold">√(a²) = |a|：先平方，再取非负的那个根</text>
+<g stroke="#9fbad3"><rect x="30" y="56" width="120" height="46" rx="8" fill="#ffffff"/><rect x="250" y="56" width="120" height="46" rx="8" fill="#ffffff"/><rect x="470" y="56" width="120" height="46" rx="8" fill="#d8eddf"/>
+<rect x="30" y="126" width="120" height="46" rx="8" fill="#ffffff"/><rect x="250" y="126" width="120" height="46" rx="8" fill="#ffffff"/><rect x="470" y="126" width="120" height="46" rx="8" fill="#d8eddf"/></g>
+<g font-size="17"><text x="90" y="85">a = 5</text><text x="310" y="85">a² = 25</text><text x="530" y="85">√25 = 5</text>
+<text x="90" y="155">a = −5</text><text x="310" y="155">a² = 25</text><text x="530" y="155">√25 = 5</text></g>
+<g stroke="#3976ae" stroke-width="2" fill="none"><path d="M152 79H244M372 79H464M152 149H244M372 149H464"/></g>
+<g fill="#3976ae"><path d="M246 79l-9-5v10zM466 79l-9-5v10zM246 149l-9-5v10zM466 149l-9-5v10z"/>
+<g font-size="14"><text x="198" y="71">平方</text><text x="418" y="71">取算术平方根</text><text x="198" y="141">平方</text><text x="418" y="141">取算术平方根</text></g></g>
+<g font-size="15" text-anchor="start"><text x="604" y="85" fill="#2e7d4f">结果 = a</text><text x="604" y="149" fill="#c0392b">结果 = −a</text><text x="604" y="168" fill="#c0392b">= |a|</text></g>
+<g stroke="#9fbad3"><rect x="20" y="200" width="216" height="74" rx="8" fill="#d9e9f8"/><rect x="252" y="200" width="216" height="74" rx="8" fill="#f6d7a7"/><rect x="484" y="200" width="216" height="74" rx="8" fill="#e5dcf2"/></g>
+<g font-size="17"><text x="128" y="230">√49 = 7</text><text x="360" y="230">−√49 = −7</text><text x="592" y="230">±√49 = ±7</text></g>
+<g font-size="14"><text x="128" y="256">只表示非负的那个根</text><text x="360" y="256">负的那个平方根</text><text x="592" y="256">两个平方根都要</text></g>
+</g></svg>

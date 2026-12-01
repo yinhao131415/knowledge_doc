@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="30" font-size="18" font-weight="bold">逐步缩小范围估算 √10</text>
+<rect x="420" y="100" width="120" height="20" fill="#f6d7a7"/>
+<line x1="50" y1="110" x2="688" y2="110" stroke="#20354a" stroke-width="2"/><path d="M690 110l-10-5v10z"/>
+<g stroke="#20354a" stroke-width="2"><line x1="60" y1="103" x2="60" y2="117"/><line x1="180" y1="103" x2="180" y2="117"/><line x1="300" y1="103" x2="300" y2="117"/><line x1="420" y1="103" x2="420" y2="117"/><line x1="540" y1="103" x2="540" y2="117"/><line x1="660" y1="103" x2="660" y2="117"/></g>
+<g font-size="15"><text x="60" y="136">0</text><text x="180" y="136">1</text><text x="300" y="136">2</text><text x="420" y="136">3</text><text x="540" y="136">4</text><text x="660" y="136">5</text></g>
+<g font-size="13" fill="#3976ae"><text x="60" y="155">0²=0</text><text x="180" y="155">1²=1</text><text x="300" y="155">2²=4</text><text x="420" y="155">3²=9</text><text x="540" y="155">4²=16</text><text x="660" y="155">5²=25</text></g>
+<circle cx="439.5" cy="110" r="6" fill="#c0392b"/><text x="439.5" y="90" font-size="15" fill="#c0392b">√10</text>
+<text x="200" y="74" font-size="15">第一步：9 &lt; 10 &lt; 16，所以 3 &lt; √10 &lt; 4</text>
+<path d="M420 162L60 205M540 162L660 205" stroke="#3976ae" stroke-dasharray="5 4"/>
+<rect x="120" y="235" width="60" height="20" fill="#f6d7a7"/>
+<line x1="50" y1="245" x2="688" y2="245" stroke="#20354a" stroke-width="2"/><path d="M690 245l-10-5v10z"/>
+<g stroke="#20354a" stroke-width="2"><line x1="60" y1="238" x2="60" y2="252"/><line x1="120" y1="238" x2="120" y2="252"/><line x1="180" y1="238" x2="180" y2="252"/><line x1="240" y1="238" x2="240" y2="252"/><line x1="300" y1="238" x2="300" y2="252"/><line x1="360" y1="238" x2="360" y2="252"/><line x1="420" y1="238" x2="420" y2="252"/><line x1="480" y1="238" x2="480" y2="252"/><line x1="540" y1="238" x2="540" y2="252"/><line x1="600" y1="238" x2="600" y2="252"/><line x1="660" y1="238" x2="660" y2="252"/></g>
+<g font-size="13"><text x="60" y="270">3.0</text><text x="120" y="270">3.1</text><text x="180" y="270">3.2</text><text x="240" y="270">3.3</text><text x="300" y="270">3.4</text><text x="360" y="270">3.5</text><text x="420" y="270">3.6</text><text x="480" y="270">3.7</text><text x="540" y="270">3.8</text><text x="600" y="270">3.9</text><text x="660" y="270">4.0</text></g>
+<g font-size="13" fill="#3976ae"><text x="60" y="287">9</text><text x="120" y="287">9.61</text><text x="180" y="287">10.24</text><text x="240" y="287">10.89</text></g>
+<circle cx="157.4" cy="245" r="6" fill="#c0392b"/><text x="157.4" y="228" font-size="15" fill="#c0392b">√10</text>
+<text x="450" y="222" font-size="15">第二步：放大 3 到 4，每格 0.1</text>
+<text x="360" y="311" font-size="15">9.61 &lt; 10 &lt; 10.24，所以 3.1 &lt; √10 &lt; 3.2（√10 ≈ 3.16）</text>
+</g></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3976ae"/></marker><marker id="gr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d4f"/></marker><marker id="or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b9770e"/></marker></defs><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">追及：追上时两人离家的路程相等</text>
+<line x1="80" y1="200" x2="660" y2="200" stroke="#20354a" stroke-width="2"/>
+<line x1="80" y1="194" x2="80" y2="206" stroke="#20354a" stroke-width="2"/><text x="80" y="222" font-size="14">0</text>
+<line x1="152" y1="194" x2="152" y2="206" stroke="#20354a" stroke-width="2"/><text x="152" y="222" font-size="14">60</text>
+<line x1="224" y1="194" x2="224" y2="206" stroke="#20354a" stroke-width="2"/><text x="224" y="222" font-size="14">120</text>
+<line x1="296" y1="194" x2="296" y2="206" stroke="#20354a" stroke-width="2"/><text x="296" y="222" font-size="14">180</text>
+<line x1="368" y1="194" x2="368" y2="206" stroke="#20354a" stroke-width="2"/><text x="368" y="222" font-size="14">240</text>
+<line x1="440" y1="194" x2="440" y2="206" stroke="#20354a" stroke-width="2"/><text x="440" y="222" font-size="14">300</text>
+<line x1="512" y1="194" x2="512" y2="206" stroke="#20354a" stroke-width="2"/><text x="512" y="222" font-size="14">360</text>
+<line x1="584" y1="194" x2="584" y2="206" stroke="#20354a" stroke-width="2"/><text x="584" y="222" font-size="14">420</text>
+<text x="680" y="222" font-size="14">米</text><text x="58" y="205" font-size="15" text-anchor="end">家</text>
+<path d="M80 150H438" stroke="#3976ae" stroke-width="4"/><path d="M440 150H582" stroke="#3976ae" stroke-width="4" stroke-dasharray="8 4" marker-end="url(#ar)"/>
+<text x="260" y="140" font-size="14" fill="#3976ae">小明先走 5 分：60×5 = 300 米</text><text x="495" y="134" font-size="14" fill="#3976ae">再走 2 分：120 米</text>
+<path d="M80 250H582" stroke="#2e7d4f" stroke-width="4" marker-end="url(#gr)"/><text x="330" y="272" font-size="14" fill="#2e7d4f">爸爸 2 分钟：210×2 = 420 米</text>
+<path d="M440 145V200" stroke="#3976ae" stroke-dasharray="3 3"/><text x="440" y="186" font-size="13" fill="#3976ae" text-anchor="start" dx="4">爸爸出发时</text>
+<path d="M584 70V206M584 230V256" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><circle cx="584" cy="200" r="6" fill="#c0392b"/><text x="584" y="62" font-size="15" fill="#c0392b" font-weight="bold">420 米处追上</text>
+<rect x="80" y="76" width="420" height="40" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="290" y="101" font-size="15">设爸爸 x 分钟追上，小明此时走了 (x + 5) 分钟</text>
+<text x="360" y="304" font-size="16" font-weight="bold">210x = 60(x + 5) → 150x = 300 → x = 2</text></g></svg>

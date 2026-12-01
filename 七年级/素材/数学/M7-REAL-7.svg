@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a">
+<text x="360" y="32" font-size="18" font-weight="bold" text-anchor="middle">√2 也能在数轴上找到准确位置</text>
+<rect x="140" y="100" width="150" height="150" fill="#d9e9f8" stroke="#3976ae" stroke-width="2"/>
+<line x1="140" y1="250" x2="290" y2="100" stroke="#c0392b" stroke-width="3"/>
+<path d="M290 100A212.13 212.13 0 0 1 352.13 250" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
+<line x1="50" y1="250" x2="670" y2="250" stroke="#20354a" stroke-width="2"/><path d="M672 250l-10-5v10z"/>
+<g stroke="#20354a" stroke-width="2"><line x1="140" y1="243" x2="140" y2="257"/><line x1="290" y1="243" x2="290" y2="257"/><line x1="440" y1="243" x2="440" y2="257"/><line x1="590" y1="243" x2="590" y2="257"/></g>
+<g font-size="15" text-anchor="middle"><text x="140" y="276">0</text><text x="290" y="276">1</text><text x="440" y="276">2</text><text x="590" y="276">3</text>
+<text x="128" y="180">1</text><text x="215" y="244">1</text><text x="246" y="212" fill="#c0392b" font-size="17">√2</text></g>
+<circle cx="352.13" cy="250" r="6" fill="#c0392b"/>
+<text x="364" y="238" font-size="15" fill="#c0392b">√2 ≈ 1.414</text>
+<g font-size="15"><text x="430" y="80">① 作边长为 1 的正方形</text>
+<text x="430" y="108">② 对角线长 = √2</text>
+<text x="452" y="130" font-size="13">（两个这样的正方形拼成面积 2）</text>
+<text x="430" y="158">③ 以 0 为圆心、对角线为</text>
+<text x="452" y="180">半径画弧</text>
+<text x="430" y="208">④ 弧与数轴的交点就是 √2</text></g>
+<text x="360" y="304" font-size="14" text-anchor="middle">每个实数都对应数轴上的一个点；数轴上每个点也都表示一个实数</text>
+</g></svg>

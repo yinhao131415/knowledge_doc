@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><rect width="720" height="330" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="30" font-size="18" font-weight="bold">选方法：先看系数</text>
+<rect x="230" y="44" width="260" height="40" rx="20" fill="#e5dcf2" stroke="#9fbad3"/>
+<text x="360" y="70" font-size="16">观察两个方程中 x、y 的系数</text>
+<g stroke="#3976ae" stroke-width="2" fill="none"><path d="M300 84L128 106M360 84V106M420 84L592 106M128 154V172M360 154V172M592 154V172"/></g>
+<g fill="#3976ae"><path d="M132 106l-11 1 7 7zM360 110l-5-9h10zM588 106l11 1-7 7zM128 176l-5-9h10zM360 176l-5-9h10zM592 176l-5-9h10z"/></g>
+<g stroke="#9fbad3"><rect x="20" y="110" width="216" height="44" rx="8" fill="#ffffff"/><rect x="252" y="110" width="216" height="44" rx="8" fill="#ffffff"/><rect x="484" y="110" width="216" height="44" rx="8" fill="#ffffff"/>
+<rect x="20" y="178" width="216" height="40" rx="8" fill="#d9e9f8"/><rect x="252" y="178" width="216" height="40" rx="8" fill="#d8eddf"/><rect x="484" y="178" width="216" height="40" rx="8" fill="#f6d7a7"/></g>
+<g font-size="15"><text x="128" y="138">有系数是 1 或 −1</text><text x="360" y="138">某字母系数相同或相反</text><text x="592" y="138">都不满足</text></g>
+<g font-size="16" font-weight="bold"><text x="128" y="204" fill="#3976ae">代入消元</text><text x="360" y="204" fill="#2e7d4f">直接加减</text><text x="592" y="204">先乘，再加减</text></g>
+<g font-size="14"><text x="128" y="246">x + 2y = 7</text><text x="128" y="270">→ x = 7 − 2y，代入另一式</text>
+<text x="360" y="246">3x + 2y = 8，5x − 2y = 8</text><text x="360" y="270">→ 相加消去 y：8x = 16</text>
+<text x="592" y="246">3x + 2y = 16，2x + 5y = 18</text><text x="592" y="270">→ ①×5、②×2，再相减</text></g>
+<text x="360" y="312" font-size="15" fill="#c0392b">不论哪种方法，最后都要把解代回两个原方程检验</text>
+</g></svg>

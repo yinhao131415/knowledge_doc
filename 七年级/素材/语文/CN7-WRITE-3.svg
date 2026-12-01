@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a">
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle">记叙文写作五步与篇幅分配</text>
+<g text-anchor="middle">
+<rect x="20" y="46" width="120" height="62" rx="8" fill="#d9e9f8"/><text x="80" y="72" font-size="17" font-weight="bold">① 审题</text><text x="80" y="96" font-size="14">圈出题眼</text>
+<rect x="160" y="46" width="120" height="62" rx="8" fill="#d9e9f8"/><text x="220" y="72" font-size="17" font-weight="bold">② 选材</text><text x="220" y="96" font-size="14">真·小·扣</text>
+<rect x="300" y="46" width="120" height="62" rx="8" fill="#d8eddf"/><text x="360" y="72" font-size="17" font-weight="bold">③ 提纲</text><text x="360" y="96" font-size="14">五个节点</text>
+<rect x="440" y="46" width="120" height="62" rx="8" fill="#d8eddf"/><text x="500" y="72" font-size="17" font-weight="bold">④ 描写</text><text x="500" y="96" font-size="14">写出细节</text>
+<rect x="580" y="46" width="120" height="62" rx="8" fill="#d8eddf"/><text x="640" y="72" font-size="17" font-weight="bold">⑤ 修改</text><text x="640" y="96" font-size="14">按清单查</text>
+<g font-size="16" fill="#3976ae"><text x="150" y="83">→</text><text x="290" y="83">→</text><text x="430" y="83">→</text><text x="570" y="83">→</text></g>
+<path d="M20 118v8h260v-8" stroke="#3976ae" stroke-width="2" fill="none"/><text x="150" y="146" font-size="14" fill="#3976ae">决定“写什么”</text>
+<path d="M300 118v8h400v-8" stroke="#2e7d4f" stroke-width="2" fill="none"/><text x="500" y="146" font-size="14" fill="#2e7d4f">决定“写得好不好”</text>
+</g>
+<text x="40" y="186" font-size="15" font-weight="bold">约 500 字的篇幅分配</text>
+<g text-anchor="middle">
+<rect x="40" y="196" width="76.8" height="50" fill="#d9e9f8" stroke="#9fbad3"/><text x="78.4" y="226" font-size="14">开头</text>
+<rect x="116.8" y="196" width="384" height="50" fill="#f6d7a7" stroke="#9fbad3"/><text x="308.8" y="227" font-size="16" font-weight="bold">困难 + 行动（全文重心）</text>
+<rect x="500.8" y="196" width="102.4" height="50" fill="#d8eddf" stroke="#9fbad3"/><text x="552" y="226" font-size="14">结果</text>
+<rect x="603.2" y="196" width="76.8" height="50" fill="#e5dcf2" stroke="#9fbad3"/><text x="641.6" y="226" font-size="14">认识</text>
+<g font-size="13" fill="#3976ae"><text x="40" y="266">0</text><text x="116.8" y="266">60</text><text x="500.8" y="266">360</text><text x="603.2" y="266">440</text><text x="680" y="266">500</text></g>
+<text x="360" y="300" font-size="15" fill="#c0392b">困难与行动约 300 字，占全文 60%；开头、结尾都要简洁</text>
+</g></g></svg>

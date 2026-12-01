@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a">
+<text x="360" y="28" font-size="18" font-weight="bold" text-anchor="middle">交卷前修改：四查一看，结尾要落地</text>
+<rect x="20" y="46" width="310" height="236" rx="10" fill="#ffffff" stroke="#9fbad3"/>
+<text x="175" y="72" font-size="16" font-weight="bold" text-anchor="middle" fill="#3976ae">修改清单</text>
+<g font-size="14">
+<text x="36" y="104">① 扣题：题眼写到了吗？</text>
+<text x="36" y="138">② 事件：五个节点齐全吗？</text>
+<text x="36" y="172">③ 细节：困难和行动写具体了吗？</text>
+<text x="36" y="206">④ 结尾：由事件自然得出吗？</text>
+<text x="36" y="240">⑤ 再看：错别字、病句、标点</text>
+</g>
+<text x="175" y="268" font-size="13" text-anchor="middle" fill="#2e7d4f">留 5 分钟，从上往下逐条查</text>
+<rect x="350" y="46" width="350" height="84" rx="8" fill="#f9dedc"/>
+<text x="366" y="70" font-size="15" font-weight="bold" fill="#c0392b">改前：空喊感受</text>
+<text x="366" y="94" font-size="14">这件事让我很感动，</text><text x="366" y="116" font-size="14">我永远不会忘记。</text>
+<path d="M525 134v26" stroke="#3976ae" stroke-width="2"/><path d="M519 156l6 8 6-8z" fill="#3976ae"/>
+<text x="545" y="153" font-size="13" fill="#3976ae">用行动照应事件</text>
+<rect x="350" y="168" width="350" height="84" rx="8" fill="#d8eddf"/>
+<text x="366" y="192" font-size="15" font-weight="bold" fill="#2e7d4f">改后：行动说明感动</text>
+<text x="366" y="216" font-size="14">从那天起，每次出门下雨，</text><text x="366" y="238" font-size="14">我都会多带一把伞。</text>
+<text x="525" y="276" font-size="13" text-anchor="middle">结尾的认识，要能在前文找到对应的事</text>
+<text x="360" y="306" font-size="14" text-anchor="middle" fill="#c0392b">避免：口号式结尾、拔高到“为社会做贡献”、与事件无关</text>
+</g></svg>

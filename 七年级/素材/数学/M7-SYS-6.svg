@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/>
+<g font-family="sans-serif" fill="#20354a">
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle">加减消元：让一个未知数的系数抵消</text>
+<g stroke="#9fbad3"><rect x="20" y="46" width="332" height="230" rx="8" fill="#d9e9f8"/><rect x="368" y="46" width="332" height="230" rx="8" fill="#d8eddf"/></g>
+<g font-size="16" font-weight="bold" text-anchor="middle"><text x="186" y="72" fill="#3976ae">系数互为相反数 → 相加</text><text x="534" y="72" fill="#2e7d4f">系数相同 → 相减</text></g>
+<g font-size="18" text-anchor="end">
+<text x="80" y="128">+</text><text x="140" y="104">2x</text><text x="140" y="138">3x</text><text x="158" y="104" text-anchor="middle">+</text><text x="158" y="138" text-anchor="middle">−</text>
+<text x="200" y="104" fill="#c0392b">3y</text><text x="200" y="138" fill="#c0392b">3y</text><text x="226" y="104" text-anchor="middle">=</text><text x="226" y="138" text-anchor="middle">=</text><text x="276" y="104">13</text><text x="276" y="138">2</text>
+<text x="140" y="180">5x</text><text x="226" y="180" text-anchor="middle">=</text><text x="276" y="180">15</text></g>
+<line x1="70" y1="152" x2="290" y2="152" stroke="#20354a" stroke-width="2"/>
+<g font-size="14" text-anchor="middle"><text x="186" y="214" fill="#c0392b">3y + (−3y) = 0，y 消失</text><text x="186" y="244">x = 3，代回①得 3y = 7，y = 7/3</text></g>
+<g font-size="18" text-anchor="end">
+<text x="428" y="128">−</text><text x="488" y="104">4x</text><text x="488" y="138">4x</text><text x="506" y="104" text-anchor="middle">+</text><text x="506" y="138" text-anchor="middle">−</text>
+<text x="548" y="104" fill="#c0392b">3y</text><text x="548" y="138" fill="#c0392b">y</text><text x="574" y="104" text-anchor="middle">=</text><text x="574" y="138" text-anchor="middle">=</text><text x="624" y="104">20</text><text x="624" y="138">4</text>
+<text x="548" y="180">4y</text><text x="574" y="180" text-anchor="middle">=</text><text x="624" y="180">16</text></g>
+<line x1="418" y1="152" x2="638" y2="152" stroke="#20354a" stroke-width="2"/>
+<g font-size="14" text-anchor="middle"><text x="534" y="214" fill="#c0392b">3y − (−y) = 4y，不是 2y</text><text x="534" y="244">y = 4，代回①得 4x = 8，x = 2</text></g>
+<text x="360" y="302" font-size="15" text-anchor="middle">相减时，第二个方程的每一项（包括右边）都要变号</text>
+</g></svg>

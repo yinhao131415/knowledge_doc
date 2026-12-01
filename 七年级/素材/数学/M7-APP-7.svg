@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3976ae"/></marker></defs><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">价格链：成本 → 标价 → 售价，利润 = 售价 − 成本</text>
+<rect x="30" y="46" width="170" height="60" rx="8" fill="#d9e9f8"/><text x="115" y="70" font-size="16" font-weight="bold">成本</text><text x="115" y="94" font-size="15">x = 200 元</text>
+<rect x="275" y="46" width="170" height="60" rx="8" fill="#f6d7a7"/><text x="360" y="70" font-size="16" font-weight="bold">标价</text><text x="360" y="94" font-size="15">1.4x = 280 元</text>
+<rect x="520" y="46" width="170" height="60" rx="8" fill="#d8eddf"/><text x="605" y="70" font-size="16" font-weight="bold">售价</text><text x="605" y="94" font-size="15">0.8×1.4x = 224 元</text>
+<text x="237" y="66" font-size="14" fill="#3976ae">提价 40%</text><text x="237" y="98" font-size="14" fill="#3976ae">×1.4</text><text x="482" y="66" font-size="14" fill="#3976ae">打八折</text><text x="482" y="98" font-size="14" fill="#3976ae">×0.8</text>
+<text x="20" y="128" font-size="14" text-anchor="start" fill="#3976ae">按比例画（1 元 = 2 个单位长）：</text>
+<g font-size="15" text-anchor="end"><text x="90" y="157">成本</text><text x="90" y="192">售价</text><text x="90" y="227">标价</text></g>
+<rect x="100" y="140" width="400" height="24" fill="#d9e9f8" stroke="#3976ae"/>
+<rect x="100" y="175" width="400" height="24" fill="#d9e9f8" stroke="#3976ae"/><rect x="500" y="175" width="48" height="24" fill="#2e7d4f" fill-opacity="0.35" stroke="#2e7d4f"/>
+<rect x="100" y="210" width="448" height="24" fill="#f6d7a7" stroke="#b9770e"/><rect x="548" y="210" width="112" height="24" fill="#f9dedc" stroke="#c0392b"/><text x="604" y="227" font-size="14" fill="#c0392b">让利 56</text>
+<path d="M500 136V240" stroke="#20354a" stroke-dasharray="4 3"/><path d="M548 170V240" stroke="#20354a" stroke-dasharray="4 3"/>
+<text x="508" y="157" font-size="15" text-anchor="start">200</text><text x="556" y="192" font-size="15" text-anchor="start" fill="#2e7d4f">224（利润 24）</text>
+<text x="360" y="268" font-size="16" font-weight="bold">售价 − 成本 = 利润：1.12x − x = 24 → 0.12x = 24 → x = 200</text>
+<text x="360" y="298" font-size="15">利润率 = 利润 ÷ <tspan fill="#c0392b" font-weight="bold">成本</tspan> = 24 ÷ 200 = 12%；先提价 40% 再八折，不等于提价 20%</text></g>
+<g stroke="#3976ae" stroke-width="2" marker-end="url(#ar)"><path d="M202 78H272"/><path d="M447 78H517"/></g></svg>
