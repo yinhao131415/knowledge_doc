@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">数量词搭配：可数复数还是不可数？</text>
+<rect x="20" y="44" width="160" height="34" fill="#d9e9f8"/><rect x="180" y="44" width="130" height="34" fill="#d9e9f8"/><rect x="310" y="44" width="130" height="34" fill="#d9e9f8"/>
+<text x="100" y="66" font-size="15" font-weight="bold">修饰词</text><text x="245" y="66" font-size="15" font-weight="bold">+ books</text><text x="375" y="66" font-size="15" font-weight="bold">+ water</text>
+<g font-size="15"><rect x="20" y="78" width="420" height="216" fill="#ffffff" stroke="#9fbad3"/>
+<g stroke="#d0dce8"><line x1="20" y1="114" x2="440" y2="114"/><line x1="20" y1="150" x2="440" y2="150"/><line x1="20" y1="186" x2="440" y2="186"/><line x1="20" y1="222" x2="440" y2="222"/><line x1="20" y1="258" x2="440" y2="258"/><line x1="180" y1="78" x2="180" y2="294"/><line x1="310" y1="78" x2="310" y2="294"/></g>
+<text x="100" y="101">many</text><text x="245" y="101" fill="#2e7d4f">✓</text><text x="375" y="101" fill="#c0392b">✗</text>
+<text x="100" y="137">much</text><text x="245" y="137" fill="#c0392b">✗</text><text x="375" y="137" fill="#2e7d4f">✓</text>
+<text x="100" y="173">a few</text><text x="245" y="173" fill="#2e7d4f">✓</text><text x="375" y="173" fill="#c0392b">✗</text>
+<text x="100" y="209">a little</text><text x="245" y="209" fill="#c0392b">✗</text><text x="375" y="209" fill="#2e7d4f">✓</text>
+<text x="100" y="245">a lot of / lots of</text><text x="245" y="245" fill="#2e7d4f">✓</text><text x="375" y="245" fill="#2e7d4f">✓</text>
+<text x="100" y="281">some / any</text><text x="245" y="281" fill="#2e7d4f">✓</text><text x="375" y="281" fill="#2e7d4f">✓</text></g>
+<rect x="460" y="44" width="240" height="250" rx="8" fill="#e7efdc"/><text x="580" y="70" font-size="16" font-weight="bold">怎么问</text>
+<text x="580" y="98" font-size="14" fill="#3976ae">问数量</text><text x="580" y="122" font-size="15">How many apples?</text><text x="580" y="146" font-size="15">How much milk?</text>
+<text x="580" y="182" font-size="14" fill="#3976ae">问价格（be 看后面名词）</text><text x="580" y="206" font-size="15">How much is the pen?</text><text x="580" y="230" font-size="15">How much are the pens?</text><text x="580" y="262" font-size="14">some 用于肯定句和请求</text><text x="580" y="282" font-size="14">any 用于否定句和疑问句</text>
+<text x="360" y="312" font-size="13">much 多用于否定句、疑问句；肯定句里常用 a lot of</text></g></svg>

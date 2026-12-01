@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"><rect width="720" height="340" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">三问选出代词的正确形式</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3976ae"/></marker></defs>
+<rect x="30" y="48" width="300" height="50" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="180" y="79" font-size="16">① 空格后面紧跟名词吗？</text>
+<line x1="330" y1="73" x2="418" y2="73" stroke="#3976ae" stroke-width="2" marker-end="url(#a)"/><text x="374" y="66" font-size="14" fill="#2e7d4f">是</text>
+<rect x="420" y="48" width="280" height="50" rx="8" fill="#f6d7a7"/><text x="560" y="71" font-size="15" font-weight="bold">形容词性物主代词</text><text x="560" y="91" font-size="14">my / his / their + 名词</text>
+<line x1="180" y1="98" x2="180" y2="126" stroke="#3976ae" stroke-width="2" marker-end="url(#a)"/><text x="196" y="117" font-size="14" fill="#c0392b">否</text>
+<rect x="30" y="128" width="300" height="50" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="180" y="159" font-size="16">② 表示“……的”，单独使用？</text>
+<line x1="330" y1="153" x2="418" y2="153" stroke="#3976ae" stroke-width="2" marker-end="url(#a)"/><text x="374" y="146" font-size="14" fill="#2e7d4f">是</text>
+<rect x="420" y="128" width="280" height="50" rx="8" fill="#e5dcf2"/><text x="560" y="151" font-size="15" font-weight="bold">名词性物主代词</text><text x="560" y="171" font-size="14">mine / hers / theirs</text>
+<line x1="180" y1="178" x2="180" y2="206" stroke="#3976ae" stroke-width="2" marker-end="url(#a)"/><text x="196" y="197" font-size="14" fill="#c0392b">否</text>
+<rect x="30" y="208" width="300" height="50" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="180" y="239" font-size="16">③ 在谓语动词前作主语？</text>
+<line x1="330" y1="233" x2="418" y2="233" stroke="#3976ae" stroke-width="2" marker-end="url(#a)"/><text x="374" y="226" font-size="14" fill="#2e7d4f">是</text>
+<rect x="420" y="208" width="280" height="50" rx="8" fill="#d9e9f8"/><text x="560" y="231" font-size="15" font-weight="bold">主格</text><text x="560" y="251" font-size="14">I / he / she / we / they</text>
+<line x1="180" y1="258" x2="180" y2="286" stroke="#3976ae" stroke-width="2" marker-end="url(#a)"/><text x="196" y="277" font-size="14" fill="#c0392b">否</text>
+<rect x="30" y="288" width="300" height="42" rx="8" fill="#d8eddf"/><text x="180" y="308" font-size="15" font-weight="bold">宾格：动词、介词后</text><text x="180" y="325" font-size="13">me / him / her / us / them</text>
+<text x="560" y="300" font-size="14">例：Ms. Green gave <tspan font-weight="bold">him</tspan> <tspan font-weight="bold">hers</tspan>.</text><text x="560" y="322" font-size="13">him：动词后（宾格）hers：单独用</text></g></svg>

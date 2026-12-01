@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a"><text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle">物主代词看“主人”；its 与 it's 用还原法</text>
+<rect x="20" y="46" width="330" height="236" rx="8" fill="#d9e9f8"/><text x="185" y="72" font-size="17" font-weight="bold" text-anchor="middle" fill="#3976ae">看主人，不看东西</text>
+<text x="40" y="106" font-size="16">Tom</text><text x="130" y="106" font-size="16" fill="#3976ae">→</text><text x="160" y="106" font-size="16"><tspan font-weight="bold">his</tspan> sister</text>
+<text x="40" y="138" font-size="16">Lucy</text><text x="130" y="138" font-size="16" fill="#3976ae">→</text><text x="160" y="138" font-size="16"><tspan font-weight="bold">her</tspan> brother</text>
+<text x="40" y="170" font-size="16">the dog</text><text x="130" y="170" font-size="16" fill="#3976ae">→</text><text x="160" y="170" font-size="16"><tspan font-weight="bold">its</tspan> tail</text>
+<text x="40" y="202" font-size="16">the twins</text><text x="130" y="202" font-size="16" fill="#3976ae">→</text><text x="160" y="202" font-size="16"><tspan font-weight="bold">their</tspan> mother</text>
+<text x="185" y="240" font-size="14" text-anchor="middle">男 → his，女 → her，物 → its</text><text x="185" y="264" font-size="14" text-anchor="middle">复数 → their</text>
+<rect x="370" y="46" width="330" height="236" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="535" y="72" font-size="17" font-weight="bold" text-anchor="middle">its 还是 it's？</text>
+<text x="390" y="100" font-size="14">把空格换成 it is 读一读：</text>
+<rect x="385" y="112" width="300" height="70" rx="6" fill="#f9dedc"/><text x="397" y="136" font-size="15">The dog wags ___ tail.</text><text x="397" y="164" font-size="14">it is tail 读不通 <tspan fill="#c0392b">✗</tspan> → 填 <tspan font-weight="bold">its</tspan>（它的）</text>
+<rect x="385" y="192" width="300" height="70" rx="6" fill="#d8eddf"/><text x="397" y="216" font-size="15">___ a happy dog.</text><text x="397" y="244" font-size="14">It is a happy dog <tspan fill="#2e7d4f">✓</tspan> → 填 <tspan font-weight="bold">It's</tspan></text></g></svg>

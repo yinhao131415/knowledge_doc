@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">看位置定形式：主语用主格，宾语用宾格</text>
+<rect x="30" y="48" width="120" height="56" rx="8" fill="#d9e9f8"/><text x="90" y="72" font-size="18" font-weight="bold">They</text><text x="90" y="94" font-size="13">主语 → 主格</text>
+<rect x="165" y="48" width="120" height="56" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="225" y="72" font-size="18" font-weight="bold">help</text><text x="225" y="94" font-size="13">动词</text>
+<rect x="300" y="48" width="120" height="56" rx="8" fill="#d8eddf"/><text x="360" y="72" font-size="18" font-weight="bold">us.</text><text x="360" y="94" font-size="13">宾语 → 宾格</text>
+<text x="440" y="72" font-size="15" text-anchor="start">他们帮助我们。</text>
+<rect x="30" y="122" width="120" height="56" rx="8" fill="#d9e9f8"/><text x="90" y="146" font-size="18" font-weight="bold">We</text><text x="90" y="168" font-size="13">主语 → 主格</text>
+<rect x="165" y="122" width="120" height="56" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="225" y="146" font-size="18" font-weight="bold">help</text><text x="225" y="168" font-size="13">动词</text>
+<rect x="300" y="122" width="120" height="56" rx="8" fill="#d8eddf"/><text x="360" y="146" font-size="18" font-weight="bold">them.</text><text x="360" y="168" font-size="13">宾语 → 宾格</text>
+<text x="440" y="146" font-size="15" text-anchor="start">我们帮助他们。</text><text x="440" y="168" font-size="13" text-anchor="start" fill="#3976ae">同样两群人，换了位置就换形式</text>
+<rect x="30" y="196" width="120" height="56" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="90" y="220" font-size="18" font-weight="bold">Come</text><text x="90" y="242" font-size="13">动词</text>
+<rect x="165" y="196" width="120" height="56" rx="8" fill="#f6d7a7"/><text x="225" y="220" font-size="18" font-weight="bold">with</text><text x="225" y="242" font-size="13">介词</text>
+<rect x="300" y="196" width="120" height="56" rx="8" fill="#d8eddf"/><text x="360" y="220" font-size="18" font-weight="bold">me.</text><text x="360" y="242" font-size="13">介词后 → 宾格</text>
+<text x="440" y="220" font-size="15" text-anchor="start">跟我来。</text><text x="440" y="242" font-size="13" text-anchor="start" fill="#3976ae">with / for / to / behind 后都用宾格</text>
+<text x="360" y="282" font-size="14">只需盯住五对：I/me、he/him、she/her、we/us、they/them（you、it 主宾同形）</text></g></svg>

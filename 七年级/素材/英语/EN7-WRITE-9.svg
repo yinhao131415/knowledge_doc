@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3976ae"/></marker></defs><rect width="720" height="330" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a"><text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle">多要点情境写作：要点 → 段落（以 EN7-WRITE-T6 为例）</text>
+<g font-size="14"><rect x="20" y="50" width="250" height="34" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="32" y="72">① 7:30 在校门口见面</text>
+<rect x="20" y="90" width="250" height="34" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="32" y="112">② 上午英语课、美术课 + 原因</text>
+<rect x="20" y="130" width="250" height="34" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="32" y="152">③ 中午食堂 + 推荐一种食物</text>
+<rect x="20" y="170" width="250" height="34" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="32" y="192">④ 下午参加社团活动</text>
+<rect x="20" y="210" width="250" height="34" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="32" y="232">⑤ 提醒带一样东西</text>
+<rect x="20" y="250" width="250" height="34" rx="6" fill="#ffffff" stroke="#9fbad3"/><text x="32" y="272">⑥ 表达期待</text></g>
+<g stroke="#3976ae" stroke-width="2" marker-end="url(#a)"><line x1="272" y1="67" x2="328" y2="130"/><line x1="272" y1="107" x2="328" y2="150"/><line x1="272" y1="147" x2="328" y2="170"/><line x1="272" y1="187" x2="328" y2="190"/><line x1="272" y1="227" x2="328" y2="210"/><line x1="272" y1="267" x2="328" y2="262"/></g>
+<rect x="330" y="50" width="370" height="52" rx="8" fill="#e7efdc"/><text x="346" y="72" font-size="15" font-weight="bold">开头：Dear Emma,</text><text x="346" y="93" font-size="14">欢迎 + 点题：Here is the plan for your day.</text>
+<rect x="330" y="112" width="370" height="122" rx="8" fill="#d9e9f8"/><text x="346" y="136" font-size="15" font-weight="bold">中间：按时间顺序写要点 ①–⑤</text><text x="346" y="162" font-size="14">每个要点 1–2 句：要点 + 细节或原因</text><text x="346" y="188" font-size="14">过渡：In the morning / At noon /</text><text x="346" y="210" font-size="14">In the afternoon / Please bring ...</text>
+<rect x="330" y="244" width="370" height="40" rx="8" fill="#f6d7a7"/><text x="346" y="269" font-size="14"><tspan font-weight="bold">结尾：</tspan>I can't wait to meet you!  Yours, Li Hua</text>
+<text x="360" y="314" font-size="14" fill="#3976ae" text-anchor="middle">字数估算：6 个要点 × 1–2 句 ≈ 70–90 词；写完逐条打勾</text></g></svg>

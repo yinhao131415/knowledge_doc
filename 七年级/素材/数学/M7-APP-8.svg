@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3976ae"/></marker></defs><rect width="720" height="360" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">M7-APP-T8：两车相距 20 千米有两种情况</text>
+<text x="90" y="70" font-size="15" text-anchor="start">情况一：还没相遇</text>
+<line x1="80" y1="120" x2="640" y2="120" stroke="#20354a" stroke-width="2"/>
+<line x1="80" y1="110" x2="80" y2="130" stroke="#20354a" stroke-width="2"/><text x="80" y="148" font-size="14">甲地</text>
+<line x1="640" y1="110" x2="640" y2="130" stroke="#20354a" stroke-width="2"/><text x="640" y="148" font-size="14">乙地</text>
+<line x1="80" y1="100" x2="330" y2="100" stroke="#3976ae" stroke-width="4" marker-end="url(#ar)"/><text x="205" y="92" font-size="14" fill="#3976ae">快车 80t</text>
+<line x1="640" y1="100" x2="380" y2="100" stroke="#3976ae" stroke-width="4" marker-end="url(#ar)"/><text x="510" y="92" font-size="14" fill="#3976ae">慢车 60t</text>
+<text x="355" y="148" font-size="14">20</text>
+<text x="360" y="172" font-size="14">两车路程和 + 20 = 300</text>
+<text x="90" y="215" font-size="15" text-anchor="start">情况二：相遇后又分开</text>
+<line x1="80" y1="270" x2="640" y2="270" stroke="#20354a" stroke-width="2"/>
+<line x1="80" y1="260" x2="80" y2="280" stroke="#20354a" stroke-width="2"/><text x="80" y="298" font-size="14">甲地</text>
+<line x1="640" y1="260" x2="640" y2="280" stroke="#20354a" stroke-width="2"/><text x="640" y="298" font-size="14">乙地</text>
+<line x1="80" y1="250" x2="390" y2="250" stroke="#3976ae" stroke-width="4" marker-end="url(#ar)"/><text x="230" y="242" font-size="14" fill="#3976ae">快车 80t</text>
+<line x1="640" y1="235" x2="340" y2="235" stroke="#3976ae" stroke-width="4" marker-end="url(#ar)"/><text x="520" y="227" font-size="14" fill="#3976ae">慢车 60t</text>
+<text x="365" y="298" font-size="14">20（重叠部分）</text>
+<text x="360" y="330" font-size="14">两车路程和 − 20 = 300</text></g></svg>

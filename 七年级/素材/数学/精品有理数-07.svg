@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#20354a"/></marker></defs><rect width="720" height="230" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="32" font-size="18" font-weight="bold">M7-RAT-T2：a、b、c 在数轴上的位置</text>
+<line x1="60" y1="120" x2="670" y2="120" stroke="#20354a" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="420" y1="110" x2="420" y2="130" stroke="#20354a" stroke-width="2"/><text x="420" y="152" font-size="16">0</text>
+<circle cx="130" cy="120" r="7" fill="#3976ae"/><text x="130" y="100" font-size="18" fill="#3976ae" font-weight="bold">a</text>
+<circle cx="350" cy="120" r="7" fill="#3976ae"/><text x="350" y="100" font-size="18" fill="#3976ae" font-weight="bold">b</text>
+<circle cx="600" cy="120" r="7" fill="#3976ae"/><text x="600" y="100" font-size="18" fill="#3976ae" font-weight="bold">c</text>
+<text x="360" y="195" font-size="15">a &lt; b &lt; 0 &lt; c，且 b 离原点最近，a 离原点最远：|b| &lt; |c| &lt; |a|</text></g></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">不可数名词借“量词”来数</text>
+<g stroke="#9fbad3" stroke-width="2">
+<polygon points="68,62 112,62 106,140 74,140" fill="#ffffff"/><polygon points="70,84 110,84 106,140 74,140" fill="#d9e9f8" stroke="none"/>
+<rect x="216" y="62" width="16" height="18" fill="#ffffff"/><path d="M216,80 L206,96 L206,140 L242,140 L242,96 L232,80 Z" fill="#ffffff"/><rect x="208" y="104" width="32" height="34" fill="#fdf8ec" stroke="none"/>
+<path d="M338,86 L382,86 L378,140 L342,140 Z" fill="#ffffff"/><path d="M382,98 C400,98 400,126 380,126" fill="none"/><rect x="341" y="94" width="38" height="44" fill="#f6d7a7" stroke="none"/>
+<path d="M470,100 L550,100 C550,128 530,140 510,140 C490,140 470,128 470,100 Z" fill="#ffffff"/><path d="M474,100 C478,88 488,84 494,92 C498,82 512,80 516,92 C522,84 538,86 546,100 Z" fill="#ffffff"/>
+<rect x="612" y="62" width="60" height="78" fill="#ffffff"/></g>
+<g stroke="#d0dce8"><line x1="620" y1="80" x2="664" y2="80"/><line x1="620" y1="96" x2="664" y2="96"/><line x1="620" y1="112" x2="664" y2="112"/><line x1="620" y1="128" x2="650" y2="128"/></g>
+<text x="90" y="168" font-size="15" font-weight="bold">a glass of</text><text x="90" y="190" font-size="15">water</text><text x="90" y="212" font-size="14">一杯水</text>
+<text x="224" y="168" font-size="15" font-weight="bold">a bottle of</text><text x="224" y="190" font-size="15">milk</text><text x="224" y="212" font-size="14">一瓶牛奶</text>
+<text x="360" y="168" font-size="15" font-weight="bold">a cup of</text><text x="360" y="190" font-size="15">tea</text><text x="360" y="212" font-size="14">一杯茶</text>
+<text x="510" y="168" font-size="15" font-weight="bold">a bowl of</text><text x="510" y="190" font-size="15">rice</text><text x="510" y="212" font-size="14">一碗米饭</text>
+<text x="642" y="168" font-size="15" font-weight="bold">a piece of</text><text x="642" y="190" font-size="15">paper</text><text x="642" y="212" font-size="14">一张纸</text>
+<rect x="20" y="228" width="680" height="58" rx="8" fill="#d8eddf"/><text x="360" y="251" font-size="15">数量 + 量词（变复数）+ of + 不可数名词（不变）</text><text x="360" y="275" font-size="15">two bottles of water <tspan fill="#2e7d4f">✓</tspan>　two bottle of waters <tspan fill="#c0392b">✗</tspan></text></g></svg>

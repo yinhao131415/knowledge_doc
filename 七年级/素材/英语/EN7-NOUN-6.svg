@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><rect width="720" height="330" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">a 还是 an？听第一个音，不看第一个字母</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3976ae"/></marker></defs>
+<rect x="20" y="46" width="200" height="40" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="120" y="71" font-size="15">① 找冠词后紧跟的词</text>
+<line x1="222" y1="66" x2="256" y2="66" stroke="#3976ae" stroke-width="2" marker-end="url(#a)"/>
+<rect x="260" y="46" width="200" height="40" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="360" y="71" font-size="15">② 读出它的第一个音</text>
+<line x1="462" y1="66" x2="496" y2="66" stroke="#3976ae" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="46" width="200" height="40" rx="8" fill="#ffffff" stroke="#9fbad3"/><text x="600" y="71" font-size="15">③ 元音 an，辅音 a</text>
+<rect x="20" y="102" width="330" height="214" rx="8" fill="#d8eddf"/><text x="185" y="128" font-size="17" font-weight="bold" fill="#2e7d4f">an：第一个音是元音</text>
+<g font-size="15" text-anchor="start"><text x="44" y="160">an hour</text><text x="230" y="160">h 不发音</text><text x="44" y="190">an honest boy</text><text x="230" y="190">h 不发音</text><text x="44" y="220">an umbrella</text><text x="230" y="220">/ʌ/</text><text x="44" y="250">an old car</text><text x="230" y="250">/əʊ/</text><text x="44" y="280">an 8-year-old girl</text><text x="230" y="280">/eɪ/</text></g>
+<rect x="370" y="102" width="330" height="214" rx="8" fill="#d9e9f8"/><text x="535" y="128" font-size="17" font-weight="bold" fill="#3976ae">a：第一个音是辅音</text>
+<g font-size="15" text-anchor="start"><text x="394" y="160">a university</text><text x="580" y="160">/j/</text><text x="394" y="190">a useful book</text><text x="580" y="190">/j/</text><text x="394" y="220">a European city</text><text x="580" y="220">/j/</text><text x="394" y="250">a one-day trip</text><text x="580" y="250">/w/</text><text x="394" y="280">a big egg</text><text x="580" y="280">/b/ 看 big</text></g>
+<text x="185" y="306" font-size="13">元音字母开头 ≠ 一定用 an</text><text x="535" y="306" font-size="13">冠词只看紧挨着的那个词</text></g></svg>
