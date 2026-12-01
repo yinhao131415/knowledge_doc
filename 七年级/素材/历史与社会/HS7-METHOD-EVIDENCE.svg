@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="555" viewBox="0 0 1000 555" role="img" aria-labelledby="title desc">
+<title id="title">稻谷遗存教学模拟观察图</title><desc id="desc">原创教学模拟生活层剖面。已确认的生活层中画有三粒碳化稻谷和一件石制工具碎片。记录卡仅说明这些对象，没有提供农田、工具用途或粮食来源。图并非真实考古复原，形状与大小仅作示意。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#253e4d"/></marker></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203b4b}.title{font-size:30px;font-weight:700}.sub{font-size:18px;fill:#556b77}.label{font-size:22px;font-weight:600}.body{font-size:20px}.small{font-size:18px}.line{stroke:#253e4d;stroke-width:3;fill:none}</style>
+<rect width="1000" height="555" rx="18" fill="#f7f8f4"/>
+<text class="title" x="40" y="51">先看记录，再检查结论能走到哪一步</text>
+<text class="sub" x="40" y="84">原创教学模拟 · 非真实遗址复原 · 物件形状与大小仅作示意</text>
+<rect x="55" y="125" width="455" height="60" rx="4" fill="#d6cbb4"/>
+<rect x="55" y="185" width="455" height="170" fill="#e9d8bc"/>
+<rect x="55" y="355" width="455" height="75" rx="4" fill="#c4b9a5"/>
+<path d="M55 185H510M55 355H510" stroke="#907d64" stroke-width="2" stroke-dasharray="7 4"/>
+<text class="body" x="72" y="161">表层</text><text class="body" x="72" y="217">生活层（题设确认）</text><text class="body" x="72" y="402">下部土层</text>
+<ellipse cx="213" cy="270" rx="9" ry="20" fill="#4c433c" transform="rotate(-25 213 270)"/><path d="M207 254L219 286" stroke="#a99b8f" stroke-width="2"/>
+<ellipse cx="281" cy="290" rx="9" ry="20" fill="#4c433c" transform="rotate(20 281 290)"/><path d="M288 274L274 306" stroke="#a99b8f" stroke-width="2"/>
+<ellipse cx="359" cy="254" rx="9" ry="20" fill="#4c433c" transform="rotate(35 359 254)"/><path d="M369 239L349 269" stroke="#a99b8f" stroke-width="2"/>
+<path d="M368 320L394 285L425 306L411 337L384 341Z" fill="#6e7676" stroke="#3e5358" stroke-width="2"/><path d="M394 285L398 316L411 337M398 316L425 306" stroke="#abb8b7" stroke-width="2" fill="none"/>
+<rect x="560" y="125" width="385" height="305" rx="12" fill="#fff" stroke="#b4c4cb" stroke-width="2"/>
+<text class="label" x="584" y="164">观察记录卡</text><line x1="584" y1="180" x2="920" y2="180" stroke="#b4c4cb" stroke-width="2"/>
+<text class="body" x="584" y="222">碳化稻谷：3粒</text><text class="body" x="584" y="264">石制工具碎片：1件</text>
+<text class="small" x="584" y="315">题设确认：种属、出土层位</text><text class="small" x="584" y="353">未提供：农田、工具具体用途</text><text class="small" x="584" y="384">以及粮食从哪里来</text>
+<text class="label" x="55" y="480">观察任务：指出记录，再追问来源与用途。</text>
+<text class="sub" x="55" y="515">同层出现的物品可以提供线索；两者的具体关系还需要证据。</text>
+</svg>

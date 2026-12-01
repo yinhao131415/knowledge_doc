@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="345" viewBox="0 0 1000 345" role="img" aria-labelledby="title desc">
+<title id="title">公元前年份的比较</title><desc id="desc">公元前344年至公元前221年的等比例时间轴，公元前344年最早，依次经过前300年和前250年，到达前221年。两个端点间隔123年，向右为时间推移。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#253e4d"/></marker></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203b4b}.title{font-size:30px;font-weight:700}.sub{font-size:18px;fill:#556b77}.label{font-size:22px;font-weight:600}.body{font-size:20px}.small{font-size:18px}.line{stroke:#253e4d;stroke-width:3;fill:none}</style>
+<rect width="1000" height="345" rx="18" fill="#f7f8f4"/>
+<text class="title" x="40" y="51">同为公元前：时间向后，年份数字变小</text>
+<text class="sub" x="40" y="84">本图只画公元前344—前221年，刻度按年份比例绘制。</text>
+<path d="M100 173H922" class="line" marker-end="url(#arrow)"/>
+<line x1="120" y1="161" x2="120" y2="187" stroke="#253e4d" stroke-width="3"/><circle cx="120" cy="173" r="8" fill="#547761"/>
+<line x1="391.87" y1="161" x2="391.87" y2="187" stroke="#253e4d" stroke-width="3"/>
+<line x1="700.81" y1="161" x2="700.81" y2="187" stroke="#253e4d" stroke-width="3"/>
+<line x1="880" y1="161" x2="880" y2="187" stroke="#253e4d" stroke-width="3"/><circle cx="880" cy="173" r="8" fill="#aa6d3d"/>
+<text class="label" x="120" y="143" text-anchor="middle">前344年</text><text class="label" x="391.87" y="143" text-anchor="middle">前300年</text><text class="label" x="700.81" y="143" text-anchor="middle">前250年</text><text class="label" x="880" y="143" text-anchor="middle">前221年</text>
+<text class="body" x="120" y="222" text-anchor="middle">方升最初制造</text><text class="body" x="880" y="222" text-anchor="middle">后来加刻诏书</text>
+<path d="M120 253V266H880V253" stroke="#698677" stroke-width="2" fill="none"/>
+<text class="label" x="500" y="302" text-anchor="middle">两个时间点相隔：344－221＝123年</text>
+<text class="sub" x="40" y="332">先确认两个年份都属于公元前，再使用本图的比较方法。</text>
+</svg>
