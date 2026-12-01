@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="254" viewBox="0 0 770 254" role="img" aria-labelledby="title description">
+  <title id="title">赏析句子的三步</title>
+  <desc id="description">以雨后水洼为例。先找比喻，再说倒影清晰，最后从弯腰多看了一眼推知被景象吸引。</desc>
+  <rect x="1" y="1" width="768" height="252" rx="18" fill="#f8f7f3" stroke="#d1cdc2"/>
+  <g fill="#262820" font-family="PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+    <text x="25" y="37" font-size="23" font-weight="700">赏析句子的三步</text>
+    <text x="25" y="66" font-size="17">水洼像一面小镜子，照见了云朵。我弯腰多看了一眼。</text>
+    <g fill="#fff" stroke="#b4b9a7">
+      <rect x="25" y="93" width="225" height="129" rx="12"/>
+      <rect x="272" y="93" width="225" height="129" rx="12"/>
+      <rect x="519" y="93" width="225" height="129" rx="12"/>
+    </g>
+    <g font-size="20" font-weight="700">
+      <text x="43" y="130">1　找写法</text>
+      <text x="290" y="130">2　说特点</text>
+      <text x="537" y="130">3　联系语境</text>
+    </g>
+    <g font-size="17">
+      <text x="43" y="161">用「小镜子」写水洼</text>
+      <text x="43" y="189">是比喻。</text>
+      <text x="290" y="161">「照见了云朵」写出</text>
+      <text x="290" y="189">水面平静、倒影清晰。</text>
+      <text x="537" y="161">「多看了一眼」说明</text>
+      <text x="537" y="189">这个画面吸引了我。</text>
+    </g>
+  </g>
+</svg>

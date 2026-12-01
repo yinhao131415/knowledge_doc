@@ -1,0 +1,9 @@
+{
+  "id": "knowledge-study",
+  "name": "Knowledge Doc 学习空间",
+  "version": "3.1.0",
+  "minAppVersion": "1.4.16",
+  "description": "在知识库内独立答题、查看评测、补学并按计划复习。",
+  "author": "knowledge_doc",
+  "isDesktopOnly": false
+}
