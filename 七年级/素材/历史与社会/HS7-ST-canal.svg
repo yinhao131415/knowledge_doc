@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="650" viewBox="0 0 940 650" role="img" aria-labelledby="title desc"><title id="title">隋唐大运河：把河流连成南北交通网络</title><desc id="desc">展示涿郡、洛阳、江都、余杭与海河、黄河、淮河、长江、钱塘江水系的连接关系。红线为运河连接示意，不是精确路线，不按比例。</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#536b7d"/></marker></defs><rect width="940" height="650" rx="18" fill="#f4f8fb"/><g font-family="Noto Sans CJK SC, sans-serif" fill="#21384c">
+<text x="35" y="43" font-size="25" fill="#21384c" text-anchor="start" font-weight="bold">隋唐大运河：把河流连成南北交通网络</text>
+<text x="35" y="75" font-size="17" fill="#536b7d" text-anchor="start" font-weight="normal">连接关系教学示意 · 不是精确路线图 · 不按比例</text>
+<line x1="890" y1="165" x2="890" y2="112" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="890" y="101" font-size="17" fill="#21384c" text-anchor="middle" font-weight="normal">北</text>
+<path d="M180 157 C330 130 410 169 535 150 S730 138 850 153" fill="none" stroke="#2f719d" stroke-width="8"/>
+<text x="130" y="156" font-size="18" fill="#21384c" text-anchor="end" font-weight="normal">海河水系</text>
+<path d="M180 242 C330 215 410 254 535 235 S730 223 850 238" fill="none" stroke="#2f719d" stroke-width="8"/>
+<text x="130" y="241" font-size="18" fill="#21384c" text-anchor="end" font-weight="normal">黄河</text>
+<path d="M180 327 C330 300 410 339 535 320 S730 308 850 323" fill="none" stroke="#2f719d" stroke-width="8"/>
+<text x="130" y="326" font-size="18" fill="#21384c" text-anchor="end" font-weight="normal">淮河</text>
+<path d="M180 412 C330 385 410 424 535 405 S730 393 850 408" fill="none" stroke="#2f719d" stroke-width="8"/>
+<text x="130" y="411" font-size="18" fill="#21384c" text-anchor="end" font-weight="normal">长江</text>
+<path d="M180 497 C330 470 410 509 535 490 S730 478 850 493" fill="none" stroke="#2f719d" stroke-width="8"/>
+<text x="130" y="496" font-size="18" fill="#21384c" text-anchor="end" font-weight="normal">钱塘江</text>
+<path d="M565 150 L505 235 L565 320 L590 405 L660 490" fill="none" stroke="#b85042" stroke-width="6"/>
+<circle cx="565" cy="150" r="8" fill="#ffffff" stroke="#21384c"/>
+<text x="583" y="137" font-size="20" fill="#21384c" text-anchor="start" font-weight="bold">涿郡</text>
+<text x="583" y="163" font-size="16" fill="#536b7d" text-anchor="start" font-weight="normal">今北京一带</text>
+<circle cx="320" cy="235" r="8" fill="#ffffff" stroke="#21384c"/>
+<text x="338" y="222" font-size="20" fill="#21384c" text-anchor="start" font-weight="bold">洛阳</text>
+<text x="338" y="248" font-size="16" fill="#536b7d" text-anchor="start" font-weight="normal">中心</text>
+<circle cx="590" cy="405" r="8" fill="#ffffff" stroke="#21384c"/>
+<text x="608" y="392" font-size="20" fill="#21384c" text-anchor="start" font-weight="bold">江都</text>
+<text x="608" y="418" font-size="16" fill="#536b7d" text-anchor="start" font-weight="normal">今扬州</text>
+<circle cx="660" cy="490" r="8" fill="#ffffff" stroke="#21384c"/>
+<text x="678" y="477" font-size="20" fill="#21384c" text-anchor="start" font-weight="bold">余杭</text>
+<text x="678" y="503" font-size="16" fill="#536b7d" text-anchor="start" font-weight="normal">今杭州</text>
+<text x="610" y="275" font-size="18" fill="#b85042" text-anchor="start" font-weight="normal">连接不同水系</text>
+<line x1="65" y1="551" x2="110" y2="551" stroke="#2f719d" stroke-width="7"/>
+<text x="125" y="558" font-size="17" fill="#21384c" text-anchor="start" font-weight="normal">河流系统</text>
+<line x1="320" y1="551" x2="365" y2="551" stroke="#b85042" stroke-width="6"/>
+<text x="380" y="558" font-size="17" fill="#21384c" text-anchor="start" font-weight="normal">运河连接</text>
+<circle cx="590" cy="551" r="7" fill="white" stroke="#21384c"/>
+<text x="609" y="558" font-size="17" fill="#21384c" text-anchor="start" font-weight="normal">关键地点</text>
+<text x="35" y="598" font-size="18" fill="#21384c" text-anchor="start" font-weight="normal">读出“网络连通”，不要把红线当成可量距离的地图。</text>
+<text x="35" y="626" font-size="18" fill="#21384c" text-anchor="start" font-weight="normal">船可以顺流或逆流运输；运输方向不等于河水流向。</text>
+</g></svg>

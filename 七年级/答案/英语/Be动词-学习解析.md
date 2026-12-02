@@ -2,6 +2,48 @@
 
 [返回讲义](../../英语/02-Be动词.md)
 
+## 起点检查参考
+
+- EN7-BE-IN1：说的是 girls，多个人；in our class 说明是哪一群女孩，不改变核心词的复数。
+- EN7-BE-IN2：we；they。
+- EN7-BE-IN3：She is kind. 描述性格/状态；She likes music. 表达喜好。后者已有 likes，不再加 is。
+
+## 课内达标任务解析
+
+### 达标任务评分细则
+
+- 语境选用：每空 5 分；接受题干允许的等价形式。空格中已限定备选项时按备选项判断。
+- 信息理解：每题 10 分。单一事实题答案准确得 10 分，信息部分正确得 5 分；题目明确要求两点时每点 5 分；要求“判断并给依据”时判断 4 分、材料依据 6 分。英语表达有小错但意思明确，不重复扣语言分。
+- 连贯表达 40 分：题干四个信息点各 5 分（准确完整 5、部分表达 3、缺失或矛盾 0）；语言 10 分（0–2 处不妨碍理解的语法/搭配错误 10，3–4 处 7，更多但主要意思可辨 4，无法理解 0）；组织 6 分（围绕任务、顺序合理、指代清楚各 2）；书写规范 4 分（大小写 2、拼写与标点 2，每类发现一处扣 1，扣完该类为止）。同一个错误只在对应类别扣一次，不同时扣语法和书写；重复出现的同类错误在错因记录中合并，但量表中的错误数按实际出错位置计算。
+- 纠错：每句 5 分，改正 3 分、依据 2 分。可以用中文解释；意思合理的不同改法可接受。
+- 参考表达展示一种完成方式，不能要求学生复刻词句。建议 50–70 词，不按机械字数判定。若内容完整且自然，较短或较长均可按同一量表评分。
+- A/B 都按“语境 20、理解 30、表达 40、纠错 10”记录。建议总分 ≥80 且各项得分率 ≥60%，并注明是否独立完成。当天看过范文再写，只算学习练习；隔天换 B 材料独立完成才有复测意义。该四项量表不与插件六维成绩混算。
+
+按错因补学：语境错回对应规则与对照例句；理解错在原文圈出证据；表达缺信息先补提纲，语法错只改对应句；纠错说不出理由时比较正确与错误句。复测前不必把整篇讲义重学一遍。
+
+### 达标 A 解析
+
+- EN7-BE-DA1：(1) is；(2) am；(3) are；(4) isn't / is not。最后一空要根据“下午两点开放”判断上午未开放，不能只机械填 is。
+- EN7-BE-DA2：① In Room 203.（10）② Tom and Eric.（各 5）③ No. The library opens / is open at 2 p.m., so it isn't open at 10 a.m.（判断 4、时间依据 6）。用中文说明时间关系也可，不额外要求学生掌握 opens。
+- EN7-BE-DA3：示例：
+
+  > Hello! I am Lina from Class 2, Grade 7. Welcome to our school. The book talk is in Room 203, and I am there to help you. Tom and Eric are helpers in the sports hall. The library is not open this morning, but it is open at two in the afternoon. Please enjoy your visit!
+
+  评分的四点是身份班级、活动地点、两位帮手及位置、开放信息。不能因为学生采用不同句式就扣分；把上午写成开放属于信息错误。
+- EN7-BE-DA4：① is → are，主语核心词 helpers 为复数；② 删除 is，likes 已经是本句的谓语动词。也可改成 Lina is fond of reading.，但无需鼓励超出已学词汇。
+
+### 达标 B 解析
+
+- EN7-BE-DB1：(1) is；(2) are；(3) am；(4) isn't / is not。signs 是复数；Ada 因在家感冒而不在现场。
+- EN7-BE-DB2：① The model bridge.（10）② She is at home with a cold.（10）③ Ada's notes are on the small desk; the photos are on the board.（各 5）。不能把桌子和展板混在一起。
+- EN7-BE-DB3：示例：
+
+  > Welcome to our science corner. I am Jin, your guide today. Our model bridge is ready, and the two signs beside it are in English. The photos are on the board. Ada's notes are on the small desk. Ada is not here because she is at home with a cold. I am happy to answer your questions.
+
+  按题干四点评分；be 的使用服务于身份、状态和位置的说明，不按“出现越多越好”计分。
+- EN7-BE-DB4：① is → are，核心词 photos 为复数，of our bridge 不改变它的数；② doesn't → isn't，问句使用 Is，否定简答也用 be。
+
+
 ## 随堂练习
 
 - EN7-BE-01-Q：am；are
@@ -24,19 +66,19 @@
 
 - EN7-BE-05-Q2：(1) Where is the cat? (2) How old is Mr Wang? (3) Who is your best friend? (4) What colour are your shoes? 理由：地点问 where，年龄问 how old，人问 who，颜色问 what colour；第(3)题问对方时 my 改为 your；shoes 是复数，用 are。
 
-## 六维学习检查解析
+## 快速诊断参考
 
-1. 记忆（10分）：am, is, are。按关键结论与理由核对，合理等价答案均可。
+1. EN7-BE-A1：记忆：am, is, are。按关键结论与理由核对，合理等价答案均可。
 
-2. 理解（20分）：friends是复数主语。按关键结论与理由核对，合理等价答案均可。
+2. EN7-BE-A2：理解：friends是复数主语。按关键结论与理由核对，合理等价答案均可。
 
-3. 基础（20分）：is; are。按关键结论与理由核对，合理等价答案均可。
+3. EN7-BE-A3：基础：is; are。按关键结论与理由核对，合理等价答案均可。
 
-4. 综合（20分）：He isn't at home. Is he at home?。按关键结论与理由核对，合理等价答案均可。
+4. EN7-BE-A4：综合：He isn't at home. Is he at home?。按关键结论与理由核对，合理等价答案均可。
 
-5. 纠错（15分）：They are happy. they用are。按关键结论与理由核对，合理等价答案均可。
+5. EN7-BE-A5：纠错：They are happy. they用are。按关键结论与理由核对，合理等价答案均可。
 
-6. 迁移（15分）：示例：I am twelve. I am a student. I am happy.。按关键结论与理由核对，合理等价答案均可。
+6. EN7-BE-A6：迁移：示例：I am twelve. I am a student. I am happy.。按关键结论与理由核对，合理等价答案均可。
 
 ## 补学建议
 记忆或理解失分先复习概念；基础失分模仿例题后独立完成新题；综合、纠错或迁移失分时说明自己的推理依据，不仅记住答案。

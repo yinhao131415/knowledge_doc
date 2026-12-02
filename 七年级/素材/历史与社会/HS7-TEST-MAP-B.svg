@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="710" viewBox="0 0 880 710" role="img" aria-labelledby="title desc"><title id="title">综合测评B：模拟社区路网</title><desc id="desc">教学模拟，北向上。全部相邻横竖节点之间为道路，每段250米。湿地/公交站/公园,居民区/学校/图书馆,门诊/菜场/老年活动室</desc><rect width="880" height="710" rx="16" fill="#f3f7fb"/><g font-family="Noto Sans CJK SC, Noto Sans CJK JP, Microsoft YaHei, sans-serif" fill="#20354a">
+<text x="32" y="42" font-size="25" text-anchor="start" fill="#20354a" font-weight="bold">综合测评B：模拟社区路网</text>
+<text x="32" y="79" font-size="17" text-anchor="start" fill="#20354a" font-weight="normal">地点位于路口；相邻两路口实际相距 250 米。只沿横竖道路通行。</text>
+<line x1="140" y1="155" x2="540" y2="155" stroke="#c0cfda" stroke-width="12"/>
+<line x1="140" y1="355" x2="540" y2="355" stroke="#c0cfda" stroke-width="12"/>
+<line x1="140" y1="555" x2="540" y2="555" stroke="#c0cfda" stroke-width="12"/>
+<line x1="140" y1="155" x2="140" y2="555" stroke="#c0cfda" stroke-width="12"/>
+<line x1="340" y1="155" x2="340" y2="555" stroke="#c0cfda" stroke-width="12"/>
+<line x1="540" y1="155" x2="540" y2="555" stroke="#c0cfda" stroke-width="12"/>
+<circle cx="140" cy="155" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="71" y="171" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="140" y="195" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">湿地</text>
+<circle cx="340" cy="155" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="271" y="171" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="340" y="195" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">公交站</text>
+<circle cx="540" cy="155" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="471" y="171" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="540" y="195" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">公园</text>
+<circle cx="140" cy="355" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="71" y="371" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="140" y="395" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">居民区</text>
+<circle cx="340" cy="355" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="271" y="371" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="340" y="395" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">学校</text>
+<circle cx="540" cy="355" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="471" y="371" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="540" y="395" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">图书馆</text>
+<circle cx="140" cy="555" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="71" y="571" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="140" y="595" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">门诊</text>
+<circle cx="340" cy="555" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="271" y="571" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="340" y="595" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">菜场</text>
+<circle cx="540" cy="555" r="9" fill="#3976ae" stroke="white" stroke-width="3"/>
+<rect x="471" y="571" width="138" height="34" rx="5" fill="#ffffff"/>
+<text x="540" y="595" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">老年活动室</text>
+<line x1="770" y1="235" x2="770" y2="140" stroke="#486b86" stroke-width="4"/>
+<path d="M770 126 L758 149 L782 149 Z" fill="#285f91"/>
+<text x="770" y="114" font-size="20" text-anchor="middle" fill="#20354a" font-weight="normal">北 N</text>
+<text x="740" y="290" font-size="18" text-anchor="start" fill="#20354a" font-weight="bold">图例</text>
+<line x1="735" y1="321" x2="790" y2="321" stroke="#c0cfda" stroke-width="10"/>
+<text x="800" y="327" font-size="16" text-anchor="start" fill="#20354a" font-weight="normal">道路</text>
+<circle cx="745" cy="365" r="8" fill="#3976ae"/>
+<text x="767" y="371" font-size="16" text-anchor="start" fill="#20354a" font-weight="normal">地点</text>
+<line x1="190" y1="650" x2="390" y2="650" stroke="#20354a" stroke-width="4"/>
+<line x1="190" y1="642" x2="190" y2="658" stroke="#486b86" stroke-width="2"/>
+<line x1="390" y1="642" x2="390" y2="658" stroke="#486b86" stroke-width="2"/>
+<text x="190" y="684" font-size="16" text-anchor="middle" fill="#20354a" font-weight="normal">0</text>
+<text x="390" y="684" font-size="16" text-anchor="middle" fill="#20354a" font-weight="normal">250米</text>
+<text x="500" y="654" font-size="16" text-anchor="start" fill="#20354a" font-weight="normal">横竖路段实距相同</text>
+<text x="500" y="684" font-size="15" text-anchor="start" fill="#5c7182" font-weight="normal">布局示意，不用屏幕厘米测距</text>
+</g></svg>

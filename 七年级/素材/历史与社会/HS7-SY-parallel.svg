@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc"><title id="title">辽宋夏金元：用同年竖线读并立</title><desc id="desc">时间条横轴以公元年份为比例。辽916至1125，北宋960至1127，西夏1038至1227，金1115至1234，南宋1127至1279，元1271至1368。图未列出全部政权。</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#536b7d"/></marker></defs><rect width="1100" height="650" rx="18" fill="#f4f8fb"/><g font-family="Noto Sans CJK SC, sans-serif" fill="#21384c">
+<text x="34" y="42" font-size="25" fill="#21384c" text-anchor="start" font-weight="bold">辽宋夏金元：用同年竖线读并立</text>
+<text x="34" y="74" font-size="17" fill="#536b7d" text-anchor="start" font-weight="normal">横轴为公元年份；条带长度按年份比例绘制。图中未列全部政权。</text>
+<line x1="180.0" y1="113" x2="180.0" y2="485" stroke="#d6e2e9" stroke-width="1"/>
+<text x="180.0" y="103" font-size="16" fill="#21384c" text-anchor="middle" font-weight="normal">900</text>
+<line x1="348.0" y1="113" x2="348.0" y2="485" stroke="#d6e2e9" stroke-width="1"/>
+<text x="348.0" y="103" font-size="16" fill="#21384c" text-anchor="middle" font-weight="normal">1000</text>
+<line x1="516.0" y1="113" x2="516.0" y2="485" stroke="#d6e2e9" stroke-width="1"/>
+<text x="516.0" y="103" font-size="16" fill="#21384c" text-anchor="middle" font-weight="normal">1100</text>
+<line x1="684.0" y1="113" x2="684.0" y2="485" stroke="#d6e2e9" stroke-width="1"/>
+<text x="684.0" y="103" font-size="16" fill="#21384c" text-anchor="middle" font-weight="normal">1200</text>
+<line x1="852.0" y1="113" x2="852.0" y2="485" stroke="#d6e2e9" stroke-width="1"/>
+<text x="852.0" y="103" font-size="16" fill="#21384c" text-anchor="middle" font-weight="normal">1300</text>
+<line x1="1020.0" y1="113" x2="1020.0" y2="485" stroke="#d6e2e9" stroke-width="1"/>
+<text x="1020.0" y="103" font-size="16" fill="#21384c" text-anchor="middle" font-weight="normal">1400</text>
+<text x="40" y="160" font-size="23" fill="#21384c" text-anchor="start" font-weight="bold">辽</text>
+<rect x="206.88" y="135" width="351.12" height="35" rx="5" fill="#467a9e" stroke="none"/>
+<text x="214.88" y="159" font-size="16" fill="white" text-anchor="start" font-weight="normal">916</text>
+<text x="566.0" y="159" font-size="16" fill="#467a9e" text-anchor="start" font-weight="normal">1125</text>
+<text x="40" y="218" font-size="23" fill="#21384c" text-anchor="start" font-weight="bold">北宋</text>
+<rect x="280.8" y="193" width="280.56" height="35" rx="5" fill="#2f806e" stroke="none"/>
+<text x="288.8" y="217" font-size="16" fill="white" text-anchor="start" font-weight="normal">960</text>
+<text x="569.36" y="217" font-size="16" fill="#2f806e" text-anchor="start" font-weight="normal">1127</text>
+<text x="40" y="276" font-size="23" fill="#21384c" text-anchor="start" font-weight="bold">西夏</text>
+<rect x="411.84000000000003" y="251" width="317.52" height="35" rx="5" fill="#a07839" stroke="none"/>
+<text x="419.84000000000003" y="275" font-size="16" fill="white" text-anchor="start" font-weight="normal">1038</text>
+<text x="737.36" y="275" font-size="16" fill="#a07839" text-anchor="start" font-weight="normal">1227</text>
+<text x="40" y="334" font-size="23" fill="#21384c" text-anchor="start" font-weight="bold">金</text>
+<rect x="541.2" y="309" width="199.91999999999996" height="35" rx="5" fill="#8d6196" stroke="none"/>
+<text x="549.2" y="333" font-size="16" fill="white" text-anchor="start" font-weight="normal">1115</text>
+<text x="749.12" y="333" font-size="16" fill="#8d6196" text-anchor="start" font-weight="normal">1234</text>
+<text x="40" y="392" font-size="23" fill="#21384c" text-anchor="start" font-weight="bold">南宋</text>
+<rect x="561.36" y="367" width="255.36" height="35" rx="5" fill="#3e9279" stroke="none"/>
+<text x="569.36" y="391" font-size="16" fill="white" text-anchor="start" font-weight="normal">1127</text>
+<text x="824.72" y="391" font-size="16" fill="#3e9279" text-anchor="start" font-weight="normal">1279</text>
+<text x="40" y="450" font-size="23" fill="#21384c" text-anchor="start" font-weight="bold">元</text>
+<rect x="803.28" y="425" width="162.96000000000004" height="35" rx="5" fill="#a65448" stroke="none"/>
+<text x="811.28" y="449" font-size="16" fill="white" text-anchor="start" font-weight="normal">1271</text>
+<text x="974.24" y="449" font-size="16" fill="#a65448" text-anchor="start" font-weight="normal">1368</text>
+<line x1="516.0" y1="111" x2="516.0" y2="491" stroke="#2f806e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="516.0" y="516" font-size="18" fill="#2f806e" text-anchor="middle" font-weight="bold">1100</text>
+<line x1="600.0" y1="111" x2="600.0" y2="491" stroke="#b26a2c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="600.0" y="516" font-size="18" fill="#b26a2c" text-anchor="middle" font-weight="bold">1150</text>
+<text x="35" y="556" font-size="18" fill="#21384c" text-anchor="start" font-weight="normal">1100年：辽、北宋、西夏同时存在。1150年：金、南宋、西夏同时存在。</text>
+<text x="35" y="592" font-size="17" fill="#21384c" text-anchor="start" font-weight="normal">元条起点采用1271年定国号；1206年为蒙古政权建立，1279年完成统一。</text>
+<text x="35" y="624" font-size="17" fill="#536b7d" text-anchor="start" font-weight="normal">1276年临安陷落与1279年南宋最终灭亡，表示不同事件节点。</text>
+</g></svg>

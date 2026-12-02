@@ -2647,7 +2647,7 @@
       ]
     },
     "e7final": {
-      "title": "七上期末综合",
+      "title": "七上英语 · 阶段复盘",
       "subject": "英语",
       "lesson": "七年级/英语/00-七上复习路线.md",
       "paper": "七年级/英语/七上期末综合-专项测评.md",
@@ -2842,7 +2842,7 @@
           "id": "e7f-a-13"
         },
         {
-          "prompt": "【拔高】阅读短文，选择正确答案。\n\nHi, I'm Chen Yu. I'm thirteen and I'm in Class 5, Grade 7. My school day starts at 7:40, but I usually get to school at 7:20 because I'm on duty this term. I clean the blackboard and open the windows. My favourite subject is biology. Our biology teacher, Mr. Li, often takes us to the school garden. There are many plants there, and we draw them in our notebooks. On Tuesdays and Thursdays I have basketball practice after class. I can't play very well, but my teammates always help me. My friend Ada doesn't like sports. She likes music, and she can play the violin. We often do our homework together in the library before we go home.\n\nWhat can we infer (推断) from the passage?",
+          "prompt": "阅读短文，选择正确答案。\n\nHi, I'm Chen Yu. I'm thirteen and I'm in Class 5, Grade 7. My school day starts at 7:40, but I usually get to school at 7:20 because I'm on duty this term. I clean the blackboard and open the windows. My favourite subject is biology. Our biology teacher, Mr. Li, often takes us to the school garden. There are many plants there, and we draw them in our notebooks. On Tuesdays and Thursdays I have basketball practice after class. I can't play very well, but my teammates always help me. My friend Ada doesn't like sports. She likes music, and she can play the violin. We often do our homework together in the library before we go home.\n\nWhat can we infer (推断) from the passage?",
           "max": 5,
           "point": "E7-FIN-03",
           "type": "choice",
@@ -2858,7 +2858,7 @@
           "id": "e7f-a-14"
         },
         {
-          "prompt": "【拔高】根据答语写出问句（写完整句）。\n— ________________\n— She usually goes to school by bike.（问 Lily 平时怎样上学）",
+          "prompt": "根据答语写出问句（写完整句）。\n— ________________\n— She usually goes to school by bike.（问 Lily 平时怎样上学）",
           "max": 5,
           "point": "E7-FIN-02",
           "type": "text",
@@ -2875,7 +2875,7 @@
           "id": "e7f-a-15"
         },
         {
-          "prompt": "下面句子有一处错误，写出改正后的整句：My sister don't likes milk.",
+          "prompt": "下面句子有两处错误，写出改正后的整句：My sister don't likes milk.",
           "max": 5,
           "point": "E7-FIN-02",
           "type": "text",
@@ -2923,7 +2923,7 @@
           "id": "e7f-a-18"
         },
         {
-          "prompt": "【拔高】书面表达：假如你是李华，给笔友 Tom 写一封邮件，介绍你在新学校交到的一位朋友（可虚构）。要点：\n1. 姓名、年龄、班级；\n2. 外貌或性格（用 be 动词）；\n3. 爱好和日常习惯（至少 2 处第三人称单数，含 1 个频率副词）；\n4. 他/她会做什么（用 can）。\n要求：50–70 词；开头 Dear Tom, 和结尾 Yours, Li Hua 不计入词数。",
+          "prompt": "书面表达：假如你是李华，给笔友 Tom 写一封邮件，介绍你在新学校交到的一位朋友（可虚构）。要点：\n1. 姓名、年龄、班级；\n2. 外貌或性格（用 be 动词）；\n3. 爱好和日常习惯（至少 2 处第三人称单数，含 1 个频率副词）；\n4. 他/她会做什么（用 can）。\n要求：50–70 词；开头 Dear Tom, 和结尾 Yours, Li Hua 不计入词数。",
           "max": 15,
           "point": "E7-FIN-03",
           "type": "rubric",
@@ -3126,7 +3126,7 @@
           "id": "e7f-b-12"
         },
         {
-          "prompt": "【拔高】阅读海报，选择正确答案。\n\nWelcome to Sunshine Community Club!\nDo you want to make new friends this winter? Come and join us!\n- Art Club: Saturday 9:00-11:00. You can draw and make paper animals. Please bring your own colour pencils.\n- Chess Club: Saturday 14:00-16:00. Beginners are welcome. Our teacher, Mr. Brown, can speak Chinese and English.\n- Swimming Club: Sunday 10:00-11:30. Children under 10 must come with a parent.\nEach club is 20 yuan a time. Students with a club card pay only 15 yuan a time.\nPlease don't bring food into the club rooms. Call Ms. Hu at 8526-3047 for more information.\n\nTina has a club card. She goes to the Art Club and the Swimming Club this weekend. How much does she pay?",
+          "prompt": "阅读海报，选择正确答案。\n\nWelcome to Sunshine Community Club!\nDo you want to make new friends this winter? Come and join us!\n- Art Club: Saturday 9:00-11:00. You can draw and make paper animals. Please bring your own colour pencils.\n- Chess Club: Saturday 14:00-16:00. Beginners are welcome. Our teacher, Mr. Brown, can speak Chinese and English.\n- Swimming Club: Sunday 10:00-11:30. Children under 10 must come with a parent.\nEach club is 20 yuan a time. Students with a club card pay only 15 yuan a time.\nPlease don't bring food into the club rooms. Call Ms. Hu at 8526-3047 for more information.\n\nTina has a club card. She goes to the Art Club and the Swimming Club this weekend. How much does she pay?",
           "max": 5,
           "point": "E7-FIN-03",
           "type": "choice",
@@ -3158,7 +3158,7 @@
           "id": "e7f-b-14"
         },
         {
-          "prompt": "【拔高】根据答语写出问句（写完整句）。\n— ________________\n— Twice a month.（问 Mike 多久去看望一次他的祖父母）",
+          "prompt": "根据答语写出问句（写完整句）。\n— ________________\n— Twice a month.（问 Mike 多久去看望一次他的祖父母）",
           "max": 5,
           "point": "E7-FIN-02",
           "type": "text",
@@ -3221,7 +3221,7 @@
           "id": "e7f-b-18"
         },
         {
-          "prompt": "【拔高】书面表达：学校英语报正在征集 My School 主题短文。请介绍你的学校。要点：\n1. 学校里有什么（至少 2 句 there be）；\n2. 你和同学一天的安排（一般现在时，含频率副词）；\n3. 在学校可以做什么（用 can）；\n4. 一条校规（用祈使句）。\n要求：50–70 词，可适当发挥。",
+          "prompt": "书面表达：学校英语报正在征集 My School 主题短文。请介绍你的学校。要点：\n1. 学校里有什么（至少 2 句 there be）；\n2. 你和同学一天的安排（一般现在时，含频率副词）；\n3. 在学校可以做什么（用 can）；\n4. 一条校规（用祈使句）。\n要求：50–70 词，可适当发挥。",
           "max": 15,
           "point": "E7-FIN-03",
           "type": "rubric",
@@ -4075,7 +4075,7 @@
       ]
     },
     "ps": {
-      "title": "一般现在时",
+      "title": "一般现在时 · 规则诊断",
       "subject": "英语",
       "lesson": "七年级/英语/一般现在时/一般现在时.md",
       "paper": "七年级/英语/一般现在时/一般现在时-专项测评.md",
