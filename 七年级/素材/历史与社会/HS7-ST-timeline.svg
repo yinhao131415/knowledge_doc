@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-labelledby="title desc"><title id="title">隋唐：建立、统一和转折不是同一件事</title><desc id="desc">五个关键节点按先后排列，事件间距不按年份比例。581隋建立，589隋完成统一，618唐建立，755安史之乱爆发，907唐灭亡。</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#536b7d"/></marker></defs><rect width="1000" height="440" rx="18" fill="#f4f8fb"/><g font-family="Noto Sans CJK SC, sans-serif" fill="#21384c">
+<text x="36" y="45" font-size="26" fill="#21384c" text-anchor="start" font-weight="bold">隋唐：建立、统一和转折不是同一件事</text>
+<text x="36" y="78" font-size="17" fill="#536b7d" text-anchor="start" font-weight="normal">沿时间向右读；事件间距为排版调整，不按年份比例。</text>
+<line x1="85" y1="174" x2="938" y2="174" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="110" cy="174" r="8" fill="#2f719d" stroke="none"/>
+<text x="110" y="146" font-size="25" fill="#21384c" text-anchor="middle" font-weight="bold">581</text>
+<text x="110" y="215" font-size="19" fill="#21384c" text-anchor="middle" font-weight="normal">隋建立</text>
+<circle cx="285" cy="174" r="8" fill="#2f719d" stroke="none"/>
+<text x="285" y="146" font-size="25" fill="#21384c" text-anchor="middle" font-weight="bold">589</text>
+<text x="285" y="215" font-size="19" fill="#21384c" text-anchor="middle" font-weight="normal">隋完成统一</text>
+<circle cx="470" cy="174" r="8" fill="#2f719d" stroke="none"/>
+<text x="470" y="146" font-size="25" fill="#21384c" text-anchor="middle" font-weight="bold">618</text>
+<text x="470" y="215" font-size="19" fill="#21384c" text-anchor="middle" font-weight="normal">唐建立</text>
+<circle cx="685" cy="174" r="8" fill="#b85042" stroke="none"/>
+<text x="685" y="146" font-size="25" fill="#21384c" text-anchor="middle" font-weight="bold">755</text>
+<text x="685" y="215" font-size="19" fill="#21384c" text-anchor="middle" font-weight="normal">安史之乱爆发</text>
+<circle cx="900" cy="174" r="8" fill="#2f719d" stroke="none"/>
+<text x="900" y="146" font-size="25" fill="#21384c" text-anchor="middle" font-weight="bold">907</text>
+<text x="900" y="215" font-size="19" fill="#21384c" text-anchor="middle" font-weight="normal">唐灭亡</text>
+<rect x="110" y="258" width="360" height="50" rx="8" fill="#dce8f3" stroke="none"/>
+<rect x="470" y="258" width="430" height="50" rx="8" fill="#dcefe8" stroke="none"/>
+<text x="290" y="290" font-size="23" fill="#21384c" text-anchor="middle" font-weight="bold">隋朝</text>
+<text x="685" y="290" font-size="23" fill="#21384c" text-anchor="middle" font-weight="bold">唐朝</text>
+<line x1="685" y1="235" x2="685" y2="323" stroke="#b85042" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="685" y="352" font-size="18" fill="#b85042" text-anchor="middle" font-weight="normal">由盛转衰的重要转折</text>
+<text x="36" y="402" font-size="18" fill="#21384c" text-anchor="start" font-weight="normal">先问“什么事件”，再找“哪一年”；唐朝在安史之乱后仍延续了一百多年。</text>
+</g></svg>

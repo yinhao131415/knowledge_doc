@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img" aria-labelledby="title desc"><title id="title">明初废丞相前后：六部向谁负责</title><desc id="desc">左右两栏比较废丞相前后皇帝、丞相和六部的主要行政负责关系。箭头从办理政务者指向所负责者，不是完整明代官制图。</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#536b7d"/></marker></defs><rect width="1000" height="570" rx="18" fill="#f4f8fb"/><g font-family="Noto Sans CJK SC, sans-serif" fill="#21384c">
+<text x="35" y="42" font-size="25" fill="#21384c" text-anchor="start" font-weight="bold">明初废丞相前后：六部向谁负责</text>
+<text x="35" y="76" font-size="17" fill="#536b7d" text-anchor="start" font-weight="normal">简化主要行政关系 · 箭头指向负责对象 · 未列全部机构</text>
+<line x1="500" y1="110" x2="500" y2="467" stroke="#d6e2e9" stroke-width="2"/>
+<text x="250" y="120" font-size="22" fill="#21384c" text-anchor="middle" font-weight="bold">废除前</text>
+<path d="M185 178 L250 145 L315 178Z" fill="#ecd4b1" stroke="#b26a2c" stroke-width="2"/>
+<rect x="198" y="178" width="104" height="45" rx="1" fill="#f4e8d6" stroke="#b26a2c"/>
+<text x="250" y="207" font-size="23" fill="#21384c" text-anchor="middle" font-weight="bold">皇帝</text>
+<text x="750" y="120" font-size="22" fill="#21384c" text-anchor="middle" font-weight="bold">废除后</text>
+<path d="M685 178 L750 145 L815 178Z" fill="#ecd4b1" stroke="#b26a2c" stroke-width="2"/>
+<rect x="698" y="178" width="104" height="45" rx="1" fill="#f4e8d6" stroke="#b26a2c"/>
+<text x="750" y="207" font-size="23" fill="#21384c" text-anchor="middle" font-weight="bold">皇帝</text>
+<rect x="180" y="282" width="140" height="54" rx="6" fill="#dce9f2" stroke="#2f719d"/>
+<text x="250" y="316" font-size="23" fill="#21384c" text-anchor="middle" font-weight="bold">丞相</text>
+<rect x="130" y="400" width="240" height="54" rx="6" fill="#dceee6" stroke="#2f806e"/>
+<text x="250" y="434" font-size="23" fill="#21384c" text-anchor="middle" font-weight="bold">六部</text>
+<line x1="250" y1="393" x2="250" y2="343" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="250" y1="276" x2="250" y2="232" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="290" y="371" font-size="17" fill="#536b7d" text-anchor="start" font-weight="normal">负责</text>
+<rect x="630" y="400" width="240" height="54" rx="6" fill="#dceee6" stroke="#2f806e"/>
+<text x="750" y="434" font-size="23" fill="#21384c" text-anchor="middle" font-weight="bold">六部</text>
+<line x1="750" y1="392" x2="750" y2="232" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="783" y="312" font-size="18" fill="#2f719d" text-anchor="start" font-weight="normal">直接负责</text>
+<text x="35" y="502" font-size="20" fill="#21384c" text-anchor="start" font-weight="normal">变化：去掉丞相这一层，皇帝更直接掌握中央政务。</text>
+<text x="35" y="540" font-size="18" fill="#536b7d" text-anchor="start" font-weight="normal">边界：六部和其他官员仍办理事务，不是皇帝独自处理每一件事。</text>
+</g></svg>

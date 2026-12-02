@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" role="img" aria-labelledby="title desc"><title id="title">明清生产与人口：增加供给，也面对压力</title><desc id="desc">上半部显示技术水利、作物推广和相对稳定支持粮食供给；下半部人口增加提高粮食土地需求，过度开垦可能影响环境。图是因果关系教学示意而非真实统计。</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#536b7d"/></marker></defs><rect width="1000" height="630" rx="18" fill="#f4f8fb"/><g font-family="Noto Sans CJK SC, sans-serif" fill="#21384c">
+<text x="35" y="42" font-size="25" fill="#21384c" text-anchor="start" font-weight="bold">生产与人口：增加供给，也面对压力</text>
+<text x="35" y="76" font-size="17" fill="#536b7d" text-anchor="start" font-weight="normal">解释关系示意；箭头不表示必然结果，不是人口或产量统计图。</text>
+<path d="M70 160 L290 160 L320 184 L100 184 Z" fill="#dce9c8" stroke="#2f806e" stroke-width="2"/>
+<path d="M70 189 L290 189 L320 213 L100 213 Z" fill="#dce9c8" stroke="#2f806e" stroke-width="2"/>
+<path d="M70 218 L290 218 L320 242 L100 242 Z" fill="#dce9c8" stroke="#2f806e" stroke-width="2"/>
+<line x1="105" y1="154" x2="105" y2="134" stroke="#2f806e" stroke-width="2"/>
+<path d="M105 143 l-6 -6 M105 148 l6 -7" fill="none" stroke="#2f806e" stroke-width="2"/>
+<line x1="133" y1="154" x2="133" y2="134" stroke="#2f806e" stroke-width="2"/>
+<path d="M133 143 l-6 -6 M133 148 l6 -7" fill="none" stroke="#2f806e" stroke-width="2"/>
+<line x1="161" y1="154" x2="161" y2="134" stroke="#2f806e" stroke-width="2"/>
+<path d="M161 143 l-6 -6 M161 148 l6 -7" fill="none" stroke="#2f806e" stroke-width="2"/>
+<line x1="189" y1="154" x2="189" y2="134" stroke="#2f806e" stroke-width="2"/>
+<path d="M189 143 l-6 -6 M189 148 l6 -7" fill="none" stroke="#2f806e" stroke-width="2"/>
+<line x1="217" y1="154" x2="217" y2="134" stroke="#2f806e" stroke-width="2"/>
+<path d="M217 143 l-6 -6 M217 148 l6 -7" fill="none" stroke="#2f806e" stroke-width="2"/>
+<line x1="245" y1="154" x2="245" y2="134" stroke="#2f806e" stroke-width="2"/>
+<path d="M245 143 l-6 -6 M245 148 l6 -7" fill="none" stroke="#2f806e" stroke-width="2"/>
+<line x1="273" y1="154" x2="273" y2="134" stroke="#2f806e" stroke-width="2"/>
+<path d="M273 143 l-6 -6 M273 148 l6 -7" fill="none" stroke="#2f806e" stroke-width="2"/>
+<path d="M55 251 Q180 233 333 255" fill="none" stroke="#2f719d" stroke-width="5"/>
+<text x="195" y="299" font-size="21" fill="#21384c" text-anchor="middle" font-weight="bold">水利、作物与劳动</text>
+<text x="195" y="330" font-size="17" fill="#21384c" text-anchor="middle" font-weight="normal">把条件转化为生产</text>
+<path d="M408 160 L500 115 L592 160Z" fill="#e7cca7" stroke="#b26a2c" stroke-width="2"/>
+<rect x="421" y="160" width="158" height="92" rx="0" fill="#f2e5cc" stroke="#b26a2c"/>
+<path d="M440 238 L440 207 Q455 192 470 207 L470 238 Z" fill="#e5c592" stroke="#b26a2c" stroke-width="2"/>
+<path d="M480 238 L480 207 Q495 192 510 207 L510 238 Z" fill="#e5c592" stroke="#b26a2c" stroke-width="2"/>
+<path d="M520 238 L520 207 Q535 192 550 207 L550 238 Z" fill="#e5c592" stroke="#b26a2c" stroke-width="2"/>
+<text x="500" y="299" font-size="21" fill="#21384c" text-anchor="middle" font-weight="bold">粮食供给改善</text>
+<text x="500" y="330" font-size="17" fill="#21384c" text-anchor="middle" font-weight="normal">支持人口与市场</text>
+<circle cx="723" cy="153" r="13" fill="#2f719d" stroke="none"/>
+<path d="M706 208 L710 176 Q723 166 736 176 L740 208 Z" fill="#d2e6ef" stroke="#2f719d" stroke-width="2"/>
+<line x1="716" y1="208" x2="716" y2="230" stroke="#2f719d" stroke-width="3"/>
+<line x1="730" y1="208" x2="730" y2="230" stroke="#2f719d" stroke-width="3"/>
+<circle cx="775" cy="137" r="13" fill="#2f719d" stroke="none"/>
+<path d="M758 192 L762 160 Q775 150 788 160 L792 192 Z" fill="#d2e6ef" stroke="#2f719d" stroke-width="2"/>
+<line x1="768" y1="192" x2="768" y2="214" stroke="#2f719d" stroke-width="3"/>
+<line x1="782" y1="192" x2="782" y2="214" stroke="#2f719d" stroke-width="3"/>
+<circle cx="827" cy="153" r="13" fill="#2f719d" stroke="none"/>
+<path d="M810 208 L814 176 Q827 166 840 176 L844 208 Z" fill="#d2e6ef" stroke="#2f719d" stroke-width="2"/>
+<line x1="820" y1="208" x2="820" y2="230" stroke="#2f719d" stroke-width="3"/>
+<line x1="834" y1="208" x2="834" y2="230" stroke="#2f719d" stroke-width="3"/>
+<circle cx="879" cy="137" r="13" fill="#2f719d" stroke="none"/>
+<path d="M862 192 L866 160 Q879 150 892 160 L896 192 Z" fill="#d2e6ef" stroke="#2f719d" stroke-width="2"/>
+<line x1="872" y1="192" x2="872" y2="214" stroke="#2f719d" stroke-width="3"/>
+<line x1="886" y1="192" x2="886" y2="214" stroke="#2f719d" stroke-width="3"/>
+<text x="801" y="299" font-size="21" fill="#21384c" text-anchor="middle" font-weight="bold">人口增加</text>
+<text x="801" y="330" font-size="17" fill="#21384c" text-anchor="middle" font-weight="normal">还受社会环境等影响</text>
+<line x1="338" y1="213" x2="397" y2="213" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="602" y1="213" x2="687" y2="213" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M804 352 L804 410 L589 410" fill="none" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="360" y="375" width="225" height="74" rx="8" fill="#f6e8dd" stroke="#b26a2c"/>
+<text x="472" y="405" font-size="19" fill="#21384c" text-anchor="middle" font-weight="bold">粮食与土地需求增加</text>
+<text x="472" y="434" font-size="17" fill="#21384c" text-anchor="middle" font-weight="normal">可能形成资源压力</text>
+<path d="M351 410 L265 410 L265 361" fill="none" stroke="#536b7d" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="92" y="462" font-size="18" fill="#21384c" text-anchor="start" font-weight="normal">继续增产？扩大开垦？</text>
+<text x="92" y="490" font-size="18" fill="#b85042" text-anchor="start" font-weight="normal">要考虑土地与环境代价</text>
+<line x1="38" y1="528" x2="962" y2="528" stroke="#d6e2e9" stroke-width="2"/>
+<text x="38" y="567" font-size="19" fill="#21384c" text-anchor="start" font-weight="normal">总产量增加 ≠ 人均供给一定增加；还要比较人口、分配和生活状况。</text>
+<text x="38" y="600" font-size="18" fill="#536b7d" text-anchor="start" font-weight="normal">若过度开发山地，可能出现水土流失；技术和自然条件都有边界。</text>
+</g></svg>

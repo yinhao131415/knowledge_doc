@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc"><title id="title">模拟遗址剖面：观察与解释</title><desc id="desc">剖面中同一文化层发现柱洞、谷粒和骨制工具的模拟示意。年代和层位可靠性须先核实，不能由此直接确定人口、所有人的职业或全部食物来源。</desc><rect width="1000" height="580" rx="16" fill="#f3f7fb"/><g font-family="Noto Sans CJK SC, Noto Sans CJK JP, Microsoft YaHei, sans-serif" fill="#20354a">
+<text x="30" y="42" font-size="25" text-anchor="start" fill="#20354a" font-weight="bold">模拟遗址剖面：先记录发现，再提出解释</text>
+<text x="30" y="76" font-size="17" text-anchor="start" fill="#5c7182" font-weight="normal">原创教学示意，不是真实发掘记录；不按比例。</text>
+<rect x="50" y="120" width="610" height="58" fill="#b7c99c"/><rect x="50" y="178" width="610" height="150" fill="#d0b18b"/><rect x="50" y="328" width="610" height="100" fill="#af8b67"/>
+<line x1="50" y1="120" x2="660" y2="120" stroke="#58816a" stroke-width="4"/>
+<path d="M125 178 L151 178 L147 285 Q137 304 129 285 Z" fill="#6f513b"/>
+<path d="M200 178 L226 178 L222 285 Q212 304 204 285 Z" fill="#6f513b"/>
+<ellipse cx="340" cy="220" rx="9" ry="4" fill="#513c2a" transform="rotate(-25 340 220)"/>
+<ellipse cx="363" cy="243" rx="9" ry="4" fill="#513c2a" transform="rotate(30 363 243)"/>
+<ellipse cx="331" cy="255" rx="9" ry="4" fill="#513c2a" transform="rotate(-15 331 255)"/>
+<ellipse cx="390" cy="222" rx="9" ry="4" fill="#513c2a" transform="rotate(40 390 222)"/>
+<path d="M505 207 Q525 195 535 216 L558 278 Q549 293 532 281 Z" fill="#ece1c8" stroke="#806b51" stroke-width="3"/>
+<text x="172" y="316" font-size="18" text-anchor="middle" fill="#20354a" font-weight="normal">柱洞</text>
+<text x="363" y="290" font-size="18" text-anchor="middle" fill="#20354a" font-weight="normal">炭化谷粒</text>
+<text x="535" y="316" font-size="18" text-anchor="middle" fill="#20354a" font-weight="normal">骨制工具</text>
+<text x="700" y="155" font-size="19" text-anchor="start" fill="#20354a" font-weight="normal">表层</text>
+<text x="700" y="246" font-size="19" text-anchor="start" fill="#20354a" font-weight="normal">同一文化层</text>
+<text x="700" y="383" font-size="19" text-anchor="start" fill="#20354a" font-weight="normal">下部地层</text>
+<line x1="660" y1="150" x2="680" y2="150" stroke="#486b86" stroke-width="2"/>
+<line x1="660" y1="238" x2="680" y2="238" stroke="#486b86" stroke-width="2"/>
+<line x1="660" y1="378" x2="680" y2="378" stroke="#486b86" stroke-width="2"/>
+<text x="50" y="466" font-size="19" text-anchor="start" fill="#285f91" font-weight="normal">观察：在什么位置、什么层位发现了什么？</text>
+<text x="50" y="506" font-size="18" text-anchor="start" fill="#20354a" font-weight="normal">推测：可能存在建筑、食物利用和生产活动；要核对年代与用途。</text>
+<text x="50" y="548" font-size="18" text-anchor="start" fill="#8b4d17" font-weight="normal">尚不能确定：人口数、人人的职业、是否所有粮食都在当地种植。</text>
+</g></svg>
