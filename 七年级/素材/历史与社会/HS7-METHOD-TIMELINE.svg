@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="535" viewBox="0 0 1000 535" role="img" aria-labelledby="title desc">
+<title id="title">朝代、阶段与事件的位置</title><desc id="desc">周代分为西周和东周，东周包含春秋和战国。商鞅方升最初制造于战国时期秦国，秦统一发生在秦朝起点。阶段条长度不代表持续年数，省略了过渡时期的细节。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#253e4d"/></marker></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#203b4b}.title{font-size:30px;font-weight:700}.sub{font-size:18px;fill:#556b77}.label{font-size:22px;font-weight:600}.body{font-size:20px}.small{font-size:18px}.line{stroke:#253e4d;stroke-width:3;fill:none}</style>
+<rect width="1000" height="535" rx="18" fill="#f7f8f4"/>
+<text class="title" x="40" y="51">先找时间范围，再放入具体事件</text>
+<text class="sub" x="40" y="84">阶段关系示意 · 色带宽度不代表持续年数 · 省略过渡时期细节</text>
+<rect x="60" y="120" width="560" height="45" rx="8" fill="#d8e9de"/><text class="label" x="340" y="150" text-anchor="middle">周代</text>
+<rect x="640" y="120" width="120" height="45" rx="8" fill="#eed6bd"/><text class="label" x="700" y="150" text-anchor="middle">秦朝</text>
+<rect x="780" y="120" width="160" height="45" rx="8" fill="#dce6f1"/><text class="label" x="860" y="150" text-anchor="middle">汉朝</text>
+<path d="M60 176V183H230V176M250 176V183H620V176" stroke="#698677" fill="none" stroke-width="2"/>
+<rect x="60" y="194" width="170" height="44" rx="7" fill="#e2ece5"/><text class="label" x="145" y="224" text-anchor="middle">西周</text>
+<rect x="250" y="194" width="370" height="44" rx="7" fill="#e2ece5"/><text class="label" x="435" y="224" text-anchor="middle">东周</text>
+<rect x="250" y="250" width="170" height="44" rx="7" fill="#edf1e8"/><text class="label" x="335" y="280" text-anchor="middle">春秋</text>
+<rect x="440" y="250" width="180" height="44" rx="7" fill="#edf1e8"/><text class="label" x="530" y="280" text-anchor="middle">战国</text>
+<path d="M60 329H940" class="line" marker-end="url(#arrow)"/><text class="small" x="60" y="363">时间推移</text>
+<circle cx="530" cy="329" r="8" fill="#547761"/><path d="M530 294V392" stroke="#547761" stroke-width="2" stroke-dasharray="5 4"/>
+<text class="label" x="500" y="420" text-anchor="middle">商鞅监制方升</text><text class="body" x="500" y="450" text-anchor="middle">战国时期 · 秦国</text><text class="small" x="500" y="480" text-anchor="middle">公元前344年</text>
+<circle cx="640" cy="329" r="8" fill="#aa6d3d"/><path d="M640 165V375H790V390" stroke="#aa6d3d" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<text class="label" x="790" y="420" text-anchor="middle">秦完成统一</text><text class="body" x="790" y="450" text-anchor="middle">秦朝建立</text><text class="small" x="790" y="480" text-anchor="middle">公元前221年</text>
+<text class="sub" x="40" y="516">“秦国”可以出现在战国；不要仅凭一个“秦”字判断事件属于秦朝。</text>
+</svg>
