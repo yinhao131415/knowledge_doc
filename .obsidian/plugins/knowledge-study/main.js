@@ -160,6 +160,15 @@ function followUpPractice(records, after, points, topic, retryReview = false) {
   return {kind: "practice", point, detail: retryReview ? detail + "练习通过后会重新安排间隔复习。" : detail};
 }
 
+function groupBySubject(topics) {
+  const groups = new Map();
+  for (const topic of topics) {
+    if (!groups.has(topic.subject)) groups.set(topic.subject, []);
+    groups.get(topic.subject).push(topic);
+  }
+  return [...groups.values()];
+}
+
 function studyPlan(topic, attempts, day = today()) {
   const records = attempts.filter(record => record.topic === topic.key);
   const last = kind => records.findLast(record => record.kind === kind);
@@ -861,19 +870,29 @@ class KnowledgeStudy extends Plugin {
       return;
     }
     const cards = root.createDiv({cls: "ks-cards"});
-    for (const topic of topics) this.renderTopic(cards, topic);
+    if (key === "home") {
+      for (const [main, ...others] of groupBySubject(topics)) this.renderTopic(cards, main, others);
+    } else {
+      for (const topic of topics) this.renderTopic(cards, topic);
+    }
     if (key === "home") {
       const footer = root.createDiv({cls: "ks-footer"});
       action(footer, "我的学习记录", () => new StudyHistory(this).open());
     }
   }
 
-  renderTopic(parent, topic) {
+  renderTopic(parent, topic, others = []) {
     const plan = studyPlan(topic, this.state.attempts);
     const card = parent.createDiv({cls: "ks-card", attr: {"data-subject": topic.key}});
     card.createEl("p", {text: topic.subject, cls: "ks-subject"});
     card.createEl("h2", {text: topic.title});
     card.createEl("p", {text: plan.detail, cls: "ks-plan"});
+    const otherPlans = others.map(other => [other, studyPlan(other, this.state.attempts)]);
+    for (const [other, otherPlan] of otherPlans) {
+      if (["review", "result"].includes(otherPlan.kind)) {
+        card.createEl("p", {text: other.title + "：" + otherPlan.detail, cls: "ks-plan ks-plan-extra"});
+      }
+    }
     const actions = card.createDiv({cls: "ks-actions"});
     if (plan.kind === "result") {
       action(actions, "查看待评结果", () => this.openResult(plan.record), true);
@@ -902,6 +921,22 @@ class KnowledgeStudy extends Plugin {
     }
     if (plan.point) select.value = plan.point;
     action(practice, "开始专项练习", () => this.openSession(makeSession(topic, "practice", {point: select.value})));
+
+    for (const [other, otherPlan] of otherPlans) {
+      const block = more.createDiv({cls: "ks-other"});
+      block.createEl("p", {text: "专题 · " + other.title, cls: "ks-subject"});
+      block.createEl("p", {text: otherPlan.detail, cls: "ks-plan"});
+      const row = block.createDiv({cls: "ks-actions"});
+      if (otherPlan.kind === "result") action(row, "查看待评结果", () => this.openResult(otherPlan.record));
+      action(row, "打开图文课", () => this.openLesson(other, otherPlan.point));
+      if (["a", "b", "review", "practice"].includes(otherPlan.kind)) {
+        this.sessionButton(row, makeSession(other, otherPlan.kind, otherPlan));
+      }
+      for (const kind of ["a", "b"]) {
+        if (otherPlan.kind !== kind) this.sessionButton(row, makeSession(other, kind));
+      }
+      action(row, "本专题记录", () => new StudyHistory(this, other).open());
+    }
   }
 
   sessionButton(parent, spec, primary = false) {

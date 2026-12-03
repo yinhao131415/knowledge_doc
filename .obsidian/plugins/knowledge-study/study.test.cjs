@@ -12,7 +12,7 @@ function loadStudy(requestUrl) {
   const obsidian = {MarkdownRenderChild: class {}, Modal: class {}, Plugin: class {}, PluginSettingTab: class {}, Platform: {}, requestUrl};
   const context = {require: () => obsidian, module: {}, setTimeout, clearTimeout, crypto: {randomUUID}};
   return vm.runInNewContext(pluginSource +
-    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment})", context);
+    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject})", context);
 }
 const core = loadStudy();
 const topics = core.validateBank(JSON.parse(fs.readFileSync(path.join(__dirname, "bank.json"), "utf8")));
@@ -151,4 +151,14 @@ test("AI marks accept only bounded rubric scores and surface a malformed respons
   await assert.rejects(local.score(11435, "qwen3:4b", subject, "原点"), /评分格式无效/);
   awards.criterion_1.points = 2;
   await assert.rejects(local.score(11435, "qwen3:4b", subject, "原点"), /评分格式无效/);
+});
+
+test("home shows one card per subject with the final review first", () => {
+  const groups = core.groupBySubject(Object.values(topics));
+  const subjects = groups.map(group => group[0].subject);
+  assert.equal(new Set(subjects).size, subjects.length);
+  for (const group of groups) {
+    assert.ok(group.every(topic => topic.subject === group[0].subject));
+    assert.match(group[0].key, /final$/);
+  }
 });
