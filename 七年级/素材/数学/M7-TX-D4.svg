@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><rect width="720" height="330" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">D4 角的多解与双角平分线：射线在角内还是角外</text>
+<text x="360" y="56" font-size="14">例：∠AOB = 80°，∠BOC = 30°，求 ∠AOC</text>
+<path d="M60.0 196.0L160.0 196.0" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="176" y="201" font-size="15" font-weight="bold">A</text>
+<path d="M60.0 196.0L77.4 97.5" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="80.1432" y="86.7623" font-size="15" font-weight="bold">B</text>
+<path d="M60.0 196.0L124.3 119.4" stroke="#2e7d4f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="134.563" y="112.139" font-size="15" fill="#2e7d4f" font-weight="bold">C</text>
+<circle cx="60" cy="196" r="4.5" fill="#20354a"/>
+<text x="60" y="214" font-size="14" font-weight="bold">O</text>
+<path d="M86.0 196.0A26 26 0 0 0 64.5 170.4" stroke="#3976ae" stroke-width="2" fill="none"/>
+<path d="M85.7 165.4A40 40 0 0 0 66.9 156.6" stroke="#2e7d4f" stroke-width="2.5" fill="none"/>
+<text x="100" y="240" font-size="13.5" fill="#2e7d4f" font-weight="bold">① OC 在 ∠AOB 内部</text>
+<text x="100" y="260" font-size="13.5" font-weight="bold">∠AOC = 80° − 30° = 50°</text>
+<path d="M310.0 196.0L410.0 196.0" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="426" y="201" font-size="15" font-weight="bold">A</text>
+<path d="M310.0 196.0L327.4 97.5" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="330.143" y="86.7623" font-size="15" font-weight="bold">B</text>
+<path d="M310.0 196.0L275.8 102.0" stroke="#b9770e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="270.326" y="91.9957" font-size="15" fill="#b9770e" font-weight="bold">C</text>
+<circle cx="310" cy="196" r="4.5" fill="#20354a"/>
+<text x="310" y="214" font-size="14" font-weight="bold">O</text>
+<path d="M336.0 196.0A26 26 0 0 0 314.5 170.4" stroke="#3976ae" stroke-width="2" fill="none"/>
+<path d="M316.9 156.6A40 40 0 0 0 296.3 158.4" stroke="#b9770e" stroke-width="2.5" fill="none"/>
+<text x="350" y="240" font-size="13.5" fill="#b9770e" font-weight="bold">② OC 在 ∠AOB 外部</text>
+<text x="350" y="260" font-size="13.5" font-weight="bold">∠AOC = 80° + 30° = 110°</text>
+<path d="M540.0 196.0L640.0 196.0" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="656" y="201" font-size="15" font-weight="bold">A</text>
+<path d="M540.0 196.0L557.4 97.5" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="560.143" y="86.7623" font-size="15" font-weight="bold">B</text>
+<path d="M540.0 196.0L604.3 119.4" stroke="#2e7d4f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="614.563" y="112.139" font-size="15" fill="#2e7d4f" font-weight="bold">C</text>
+<circle cx="540" cy="196" r="4.5" fill="#20354a"/>
+<text x="540" y="214" font-size="14" font-weight="bold">O</text>
+<path d="M566.0 196.0A26 26 0 0 0 544.5 170.4" stroke="#3976ae" stroke-width="2" fill="none"/>
+<path d="M565.7 165.4A40 40 0 0 0 546.9 156.6" stroke="#2e7d4f" stroke-width="2.5" fill="none"/>
+<path d="M540.0 196.0L623.4 157.1" stroke="#c0392b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="634.256" y="157.048" font-size="13" fill="#c0392b" font-weight="bold">M</text>
+<path d="M540.0 196.0L578.9 112.6" stroke="#c0392b" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="583.952" y="106.744" font-size="13" fill="#c0392b" font-weight="bold">N</text>
+<text x="580" y="240" font-size="13.5" fill="#2e7d4f" font-weight="bold">双平分线：OM、ON 平分</text>
+<text x="580" y="260" font-size="13.5" font-weight="bold">∠MON = ½∠AOB = 40°</text>
+<text x="580" y="276" font-size="12">（∠AOC 与 ∠BOC）</text>
+<rect x="20" y="286" width="680" height="32" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="307" font-size="12.8" font-weight="bold">和线段完全对应：线段的“点在线段上/延长线上” ↔ 角的“射线在角内/角外”；双中点 ↔ 双角平分线</text>
+</g></svg>

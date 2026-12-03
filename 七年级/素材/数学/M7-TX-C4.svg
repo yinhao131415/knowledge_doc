@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><rect width="720" height="330" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">C4 折返与分段运动：先算“到头”的时刻，再分段写式子</text>
+<text x="360" y="56" font-size="13.2">例：P 从 A(−2) 出发，以每秒 3 个单位向右运动到 B(10) 后立即以原速返回 A</text>
+<path d="M68.0 138.0L656.0 138.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M656.0 138.0L647.3 143.3L647.3 132.7Z" fill="#20354a"/>
+<path d="M90.0 133.0L90.0 143.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="90" y="160" font-size="12">−2</text>
+<path d="M180.0 133.0L180.0 143.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="180" y="160" font-size="12">0</text>
+<path d="M270.0 133.0L270.0 143.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="270" y="160" font-size="12">2</text>
+<path d="M360.0 133.0L360.0 143.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="360" y="160" font-size="12">4</text>
+<path d="M450.0 133.0L450.0 143.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="450" y="160" font-size="12">6</text>
+<path d="M540.0 133.0L540.0 143.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="540" y="160" font-size="12">8</text>
+<path d="M630.0 133.0L630.0 143.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="630" y="160" font-size="12">10</text>
+<circle cx="90" cy="138" r="4.5" fill="#20354a"/>
+<text x="90" y="90" font-size="15" font-weight="bold">A</text>
+<circle cx="630" cy="138" r="4.5" fill="#20354a"/>
+<text x="630" y="90" font-size="15" font-weight="bold">B</text>
+<path d="M90.0 112.0L626.0 112.0" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M626.0 112.0L615.9 118.1L615.9 105.9Z" fill="#3976ae"/>
+<text x="360" y="104" font-size="12.8" fill="#3976ae" font-weight="bold">去：12 ÷ 3 = 4 秒</text>
+<path d="M630.0 124.0L94.0 124.0" stroke="#b9770e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M94.0 124.0L104.1 117.9L104.1 130.1Z" fill="#b9770e"/>
+<path d="M110.0 200.0L610.0 200.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M610.0 200.0L601.3 205.3L601.3 194.7Z" fill="#20354a"/>
+<path d="M110.0 200.0L360.0 200.0" stroke="#3976ae" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M360.0 200.0L598.0 200.0" stroke="#b9770e" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M110.0 190.0L110.0 210.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="110" y="228" font-size="12.8">t = 0</text>
+<path d="M360.0 190.0L360.0 210.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="360" y="228" font-size="12.8">t = 4（到 B）</text>
+<path d="M598.0 190.0L598.0 210.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="598" y="228" font-size="12.8">t = 8（回到 A）</text>
+<text x="60" y="205" font-size="13.5" font-weight="bold">时间</text>
+<rect x="20" y="242" width="334" height="76" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 242h318a8 8 0 0 1 8 8v20h-334v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="187" y="262" font-size="15" fill="#3976ae" font-weight="bold">去程：0 ≤ t ≤ 4</text>
+<text x="187" y="290" font-size="13.2" font-weight="bold">P = −2 + 3t</text>
+<text x="187" y="310" font-size="13.2">从 A 出发，向右，加</text>
+<rect x="366" y="242" width="334" height="76" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M374 242h318a8 8 0 0 1 8 8v20h-334v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="533" y="262" font-size="15" fill="#b9770e" font-weight="bold">返程：4 &lt; t ≤ 8</text>
+<text x="533" y="290" font-size="13.2" font-weight="bold">P = 10 − 3(t − 4) = 22 − 3t</text>
+<text x="533" y="310" font-size="13.2">从 B 出发，已返回 (t − 4) 秒，减</text>
+</g></svg>

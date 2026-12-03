@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310"><rect width="720" height="310" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">A2 绝对值分类讨论：先全部列出，再用条件筛掉</text>
+<text x="360" y="58" font-size="15">例：|a| = 3，|b| = 2，且 a &lt; b，求 a + b</text>
+<rect x="40" y="150" width="90" height="36" rx="8" fill="#e3eef8" stroke="#3976ae" stroke-width="1.2"/>
+<text x="85" y="174" font-size="15" font-weight="bold">|a| = 3</text>
+<path d="M130.0 168.0L190.0 110.0" stroke="#3976ae" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="190" y="92" width="90" height="36" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.2"/>
+<text x="235" y="116" font-size="15">a = 3</text>
+<path d="M130.0 168.0L190.0 226.0" stroke="#3976ae" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="190" y="208" width="90" height="36" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.2"/>
+<text x="235" y="232" font-size="15">a = −3</text>
+<path d="M280.0 110.0L340.0 82.0" stroke="#2e7d4f" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="340" y="65" width="90" height="34" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="385" y="87" font-size="15">b = 2</text>
+<text x="450" y="87" font-size="14" text-anchor="start" fill="#c0392b">✗ 3 &lt; 2 不成立</text>
+<path d="M280.0 110.0L340.0 138.0" stroke="#2e7d4f" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="340" y="121" width="90" height="34" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="385" y="143" font-size="15">b = −2</text>
+<text x="450" y="143" font-size="14" text-anchor="start" fill="#c0392b">✗ 3 &lt; −2 不成立</text>
+<path d="M280.0 226.0L340.0 198.0" stroke="#2e7d4f" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="340" y="181" width="90" height="34" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="385" y="203" font-size="15">b = 2</text>
+<text x="450" y="203" font-size="14" text-anchor="start" fill="#2e7d4f">✓ −3 &lt; 2 成立</text>
+<rect x="590" y="182" width="110" height="32" rx="16.0" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="645" y="203.04" font-size="14" font-weight="bold">a + b = −1</text>
+<path d="M280.0 226.0L340.0 254.0" stroke="#2e7d4f" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="340" y="237" width="90" height="34" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="385" y="259" font-size="15">b = −2</text>
+<text x="450" y="259" font-size="14" text-anchor="start" fill="#2e7d4f">✓ −3 &lt; −2 成立</text>
+<rect x="590" y="238" width="110" height="32" rx="16.0" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="645" y="259.04" font-size="14" font-weight="bold">a + b = −5</text>
+<text x="360" y="296" font-size="14" fill="#b9770e" font-weight="bold">两个绝对值 → 2 × 2 = 4 种组合；条件（a &lt; b、ab &lt; 0、a + b &gt; 0 …）负责筛选</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">A5 整体代入：求不出 x，就把“一块式子”当成一个数</text>
+<text x="360" y="58" font-size="15">例：已知 x² − 2x = 3，求 2x² − 4x + 5 的值</text>
+<rect x="20" y="74" width="212" height="112" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 74h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="126" y="94" font-size="15" fill="#3976ae" font-weight="bold">① 找</text>
+<text x="126" y="123" font-size="13.5">目标式里哪几项</text>
+<text x="126" y="144" font-size="13.5">和已知式“长得像”</text>
+<text x="126" y="165" font-size="13.5" font-weight="bold">2x² − 4x 对应 x² − 2x</text>
+<path d="M235.0 130.0L251.0 130.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M251.0 130.0L242.3 135.3L242.3 124.7Z" fill="#20354a"/>
+<rect x="254" y="74" width="212" height="112" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M262 74h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="360" y="94" font-size="15" fill="#2e7d4f" font-weight="bold">② 凑</text>
+<text x="360" y="123" font-size="13.5">提出倍数，凑成已知式</text>
+<text x="360" y="144" font-size="13.5">（添括号注意符号）</text>
+<text x="360" y="165" font-size="13.5" font-weight="bold">2(x² − 2x) + 5</text>
+<path d="M469.0 130.0L485.0 130.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M485.0 130.0L476.3 135.3L476.3 124.7Z" fill="#20354a"/>
+<rect x="488" y="74" width="212" height="112" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M496 74h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="594" y="94" font-size="15" fill="#b9770e" font-weight="bold">③ 代</text>
+<text x="594" y="123" font-size="13.5">把括号整体换成数</text>
+<text x="594" y="144" font-size="13.5"></text>
+<text x="594" y="165" font-size="13.5" font-weight="bold">2 × 3 + 5 = 11</text>
+<rect x="20" y="202" width="680" height="84" rx="8" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="360" y="224" font-size="14.5" fill="#b9770e" font-weight="bold">三种常见变形</text>
+<text x="360" y="247" font-size="13.5">相反数型：已知 a − b = 2，求 b − a → b − a = −(a − b) = −2</text>
+<text x="360" y="266" font-size="13.5">加减凑型：已知 a − b = 2，b − c = 3，求 a − c → 两式相加得 a − c = 5</text>
+<text x="360" y="281" font-size="13.5"></text>
+</g></svg>

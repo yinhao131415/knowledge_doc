@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">B1 含参方程四问：解代进去一定成立</text>
+<rect x="20" y="48" width="161" height="196" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="100.5" y="68" font-size="15" fill="#3976ae" font-weight="bold">已知解，求参数</text>
+<text x="100.5" y="103" font-size="13">x = 2 是方程</text>
+<text x="100.5" y="130" font-size="13">3x − a = 2x + 1 的解</text>
+<text x="100.5" y="157" font-size="13" font-weight="bold">做法：把解代入</text>
+<text x="100.5" y="184" font-size="13">6 − a = 5</text>
+<text x="100.5" y="211" font-size="13" font-weight="bold">a = 1</text>
+<rect x="193" y="48" width="161" height="196" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M201 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="273.5" y="68" font-size="15" fill="#2e7d4f" font-weight="bold">两方程同解</text>
+<text x="273.5" y="103" font-size="13">2x − 4 = 0 与</text>
+<text x="273.5" y="130" font-size="13">3x + k = 1 的解相同</text>
+<text x="273.5" y="157" font-size="13" font-weight="bold">做法：先解没参数的</text>
+<text x="273.5" y="184" font-size="13">x = 2，代入另一个</text>
+<text x="273.5" y="211" font-size="13" font-weight="bold">6 + k = 1，k = −5</text>
+<rect x="366" y="48" width="161" height="196" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M374 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="446.5" y="68" font-size="15" fill="#b9770e" font-weight="bold">解是整数</text>
+<text x="446.5" y="103" font-size="13">(k + 1)x = 6，x 是</text>
+<text x="446.5" y="130" font-size="13">正整数，k 是整数</text>
+<text x="446.5" y="157" font-size="13" font-weight="bold">做法：x = 6/(k + 1)</text>
+<text x="446.5" y="184" font-size="13">k + 1 取 6 的正因数</text>
+<text x="446.5" y="211" font-size="13" font-weight="bold">k = 0, 1, 2, 5</text>
+<rect x="539" y="48" width="161" height="196" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.4"/>
+<path d="M547 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#fbe6e3"/>
+<text x="619.5" y="68" font-size="15" fill="#c0392b" font-weight="bold">看错题</text>
+<text x="619.5" y="103" font-size="13">把 +a 看成 −a（或</text>
+<text x="619.5" y="130" font-size="13">去分母漏乘）得错解</text>
+<text x="619.5" y="157" font-size="13" font-weight="bold">做法：错解代入错方程</text>
+<text x="619.5" y="184" font-size="13">求出参数 a</text>
+<text x="619.5" y="211" font-size="13" font-weight="bold">再解正确的方程</text>
+<rect x="20" y="254" width="680" height="34" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="276" font-size="14" font-weight="bold">共同点：把“解”或“用参数表示的解”代回方程，得到一个关于参数的新方程</text>
+</g></svg>

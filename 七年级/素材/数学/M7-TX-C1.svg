@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">C1 动点怎么表示：起点 ± 速度 × 时间，距离 = 两数差的绝对值</text>
+<path d="M48.0 128.0L676.0 128.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M676.0 128.0L667.3 133.3L667.3 122.7Z" fill="#20354a"/>
+<path d="M70.0 123.0L70.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="70" y="150" font-size="13">−4</text>
+<path d="M142.5 123.0L142.5 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="142.5" y="150" font-size="13">−2</text>
+<path d="M215.0 123.0L215.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="215" y="150" font-size="13">0</text>
+<path d="M287.5 123.0L287.5 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="287.5" y="150" font-size="13">2</text>
+<path d="M360.0 123.0L360.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="360" y="150" font-size="13">4</text>
+<path d="M432.5 123.0L432.5 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="432.5" y="150" font-size="13">6</text>
+<path d="M505.0 123.0L505.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="505" y="150" font-size="13">8</text>
+<path d="M577.5 123.0L577.5 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="577.5" y="150" font-size="13">10</text>
+<path d="M650.0 123.0L650.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="650" y="150" font-size="13">12</text>
+<circle cx="142.5" cy="128" r="4.5" fill="#3976ae"/>
+<text x="142.5" y="116" font-size="15" fill="#3976ae" font-weight="bold">A</text>
+<circle cx="577.5" cy="128" r="4.5" fill="#2e7d4f"/>
+<text x="577.5" y="116" font-size="15" fill="#2e7d4f" font-weight="bold">B</text>
+<path d="M142.5 88.0L305.6 88.0" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M305.6 88.0L295.5 94.1L295.5 81.9Z" fill="#3976ae"/>
+<text x="229.5" y="80" font-size="12.8" fill="#3976ae" font-weight="bold">P：每秒 3 个单位，向右</text>
+<path d="M577.5 88.0L468.8 88.0" stroke="#2e7d4f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M468.8 88.0L478.9 81.9L478.9 94.1Z" fill="#2e7d4f"/>
+<text x="526.75" y="80" font-size="12.8" fill="#2e7d4f" font-weight="bold">Q：每秒 2 个单位，向左</text>
+<rect x="20" y="170" width="218.667" height="86" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 170h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="129.333" y="190" font-size="15" fill="#3976ae" font-weight="bold">向右走：加</text>
+<text x="129.333" y="219" font-size="13">起点 + 速度 × t</text>
+<text x="129.333" y="240" font-size="13" font-weight="bold">P 表示的数：−2 + 3t</text>
+<rect x="250.667" y="170" width="218.667" height="86" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M258.667 170h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="360" y="190" font-size="15" fill="#2e7d4f" font-weight="bold">向左走：减</text>
+<text x="360" y="219" font-size="13">起点 − 速度 × t</text>
+<text x="360" y="240" font-size="13" font-weight="bold">Q 表示的数：10 − 2t</text>
+<rect x="481.333" y="170" width="218.667" height="86" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.4"/>
+<path d="M489.333 170h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#fbe6e3"/>
+<text x="590.667" y="190" font-size="15" fill="#c0392b" font-weight="bold">两点距离</text>
+<text x="590.667" y="219" font-size="13">大数 − 小数；不知谁大就加 | |</text>
+<text x="590.667" y="240" font-size="13" font-weight="bold">PQ = |(−2 + 3t) − (10 − 2t)|</text>
+<rect x="20" y="268" width="680" height="40" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="293" font-size="14" font-weight="bold">PQ = |5t − 12|：所有“相遇、相距、中点、定值”问题，都从这三个式子出发</text>
+</g></svg>

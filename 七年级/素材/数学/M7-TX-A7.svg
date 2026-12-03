@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><rect width="720" height="330" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">A7 找规律三类：等差型、平方（累加）型、周期型</text>
+<rect x="20" y="48" width="218" height="220" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 48h202a8 8 0 0 1 8 8v20h-218v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="129" y="68" font-size="15" fill="#3976ae" font-weight="bold">等差型：每次多固定的数</text>
+<path d="M34.0 90.0L56.0 90.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M34.0 112.0L56.0 112.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M34.0 90.0L34.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M56.0 90.0L56.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M72.0 90.0L94.0 90.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M72.0 112.0L94.0 112.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M94.0 90.0L116.0 90.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M94.0 112.0L116.0 112.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M72.0 90.0L72.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M94.0 90.0L94.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M116.0 90.0L116.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M134.0 90.0L156.0 90.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M134.0 112.0L156.0 112.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M156.0 90.0L178.0 90.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M156.0 112.0L178.0 112.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M178.0 90.0L200.0 90.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M178.0 112.0L200.0 112.0" stroke="#3976ae" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M134.0 90.0L134.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M156.0 90.0L156.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M178.0 90.0L178.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M200.0 90.0L200.0 112.0" stroke="#b9770e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="45" y="132" font-size="14">4</text>
+<text x="94" y="132" font-size="14">7</text>
+<text x="167" y="132" font-size="14">10</text>
+<text x="129" y="160" font-size="13.5">相邻的差都是 3</text>
+<text x="129" y="184" font-size="15" fill="#3976ae" font-weight="bold">第 n 个 = 3n + 1</text>
+<text x="129" y="210" font-size="12.8">写法：差 × n +（首项 − 差）</text>
+<text x="129" y="234" font-size="12.8">写完代 n = 1、2 检验</text>
+<rect x="251" y="48" width="218" height="220" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M259 48h202a8 8 0 0 1 8 8v20h-218v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="360" y="68" font-size="15" fill="#2e7d4f" font-weight="bold">平方 / 累加型：差在变大</text>
+<circle cx="279" cy="92" r="4" fill="#2e7d4f"/>
+<circle cx="321" cy="92" r="4" fill="#2e7d4f"/>
+<circle cx="314.5" cy="103.31" r="4" fill="#2e7d4f"/>
+<circle cx="327.5" cy="103.31" r="4" fill="#2e7d4f"/>
+<circle cx="373" cy="92" r="4" fill="#2e7d4f"/>
+<circle cx="366.5" cy="103.31" r="4" fill="#2e7d4f"/>
+<circle cx="379.5" cy="103.31" r="4" fill="#2e7d4f"/>
+<circle cx="360" cy="114.62" r="4" fill="#2e7d4f"/>
+<circle cx="373" cy="114.62" r="4" fill="#2e7d4f"/>
+<circle cx="386" cy="114.62" r="4" fill="#2e7d4f"/>
+<circle cx="433" cy="92" r="4" fill="#2e7d4f"/>
+<circle cx="426.5" cy="103.31" r="4" fill="#2e7d4f"/>
+<circle cx="439.5" cy="103.31" r="4" fill="#2e7d4f"/>
+<circle cx="420" cy="114.62" r="4" fill="#2e7d4f"/>
+<circle cx="433" cy="114.62" r="4" fill="#2e7d4f"/>
+<circle cx="446" cy="114.62" r="4" fill="#2e7d4f"/>
+<circle cx="413.5" cy="125.93" r="4" fill="#2e7d4f"/>
+<circle cx="426.5" cy="125.93" r="4" fill="#2e7d4f"/>
+<circle cx="439.5" cy="125.93" r="4" fill="#2e7d4f"/>
+<circle cx="452.5" cy="125.93" r="4" fill="#2e7d4f"/>
+<text x="279" y="152" font-size="14">1</text>
+<text x="321" y="152" font-size="14">3</text>
+<text x="373" y="152" font-size="14">6</text>
+<text x="433" y="152" font-size="14">10</text>
+<text x="360" y="176" font-size="12.8">差是 2、3、4…（差的差固定）</text>
+<text x="360" y="200" font-size="15" fill="#2e7d4f" font-weight="bold">第 n 个 = n(n + 1)/2</text>
+<text x="360" y="224" font-size="12.8">试 n²、n(n+1)、n(n+1)/2</text>
+<text x="360" y="246" font-size="12.8">或写成 1 + 2 + … + n 再求和</text>
+<rect x="482" y="48" width="218" height="220" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M490 48h202a8 8 0 0 1 8 8v20h-218v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="591" y="68" font-size="15" fill="#b9770e" font-weight="bold">周期型：几个一循环</text>
+<circle cx="544" cy="138" r="34" fill="none" stroke="#b9770e" stroke-width="2"/>
+<circle cx="544" cy="104" r="12" fill="#ffffff" stroke="#b9770e" stroke-width="1.5"/>
+<text x="544" y="109" font-size="14" font-weight="bold">3</text>
+<circle cx="578" cy="138" r="12" fill="#ffffff" stroke="#b9770e" stroke-width="1.5"/>
+<text x="578" y="143" font-size="14" font-weight="bold">9</text>
+<circle cx="544" cy="172" r="12" fill="#ffffff" stroke="#b9770e" stroke-width="1.5"/>
+<text x="544" y="177" font-size="14" font-weight="bold">7</text>
+<circle cx="510" cy="138" r="12" fill="#ffffff" stroke="#b9770e" stroke-width="1.5"/>
+<text x="510" y="143" font-size="14" font-weight="bold">1</text>
+<text x="642" y="108" font-size="12.8">3¹, 3², 3³, 3⁴</text>
+<text x="642" y="128" font-size="12.8">的个位数字</text>
+<text x="642" y="152" font-size="13.5" fill="#b9770e" font-weight="bold">4 个一循环</text>
+<text x="591" y="204" font-size="13.5">2026 ÷ 4 = 506 …… 2</text>
+<text x="591" y="226" font-size="14" fill="#b9770e" font-weight="bold">余 2 → 取第 2 个：9</text>
+<text x="591" y="248" font-size="12.8">余 0 → 取最后一个</text>
+<rect x="20" y="280" width="680" height="38" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="304" font-size="13.8" font-weight="bold">统一做法：列表写出前 4～5 项 → 看相邻的差（或看是否循环）→ 写出含 n 的式子 → 代回检验</text>
+</g></svg>

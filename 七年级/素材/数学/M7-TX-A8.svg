@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280"><rect width="720" height="280" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">A8 新定义运算：对号入座，照着规则翻译</text>
+<text x="360" y="58" font-size="15">例：规定 a※b = ab − a + b，求 2※(−3) 和 (1※2)※(−1)</text>
+<rect x="20" y="74" width="212" height="112" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 74h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="126" y="94" font-size="15" fill="#3976ae" font-weight="bold">① 对号入座</text>
+<text x="126" y="123" font-size="13.5">谁是 a，谁是 b</text>
+<text x="126" y="144" font-size="13.5">（位置不能换）</text>
+<text x="126" y="165" font-size="13.5" font-weight="bold">a = 2，b = −3</text>
+<path d="M235.0 130.0L251.0 130.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M251.0 130.0L242.3 135.3L242.3 124.7Z" fill="#20354a"/>
+<rect x="254" y="74" width="212" height="112" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M262 74h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="360" y="94" font-size="15" fill="#2e7d4f" font-weight="bold">② 照抄规则代入</text>
+<text x="360" y="123" font-size="13.5">负数、式子代入</text>
+<text x="360" y="144" font-size="13.5">一律加括号</text>
+<text x="360" y="165" font-size="13.5" font-weight="bold">2×(−3) − 2 + (−3)</text>
+<path d="M469.0 130.0L485.0 130.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M485.0 130.0L476.3 135.3L476.3 124.7Z" fill="#20354a"/>
+<rect x="488" y="74" width="212" height="112" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M496 74h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="594" y="94" font-size="15" fill="#b9770e" font-weight="bold">③ 按有理数算</text>
+<text x="594" y="123" font-size="13.5">有括号的先算</text>
+<text x="594" y="144" font-size="13.5">括号里的“新运算”</text>
+<text x="594" y="165" font-size="13.5" font-weight="bold">结果 = −11</text>
+<rect x="20" y="200" width="680" height="66" rx="8" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="360" y="224" font-size="14">(1※2)※(−1)：先算 1※2 = 2 − 1 + 2 = 3，再算 3※(−1) = −3 − 3 + (−1) = −7</text>
+<text x="360" y="250" font-size="13.8" fill="#b9770e" font-weight="bold">新运算一般不满足交换律、结合律：a※b 与 b※a 要分别算，不能想当然</text>
+</g></svg>

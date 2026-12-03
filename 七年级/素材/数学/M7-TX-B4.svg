@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360"><rect width="720" height="360" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">B4 分段计费与方案选择：先找分界点</text>
+<rect x="20" y="48" width="680" height="146" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 48h664a8 8 0 0 1 8 8v20h-680v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="360" y="68" font-size="15" fill="#3976ae" font-weight="bold">分段计费：先算每个分界点的“累计费用”，判断落在哪一段</text>
+<path d="M60.0 124.0L470.0 124.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M470.0 124.0L461.3 129.3L461.3 118.7Z" fill="#20354a"/>
+<path d="M60.0 124.0L225.0 124.0" stroke="#2e7d4f" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="142.5" y="108" font-size="13.5" fill="#2e7d4f" font-weight="bold">2 元/吨</text>
+<path d="M225.0 124.0L335.0 124.0" stroke="#b9770e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="280" y="108" font-size="13.5" fill="#b9770e" font-weight="bold">3 元/吨</text>
+<path d="M335.0 124.0L444.0 124.0" stroke="#c0392b" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="395.5" y="108" font-size="13.5" fill="#c0392b" font-weight="bold">5 元/吨</text>
+<path d="M60.0 114.0L60.0 134.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="60" y="150" font-size="13">0 吨</text>
+<text x="60" y="168" font-size="12.5" fill="#3976ae">累计 0 元</text>
+<path d="M225.0 114.0L225.0 134.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="225" y="150" font-size="13">15 吨</text>
+<text x="225" y="168" font-size="12.5" fill="#3976ae">累计 30 元</text>
+<path d="M335.0 114.0L335.0 134.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="335" y="150" font-size="13">25 吨</text>
+<text x="335" y="168" font-size="12.5" fill="#3976ae">累计 60 元</text>
+<text x="291" y="150" font-size="15" fill="#c0392b" font-weight="bold">?</text>
+<text x="585" y="128" font-size="12.8" font-weight="bold">交 48 元：30 &lt; 48 &lt; 60 → 第二段</text>
+<text x="585" y="152" font-size="13.5" fill="#b9770e" font-weight="bold">30 + 3(x − 15) = 48 → x = 21</text>
+<rect x="20" y="206" width="680" height="142" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M28 206h664a8 8 0 0 1 8 8v20h-680v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="360" y="226" font-size="15" fill="#2e7d4f" font-weight="bold">方案选择：先求“两种方案一样贵”的相等点，再比两边</text>
+<text x="360" y="254" font-size="13.5">甲店 180 + 9x，乙店 150 + 10x　→　相等：180 + 9x = 150 + 10x，x = 30</text>
+<path d="M90.0 296.0L630.0 296.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M630.0 296.0L621.3 301.3L621.3 290.7Z" fill="#20354a"/>
+<path d="M90.0 296.0L360.0 296.0" stroke="#b9770e" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M360.0 296.0L618.0 296.0" stroke="#3976ae" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="360" cy="296" r="6" fill="#c0392b"/>
+<text x="360" y="282" font-size="13.5" fill="#c0392b" font-weight="bold">x = 30 一样</text>
+<text x="225" y="284" font-size="13.5" fill="#b9770e" font-weight="bold">x &lt; 30：乙店省</text>
+<text x="500" y="284" font-size="13.5" fill="#3976ae" font-weight="bold">x &gt; 30：甲店省</text>
+<text x="360" y="332" font-size="13" font-weight="bold">判断哪边省：在相等点两侧各代一个数试一试（如 x = 20、x = 40）</text>
+</g></svg>

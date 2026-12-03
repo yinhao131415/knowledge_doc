@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310"><rect width="720" height="310" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">A6 “与 x 无关”“不含某项”“看错题”：都先化简到最简</text>
+<rect x="20" y="48" width="334" height="250" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 48h318a8 8 0 0 1 8 8v20h-334v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="187" y="68" font-size="15" fill="#3976ae" font-weight="bold">无关 · 不含某项</text>
+<text x="187" y="98" font-size="13.5">合并同类项后得到</text>
+<rect x="40" y="108" width="294" height="40" rx="8" fill="#e3eef8" stroke="#3976ae" stroke-width="1.2"/>
+<text x="187" y="134" font-size="16" font-weight="bold">(2 − k)x² + (m + 3)x + 5</text>
+<path d="M98.0 150.0L98.0 170.0" stroke="#c0392b" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<path d="M98.0 170.0L92.9 161.5L103.1 161.5Z" fill="#c0392b"/>
+<path d="M215.0 150.0L215.0 170.0" stroke="#c0392b" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<path d="M215.0 170.0L209.9 161.5L220.1 161.5Z" fill="#c0392b"/>
+<text x="98" y="188" font-size="14" fill="#c0392b" font-weight="bold">2 − k</text>
+<text x="215" y="188" font-size="14" fill="#c0392b" font-weight="bold">m + 3</text>
+<text x="187" y="216" font-size="13.5">“不含 x² 项” → 2 − k = 0</text>
+<text x="187" y="238" font-size="13.5">“不含一次项” → m + 3 = 0</text>
+<text x="187" y="260" font-size="13.5">“值与 x 无关” → 含 x 的项系数全为 0</text>
+<text x="187" y="284" font-size="13.5" fill="#b9770e" font-weight="bold">系数 = 0，这一项就消失了</text>
+<rect x="366" y="48" width="334" height="250" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M374 48h318a8 8 0 0 1 8 8v20h-334v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="533" y="68" font-size="15" fill="#b9770e" font-weight="bold">看错题：把 A − B 看成了 A + B</text>
+<rect x="378" y="100" width="144" height="84" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M386 100h128a8 8 0 0 1 8 8v20h-144v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="450" y="120" font-size="15" fill="#b9770e" font-weight="bold">① 用错的</text>
+<text x="450" y="148" font-size="12.5">错式也是真等式</text>
+<text x="450" y="168" font-size="12.5" font-weight="bold">A + B = 错结果</text>
+<path d="M525.0 142.0L541.0 142.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M541.0 142.0L532.3 147.3L532.3 136.7Z" fill="#20354a"/>
+<rect x="544" y="100" width="144" height="84" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M552 100h128a8 8 0 0 1 8 8v20h-144v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="616" y="120" font-size="15" fill="#b9770e" font-weight="bold">② 求出 A</text>
+<text x="616" y="148" font-size="12.5">A = 错结果 − B</text>
+<text x="616" y="168" font-size="12.5">（B 加括号）</text>
+<rect x="378" y="198" width="310" height="50" rx="8" fill="#e4f3ea" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="533" y="220" font-size="14" fill="#2e7d4f" font-weight="bold">③ 回到原题：算 A − B</text>
+<text x="533" y="240" font-size="13">也可直接：A − B = 错结果 − 2B</text>
+<text x="533" y="272" font-size="13.5" fill="#b9770e" font-weight="bold">错的结果不能扔，它藏着 A</text>
+</g></svg>

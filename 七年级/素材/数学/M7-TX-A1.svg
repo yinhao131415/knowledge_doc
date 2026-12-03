@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><rect width="720" height="330" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">A1 数轴给位置，化简绝对值：先判正负，再去绝对值</text>
+<path d="M58.0 92.0L666.0 92.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M666.0 92.0L657.3 97.3L657.3 86.7Z" fill="#20354a"/>
+<path d="M80.0 87.0L80.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M150.0 87.0L150.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M220.0 87.0L220.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M290.0 87.0L290.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M360.0 87.0L360.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M430.0 87.0L430.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M500.0 87.0L500.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M570.0 87.0L570.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M640.0 87.0L640.0 97.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="360" y="114" font-size="13">0</text>
+<circle cx="136" cy="92" r="4.5" fill="#c0392b"/>
+<text x="136" y="79" font-size="17" fill="#c0392b" font-weight="bold">c</text>
+<circle cx="276" cy="92" r="4.5" fill="#2e7d4f"/>
+<text x="276" y="79" font-size="17" fill="#2e7d4f" font-weight="bold">b</text>
+<circle cx="528" cy="92" r="4.5" fill="#3976ae"/>
+<text x="528" y="79" font-size="17" fill="#3976ae" font-weight="bold">a</text>
+<text x="360" y="142" font-size="14.5">读图得到：c &lt; b &lt; 0 &lt; a，并且 a 离原点比 b 远（|a| &gt; |b|）</text>
+<rect x="20" y="160" width="218.667" height="100" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 160h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="129.333" y="180" font-size="15" fill="#3976ae" font-weight="bold">|a + b|</text>
+<text x="129.333" y="209" font-size="13.5">正数“更大” → a + b &gt; 0</text>
+<text x="129.333" y="230" font-size="13.5" font-weight="bold">原样写：a + b</text>
+<rect x="250.667" y="160" width="218.667" height="100" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.4"/>
+<path d="M258.667 160h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#fbe6e3"/>
+<text x="360" y="180" font-size="15" fill="#c0392b" font-weight="bold">|c − a|</text>
+<text x="360" y="209" font-size="13.5">左边的数减右边的数 → 负</text>
+<text x="360" y="230" font-size="13.5" font-weight="bold">添负号：−(c − a) = a − c</text>
+<rect x="481.333" y="160" width="218.667" height="100" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M489.333 160h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="590.667" y="180" font-size="15" fill="#2e7d4f" font-weight="bold">|b − c|</text>
+<text x="590.667" y="209" font-size="13.5">右边的数减左边的数 → 正</text>
+<text x="590.667" y="230" font-size="13.5" font-weight="bold">原样写：b − c</text>
+<rect x="20" y="276" width="680" height="42" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="302" font-size="15.5" font-weight="bold">|a + b| − |c − a| + |b − c| = (a + b) − (a − c) + (b − c) = 2b</text>
+</g></svg>

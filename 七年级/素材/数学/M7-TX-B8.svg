@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310"><rect width="720" height="310" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">B8 表格信息题：把文字填进表格，最后一列就是方程</text>
+<rect x="20" y="48" width="400" height="250" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 48h384a8 8 0 0 1 8 8v20h-400v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="220" y="68" font-size="13.5" fill="#3976ae" font-weight="bold">积分表：12 场负 2 场，胜 3 分平 1 分，共 22 分</text>
+<rect x="30" y="90" width="80" height="30" rx="2" fill="#e3eef8" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="70" y="110" font-size="13.5" font-weight="bold"></text>
+<rect x="110" y="90" width="70" height="30" rx="2" fill="#e3eef8" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="145" y="110" font-size="13.5" font-weight="bold">胜</text>
+<rect x="180" y="90" width="80" height="30" rx="2" fill="#e3eef8" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="220" y="110" font-size="13.5" font-weight="bold">平</text>
+<rect x="260" y="90" width="70" height="30" rx="2" fill="#e3eef8" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="295" y="110" font-size="13.5" font-weight="bold">负</text>
+<rect x="330" y="90" width="80" height="30" rx="2" fill="#e3eef8" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="370" y="110" font-size="13.5" font-weight="bold">合计</text>
+<rect x="30" y="120" width="80" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="70" y="140" font-size="13.5" font-weight="bold">场数</text>
+<rect x="110" y="120" width="70" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="145" y="140" font-size="13.5">x</text>
+<rect x="180" y="120" width="80" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="220" y="140" font-size="13.5">10 − x</text>
+<rect x="260" y="120" width="70" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="295" y="140" font-size="13.5">2</text>
+<rect x="330" y="120" width="80" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="370" y="140" font-size="13.5">12</text>
+<rect x="30" y="150" width="80" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="70" y="170" font-size="13.5" font-weight="bold">每场得分</text>
+<rect x="110" y="150" width="70" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="145" y="170" font-size="13.5">3</text>
+<rect x="180" y="150" width="80" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="220" y="170" font-size="13.5">1</text>
+<rect x="260" y="150" width="70" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="295" y="170" font-size="13.5">0</text>
+<rect x="330" y="150" width="80" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="370" y="170" font-size="13.5"></text>
+<rect x="30" y="180" width="80" height="30" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="70" y="200" font-size="13.5" font-weight="bold">得分</text>
+<rect x="110" y="180" width="70" height="30" rx="2" fill="#fbf0dc" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="145" y="200" font-size="13.5" font-weight="bold">3x</text>
+<rect x="180" y="180" width="80" height="30" rx="2" fill="#fbf0dc" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="220" y="200" font-size="13.5" font-weight="bold">10 − x</text>
+<rect x="260" y="180" width="70" height="30" rx="2" fill="#fbf0dc" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="295" y="200" font-size="13.5" font-weight="bold">0</text>
+<rect x="330" y="180" width="80" height="30" rx="2" fill="#fbf0dc" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="370" y="200" font-size="13.5" font-weight="bold">22</text>
+<text x="220" y="240" font-size="14" fill="#b9770e" font-weight="bold">最后一行相加：3x + (10 − x) = 22</text>
+<text x="220" y="264" font-size="13.5">x = 6 → 胜 6 场、平 4 场</text>
+<text x="220" y="286" font-size="12.8">检验：场数是非负整数</text>
+<rect x="432" y="48" width="268" height="250" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M440 48h252a8 8 0 0 1 8 8v20h-268v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="566" y="68" font-size="15" fill="#2e7d4f" font-weight="bold">日历：设中间数为 x</text>
+<rect x="461" y="90" width="70" height="40" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="496" y="115" font-size="13.5">x − 8</text>
+<rect x="531" y="90" width="70" height="40" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="566" y="115" font-size="13.5">x − 7</text>
+<rect x="601" y="90" width="70" height="40" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="636" y="115" font-size="13.5">x − 6</text>
+<rect x="461" y="130" width="70" height="40" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="496" y="155" font-size="13.5">x − 1</text>
+<rect x="531" y="130" width="70" height="40" rx="2" fill="#e4f3ea" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="566" y="155" font-size="13.5" font-weight="bold">x</text>
+<rect x="601" y="130" width="70" height="40" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="636" y="155" font-size="13.5">x + 1</text>
+<rect x="461" y="170" width="70" height="40" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="496" y="195" font-size="13.5">x + 6</text>
+<rect x="531" y="170" width="70" height="40" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="566" y="195" font-size="13.5">x + 7</text>
+<rect x="601" y="170" width="70" height="40" rx="2" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="636" y="195" font-size="13.5">x + 8</text>
+<text x="566" y="234" font-size="13.5" fill="#2e7d4f" font-weight="bold">左右差 1，上下差 7</text>
+<text x="566" y="256" font-size="13.5">九个数的和 = 9x</text>
+<text x="566" y="278" font-size="12.5">求出 x 后检验：是整数、</text>
+<text x="566" y="293" font-size="12.5">在日历范围内、位置合理</text>
+</g></svg>

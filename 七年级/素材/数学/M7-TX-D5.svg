@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"><rect width="720" height="340" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">D5 旋转角动态：角度 = 起始角 ± 转速 × t，重合前后分两种</text>
+<text x="360" y="56" font-size="12.6">例：∠AOB = 120°。OP 从 OA 起逆时针每秒转 15°，OQ 从 OB 起顺时针每秒转 5°（0 ≤ t ≤ 8）</text>
+<path d="M170.0 250.0L320.0 250.0" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="336" y="255" font-size="15" font-weight="bold">A</text>
+<path d="M170.0 250.0L95.0 120.1" stroke="#3976ae" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="87" y="111.24" font-size="15" font-weight="bold">B</text>
+<path d="M170.0 250.0L237.5 133.1" stroke="#2e7d4f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="245.5" y="124.23" font-size="15" fill="#2e7d4f" font-weight="bold">P</text>
+<path d="M170.0 250.0L146.6 117.1" stroke="#b9770e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="143.779" y="106.294" font-size="15" fill="#b9770e" font-weight="bold">Q</text>
+<circle cx="170" cy="250" r="4.5" fill="#20354a"/>
+<text x="170" y="268" font-size="14" font-weight="bold">O</text>
+<path d="M216.0 250.0A46 46 0 0 0 193.0 210.2" stroke="#2e7d4f" stroke-width="2.5" fill="none"/>
+<text x="232" y="226" font-size="13.5" fill="#2e7d4f" font-weight="bold">15t</text>
+<path d="M139.0 196.3A62 62 0 0 1 159.2 188.9" stroke="#b9770e" stroke-width="2.5" fill="none"/>
+<text x="118" y="200" font-size="13.5" fill="#b9770e" font-weight="bold">5t</text>
+<path d="M212.0 177.3A84 84 0 0 0 155.4 167.3" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+<text x="200" y="154" font-size="13" fill="#c0392b" font-weight="bold">∠POQ</text>
+<rect x="370" y="74" width="330" height="100" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M378 74h314a8 8 0 0 1 8 8v20h-330v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="535" y="94" font-size="15" fill="#3976ae" font-weight="bold">① 用 t 表示每个角</text>
+<text x="535" y="123" font-size="13.2" font-weight="bold">∠AOP = 15t，∠BOQ = 5t</text>
+<text x="535" y="144" font-size="13.2">∠POQ = |120 − 15t − 5t| = |120 − 20t|</text>
+<rect x="370" y="184" width="330" height="122" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M378 184h314a8 8 0 0 1 8 8v20h-330v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="535" y="204" font-size="15" fill="#b9770e" font-weight="bold">② 按题目条件列方程</text>
+<text x="535" y="232" font-size="13.2">重合：120 − 20t = 0 → t = 6</text>
+<text x="535" y="252" font-size="13.2" font-weight="bold">∠POQ = 40°：</text>
+<text x="535" y="272" font-size="13.2">重合前 120 − 20t = 40 → t = 4</text>
+<text x="535" y="292" font-size="13.2">重合后 20t − 120 = 40 → t = 8</text>
+<text x="535" y="328" font-size="13.5" fill="#b9770e" font-weight="bold">③ 检查 t 是否在 0～8 秒之内</text>
+</g></svg>

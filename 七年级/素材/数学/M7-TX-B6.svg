@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">B6 销售利润：一条价格链，四个量知二求二</text>
+<text x="360" y="56" font-size="13.5">例：按成本提高 40% 标价，再打八折出售，仍获利 24 元，求成本</text>
+<rect x="40" y="82" width="140" height="60" rx="8" fill="#e3eef8" stroke="#3976ae" stroke-width="1.2"/>
+<text x="110" y="106" font-size="14.5" fill="#3976ae" font-weight="bold">成本</text>
+<text x="110" y="130" font-size="15" font-weight="bold">x</text>
+<rect x="290" y="82" width="140" height="60" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="106" font-size="14.5" fill="#b9770e" font-weight="bold">标价</text>
+<text x="360" y="130" font-size="15" font-weight="bold">1.4x</text>
+<rect x="540" y="82" width="140" height="60" rx="8" fill="#e4f3ea" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="610" y="106" font-size="14.5" fill="#2e7d4f" font-weight="bold">售价</text>
+<text x="610" y="130" font-size="15" font-weight="bold">1.12x</text>
+<path d="M180.0 112.0L288.0 112.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M288.0 112.0L279.3 117.3L279.3 106.7Z" fill="#20354a"/>
+<text x="234" y="102" font-size="13" font-weight="bold">× (1 + 40%)</text>
+<path d="M430.0 112.0L538.0 112.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M538.0 112.0L529.3 117.3L529.3 106.7Z" fill="#20354a"/>
+<text x="484" y="102" font-size="13" font-weight="bold">× 0.8（八折）</text>
+<path d="M40.0 178.0L340.0 178.0" stroke="#3976ae" stroke-width="10" fill="none" stroke-linecap="round"/>
+<text x="190" y="168" font-size="12.5" fill="#3976ae">成本 x</text>
+<path d="M40.0 208.0L376.0 208.0" stroke="#2e7d4f" stroke-width="10" fill="none" stroke-linecap="round"/>
+<text x="190" y="228" font-size="12.5" fill="#2e7d4f">售价 1.12x</text>
+<path d="M340.0 166.0L340.0 220.0" stroke="#c0392b" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-dasharray="3 3"/>
+<path d="M376.0 166.0L376.0 220.0" stroke="#c0392b" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="358" y="162" font-size="12.5" fill="#c0392b" font-weight="bold">利润</text>
+<text x="545" y="184" font-size="14" font-weight="bold">售价 − 成本 = 利润</text>
+<text x="545" y="208" font-size="14" fill="#b9770e" font-weight="bold">1.12x − x = 24 → x = 200</text>
+<rect x="20" y="246" width="680" height="62" rx="8" fill="#ffffff" stroke="#9fbad3" stroke-width="1.2"/>
+<text x="360" y="268" font-size="13.5" font-weight="bold">利润 = 售价 − 成本 = 成本 × 利润率　｜　打折乘在“标价”上，利润率除以“成本”</text>
+<text x="360" y="292" font-size="12.6">一盈一亏（售价都是 60，一件赚 25%、一件亏 25%）：成本 60÷1.25 = 48 和 60÷0.75 = 80，共亏 8 元</text>
+</g></svg>

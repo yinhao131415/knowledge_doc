@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">D7 余角补角列方程：设这个角为 x，余角 90 − x，补角 180 − x</text>
+<text x="60" y="92" font-size="13" text-anchor="end">平角</text>
+<rect x="80" y="74" width="155.556" height="30" rx="3" fill="#e3eef8" stroke="#3976ae" stroke-width="1.2"/>
+<text x="157.778" y="94" font-size="14.5" font-weight="bold">x</text>
+<rect x="235.556" y="74" width="404.444" height="30" rx="3" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="437.778" y="94" font-size="14" font-weight="bold">补角 = 180° − x</text>
+<text x="60" y="140" font-size="13" text-anchor="end">直角</text>
+<rect x="80" y="122" width="155.556" height="30" rx="3" fill="#e3eef8" stroke="#3976ae" stroke-width="1.2"/>
+<text x="157.778" y="142" font-size="14.5" font-weight="bold">x</text>
+<rect x="235.556" y="122" width="124.444" height="30" rx="3" fill="#e4f3ea" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="297.778" y="142" font-size="13" font-weight="bold">余角 = 90° − x</text>
+<path d="M360.0 110.0L360.0 168.0" stroke="#c0392b" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M360.0 166.0L640.0 166.0" stroke="#c0392b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M360.0 160.0L360.0 172.0" stroke="#c0392b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M640.0 160.0L640.0 172.0" stroke="#c0392b" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="500" y="184" font-size="13" fill="#c0392b">补角比余角大 90°（与 x 无关）</text>
+<rect x="20" y="200" width="212" height="86" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 200h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="126" y="220" font-size="15" fill="#3976ae" font-weight="bold">① 设</text>
+<text x="126" y="249" font-size="13">设这个角为 x°</text>
+<text x="126" y="270" font-size="13">（只设一个未知数）</text>
+<path d="M235.0 243.0L251.0 243.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M251.0 243.0L242.3 248.3L242.3 237.7Z" fill="#20354a"/>
+<rect x="254" y="200" width="212" height="86" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M262 200h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="360" y="220" font-size="15" fill="#2e7d4f" font-weight="bold">② 翻译</text>
+<text x="360" y="249" font-size="13">“补角是余角的 3 倍”</text>
+<text x="360" y="270" font-size="13" font-weight="bold">180 − x = 3(90 − x)</text>
+<path d="M469.0 243.0L485.0 243.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M485.0 243.0L476.3 248.3L476.3 237.7Z" fill="#20354a"/>
+<rect x="488" y="200" width="212" height="86" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M496 200h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="594" y="220" font-size="15" fill="#b9770e" font-weight="bold">③ 解并检验</text>
+<text x="594" y="249" font-size="13" font-weight="bold">x = 45</text>
+<text x="594" y="270" font-size="13">检验：0 &lt; x &lt; 90 才有余角</text>
+</g></svg>

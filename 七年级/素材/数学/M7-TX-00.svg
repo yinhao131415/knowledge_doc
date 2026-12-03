@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">四个通用想法：看到什么信号，就想到什么办法</text>
+<rect x="20" y="48" width="161" height="236" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="100.5" y="68" font-size="15" fill="#3976ae" font-weight="bold">分类讨论</text>
+<text x="100.5" y="98.5" font-size="13.2" font-weight="bold">信号</text>
+<text x="100.5" y="121" font-size="13.2">绝对值里有字母</text>
+<text x="100.5" y="143.5" font-size="13.2">题目没有给图</text>
+<text x="100.5" y="166" font-size="13.2">“直线上”“相距”</text>
+<text x="100.5" y="188.5" font-size="13.2">“ax = b”没说 a≠0</text>
+<text x="100.5" y="211" font-size="13.2" font-weight="bold">做法</text>
+<text x="100.5" y="233.5" font-size="13.2">按分界点分情况</text>
+<text x="100.5" y="256" font-size="13.2">每种情况都算、都检验</text>
+<rect x="193" y="48" width="161" height="236" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M201 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="273.5" y="68" font-size="15" fill="#2e7d4f" font-weight="bold">数形结合</text>
+<text x="273.5" y="98.5" font-size="13.2" font-weight="bold">信号</text>
+<text x="273.5" y="121" font-size="13.2">数轴、距离、|x − a|</text>
+<text x="273.5" y="143.5" font-size="13.2">行程、动点、线段</text>
+<text x="273.5" y="166" font-size="13.2" font-weight="bold">做法</text>
+<text x="273.5" y="188.5" font-size="13.2">先画图再列式</text>
+<text x="273.5" y="211" font-size="13.2">|a − b| 就是两点距离</text>
+<text x="273.5" y="233.5" font-size="13.2">图上标出已知和未知</text>
+<rect x="366" y="48" width="161" height="236" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M374 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="446.5" y="68" font-size="15" fill="#b9770e" font-weight="bold">整体思想</text>
+<text x="446.5" y="98.5" font-size="13.2" font-weight="bold">信号</text>
+<text x="446.5" y="121" font-size="13.2">求不出单个字母</text>
+<text x="446.5" y="143.5" font-size="13.2">条件是一个式子的值</text>
+<text x="446.5" y="166" font-size="13.2">式子里反复出现同一块</text>
+<text x="446.5" y="188.5" font-size="13.2" font-weight="bold">做法</text>
+<text x="446.5" y="211" font-size="13.2">把一块式子当一个数</text>
+<text x="446.5" y="233.5" font-size="13.2">凑倍数后整体代入</text>
+<rect x="539" y="48" width="161" height="236" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.4"/>
+<path d="M547 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#fbe6e3"/>
+<text x="619.5" y="68" font-size="15" fill="#c0392b" font-weight="bold">方程思想</text>
+<text x="619.5" y="98.5" font-size="13.2" font-weight="bold">信号</text>
+<text x="619.5" y="121" font-size="13.2">几个量互相牵制</text>
+<text x="619.5" y="143.5" font-size="13.2">比、倍、平分、互余</text>
+<text x="619.5" y="166" font-size="13.2">“几秒后”“多少度”</text>
+<text x="619.5" y="188.5" font-size="13.2" font-weight="bold">做法</text>
+<text x="619.5" y="211" font-size="13.2">设 x（或 t）</text>
+<text x="619.5" y="233.5" font-size="13.2">用 x 表示其余的量</text>
+<text x="619.5" y="256" font-size="13.2">找相等关系列方程</text>
+</g></svg>

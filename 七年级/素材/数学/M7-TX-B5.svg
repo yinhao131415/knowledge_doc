@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300"><rect width="720" height="300" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">B5 配套问题：先分人，再算产量，最后按配比列方程</text>
+<text x="360" y="56" font-size="13.5">例：30 名工人，每人每天做桌面 6 张或桌腿 16 条，1 张桌面配 4 条桌腿</text>
+<rect x="30" y="128" width="90" height="44" rx="8" fill="#e3eef8" stroke="#3976ae" stroke-width="1.2"/>
+<text x="75" y="155" font-size="15" font-weight="bold">30 人</text>
+<path d="M120.0 150.0L160.0 106.0" stroke="#3976ae" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M160.0 106.0L158.0 116.0L150.2 108.9Z" fill="#3976ae"/>
+<path d="M120.0 150.0L160.0 194.0" stroke="#3976ae" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M160.0 194.0L150.2 191.1L158.0 184.0Z" fill="#3976ae"/>
+<rect x="162" y="84" width="130" height="44" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="227" y="111" font-size="14">x 人做桌面</text>
+<rect x="162" y="172" width="130" height="44" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.2"/>
+<text x="227" y="199" font-size="13">(30 − x) 人做桌腿</text>
+<path d="M292.0 106.0L338.0 106.0" stroke="#2e7d4f" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M338.0 106.0L329.3 111.3L329.3 100.7Z" fill="#2e7d4f"/>
+<text x="315" y="98" font-size="13" fill="#2e7d4f" font-weight="bold">×6</text>
+<path d="M292.0 194.0L338.0 194.0" stroke="#b9770e" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M338.0 194.0L329.3 199.3L329.3 188.7Z" fill="#b9770e"/>
+<text x="315" y="186" font-size="13" fill="#b9770e" font-weight="bold">×16</text>
+<rect x="340" y="84" width="130" height="44" rx="8" fill="#e4f3ea" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="405" y="111" font-size="14" font-weight="bold">桌面 6x 张</text>
+<rect x="340" y="172" width="130" height="44" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="405" y="199" font-size="13" font-weight="bold">桌腿 16(30 − x) 条</text>
+<path d="M470.0 106.0L520.0 140.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M520.0 140.0L509.8 139.4L515.7 130.7Z" fill="#20354a"/>
+<path d="M470.0 194.0L520.0 160.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M520.0 160.0L515.7 169.3L509.8 160.6Z" fill="#20354a"/>
+<rect x="522" y="112" width="170" height="76" rx="8" fill="#fbe6e3" stroke="#c0392b" stroke-width="1.2"/>
+<text x="607" y="136" font-size="13.5" fill="#c0392b" font-weight="bold">1 张桌面配 4 条腿</text>
+<text x="607" y="158" font-size="13.5">腿数 = 4 × 桌面数</text>
+<text x="607" y="178" font-size="13.5" font-weight="bold">16(30 − x) = 4 × 6x</text>
+<rect x="20" y="236" width="680" height="52" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="257" font-size="14" font-weight="bold">解得 x = 12：12 人做桌面、18 人做桌腿，每天配成 72 张课桌</text>
+<text x="360" y="278" font-size="13.2">口诀：配比 1 : 4 → 数量少的那种要乘 4 才和多的相等（最易乘反）</text>
+</g></svg>

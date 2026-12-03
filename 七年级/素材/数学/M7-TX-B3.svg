@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"><rect width="720" height="340" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">B3 行程多情况：“相距 d”要分相遇前、相遇后</text>
+<text x="360" y="56" font-size="12.6">例：甲、乙两地相距 300 千米，快车 80 千米/时、慢车 60 千米/时同时相向而行，几小时后相距 20 千米？</text>
+<text x="20" y="94" font-size="14" text-anchor="start" fill="#2e7d4f" font-weight="bold">情况一：还没相遇</text>
+<path d="M80.0 118.0L640.0 118.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="118" r="4.5" fill="#20354a"/>
+<text x="80" y="140" font-size="14" font-weight="bold">甲</text>
+<circle cx="640" cy="118" r="4.5" fill="#20354a"/>
+<text x="640" y="140" font-size="14" font-weight="bold">乙</text>
+<path d="M80.0 109.0L378.7 109.0" stroke="#3976ae" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M378.7 109.0L367.2 115.9L367.2 102.1Z" fill="#3976ae"/>
+<path d="M640.0 127.0L416.0 127.0" stroke="#2e7d4f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M416.0 127.0L427.5 120.1L427.5 133.9Z" fill="#2e7d4f"/>
+<text x="229.333" y="100" font-size="13" fill="#3976ae">快车 80t</text>
+<text x="528" y="148" font-size="13" fill="#2e7d4f">慢车 60t</text>
+<path d="M378.7 88.0L378.7 148.0" stroke="#c0392b" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-dasharray="3 3"/>
+<path d="M416.0 88.0L416.0 148.0" stroke="#c0392b" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="397.333" y="82" font-size="13" fill="#c0392b" font-weight="bold">20</text>
+<text x="360" y="174" font-size="14.5" font-weight="bold">80t + 60t = 300 − 20　→　t = 2</text>
+<text x="20" y="208" font-size="14" text-anchor="start" fill="#b9770e" font-weight="bold">情况二：相遇后又分开</text>
+<path d="M80.0 232.0L640.0 232.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="232" r="4.5" fill="#20354a"/>
+<text x="80" y="254" font-size="14" font-weight="bold">甲</text>
+<circle cx="640" cy="232" r="4.5" fill="#20354a"/>
+<text x="640" y="254" font-size="14" font-weight="bold">乙</text>
+<path d="M80.0 223.0L421.3 223.0" stroke="#3976ae" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M421.3 223.0L409.9 229.9L409.9 216.1Z" fill="#3976ae"/>
+<path d="M640.0 241.0L384.0 241.0" stroke="#2e7d4f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M384.0 241.0L395.5 234.1L395.5 247.9Z" fill="#2e7d4f"/>
+<text x="250.669" y="214" font-size="13" fill="#3976ae">快车 80t</text>
+<text x="512.003" y="262" font-size="13" fill="#2e7d4f">慢车 60t</text>
+<path d="M384.0 202.0L384.0 262.0" stroke="#c0392b" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-dasharray="3 3"/>
+<path d="M421.3 202.0L421.3 262.0" stroke="#c0392b" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="402.672" y="196" font-size="13" fill="#c0392b" font-weight="bold">20</text>
+<text x="360" y="288" font-size="14.5" font-weight="bold">80t + 60t = 300 + 20　→　t = 16/7</text>
+<rect x="20" y="298" width="680" height="32" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="319" font-size="13.2" font-weight="bold">同类信号：追及的“相距 d”（追上前/后）、环形“第 n 次相遇”（合走 n 圈）、动点“距离为 d”</text>
+</g></svg>

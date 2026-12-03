@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"><rect width="720" height="400" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">七上数学难题地图：先归类，再套解法</text>
+<rect x="20" y="48" width="161" height="262" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="100.5" y="68" font-size="15" fill="#3976ae" font-weight="bold">数与式</text>
+<text x="30" y="100" font-size="13" text-anchor="start">A1 数轴定位化简绝对值</text>
+<text x="30" y="124" font-size="13" text-anchor="start">A2 绝对值分类讨论</text>
+<text x="30" y="148" font-size="13" text-anchor="start">A3 绝对值最值（距离）</text>
+<text x="30" y="172" font-size="13" text-anchor="start">A4 巧算：裂项·错位</text>
+<text x="30" y="196" font-size="13" text-anchor="start">A5 整体代入</text>
+<text x="30" y="220" font-size="13" text-anchor="start">A6 无关·不含·看错</text>
+<text x="30" y="244" font-size="13" text-anchor="start">A7 找规律</text>
+<text x="30" y="268" font-size="13" text-anchor="start">A8 新定义运算</text>
+<text x="30" y="292" font-size="13" text-anchor="start">A9 根号的整数小数部分</text>
+<rect x="193" y="48" width="161" height="262" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M201 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="273.5" y="68" font-size="15" fill="#2e7d4f" font-weight="bold">方程与应用题</text>
+<text x="203" y="100" font-size="13" text-anchor="start">B1 含参方程四问</text>
+<text x="203" y="124" font-size="13" text-anchor="start">B2 解的讨论·绝对值方程</text>
+<text x="203" y="148" font-size="13" text-anchor="start">B3 行程：多种情况</text>
+<text x="203" y="172" font-size="13" text-anchor="start">B4 分段计费·方案选择</text>
+<text x="203" y="196" font-size="13" text-anchor="start">B5 配套与调配</text>
+<text x="203" y="220" font-size="13" text-anchor="start">B6 销售利润</text>
+<text x="203" y="244" font-size="13" text-anchor="start">B7 工程：中途变化</text>
+<text x="203" y="268" font-size="13" text-anchor="start">B8 表格信息题</text>
+<rect x="366" y="48" width="161" height="262" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M374 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="446.5" y="68" font-size="15" fill="#b9770e" font-weight="bold">数轴动点</text>
+<text x="376" y="100" font-size="13" text-anchor="start">C1 动点怎么表示</text>
+<text x="376" y="124" font-size="13" text-anchor="start">C2 相遇·追及·相距 d</text>
+<text x="376" y="148" font-size="13" text-anchor="start">C3 中点与定值</text>
+<text x="376" y="172" font-size="13" text-anchor="start">C4 折返与分段运动</text>
+<rect x="539" y="48" width="161" height="262" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.4"/>
+<path d="M547 48h145a8 8 0 0 1 8 8v20h-161v-20a8 8 0 0 1 8 -8z" fill="#fbe6e3"/>
+<text x="619.5" y="68" font-size="15" fill="#c0392b" font-weight="bold">线段与角</text>
+<text x="549" y="100" font-size="13" text-anchor="start">D1 计数规律</text>
+<text x="549" y="124" font-size="13" text-anchor="start">D2 线段无图多解</text>
+<text x="549" y="148" font-size="13" text-anchor="start">D3 双中点模型</text>
+<text x="549" y="172" font-size="13" text-anchor="start">D4 角的多解·双平分线</text>
+<text x="549" y="196" font-size="13" text-anchor="start">D5 旋转角动态</text>
+<text x="549" y="220" font-size="13" text-anchor="start">D6 钟面角</text>
+<text x="549" y="244" font-size="13" text-anchor="start">D7 余角补角列方程</text>
+<rect x="20" y="324" width="680" height="62" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="348" font-size="15" fill="#b9770e" font-weight="bold">每道难题先问自己三句话</text>
+<text x="360" y="373" font-size="14.5">① 它属于哪一类？　② 这一类的固定第一步是什么？　③ 有没有第二种情况？</text>
+</g></svg>

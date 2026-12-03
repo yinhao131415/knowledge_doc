@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330"><rect width="720" height="330" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">C3 中点与定值：把线段写成含 t（或 p）的式子，字母消掉就是定值</text>
+<text x="360" y="56" font-size="12.4">例：A 表示 −2，B 表示 10，P 在 A、B 之间运动，M、N 分别是 AP、BP 的中点，MN 的长变不变？</text>
+<path d="M68.0 128.0L656.0 128.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M656.0 128.0L647.3 133.3L647.3 122.7Z" fill="#20354a"/>
+<path d="M90.0 123.0L90.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="90" y="150" font-size="12">−2</text>
+<path d="M135.0 123.0L135.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="135" y="150" font-size="12">−1</text>
+<path d="M180.0 123.0L180.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="180" y="150" font-size="12">0</text>
+<path d="M225.0 123.0L225.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="225" y="150" font-size="12">1</text>
+<path d="M270.0 123.0L270.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="270" y="150" font-size="12">2</text>
+<path d="M315.0 123.0L315.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="315" y="150" font-size="12">3</text>
+<path d="M360.0 123.0L360.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="360" y="150" font-size="12">4</text>
+<path d="M405.0 123.0L405.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="405" y="150" font-size="12">5</text>
+<path d="M450.0 123.0L450.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="450" y="150" font-size="12">6</text>
+<path d="M495.0 123.0L495.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="495" y="150" font-size="12">7</text>
+<path d="M540.0 123.0L540.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="540" y="150" font-size="12">8</text>
+<path d="M585.0 123.0L585.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="585" y="150" font-size="12">9</text>
+<path d="M630.0 123.0L630.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="630" y="150" font-size="12">10</text>
+<circle cx="90" cy="128" r="4.5" fill="#20354a"/>
+<text x="90" y="116" font-size="14" font-weight="bold">A</text>
+<circle cx="630" cy="128" r="4.5" fill="#20354a"/>
+<text x="630" y="116" font-size="14" font-weight="bold">B</text>
+<circle cx="360" cy="128" r="4.5" fill="#c0392b"/>
+<text x="360" y="116" font-size="14" fill="#c0392b" font-weight="bold">P(p)</text>
+<circle cx="225" cy="128" r="4.5" fill="#3976ae"/>
+<text x="225" y="116" font-size="14" fill="#3976ae" font-weight="bold">M</text>
+<circle cx="495" cy="128" r="4.5" fill="#2e7d4f"/>
+<text x="495" y="116" font-size="14" fill="#2e7d4f" font-weight="bold">N</text>
+<path d="M225.0 90.0L495.0 90.0" stroke="#b9770e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M225.0 84.0L225.0 96.0" stroke="#b9770e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M495.0 84.0L495.0 96.0" stroke="#b9770e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="360" y="83" font-size="13.5" fill="#b9770e">MN = 6</text>
+<rect x="20" y="170" width="212" height="96" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 170h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="126" y="190" font-size="15" fill="#3976ae" font-weight="bold">① 设</text>
+<text x="126" y="218" font-size="12.8">设 P 表示的数为 p</text>
+<text x="126" y="238" font-size="12.8">（或用 t 表示 p）</text>
+<path d="M235.0 218.0L251.0 218.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M251.0 218.0L242.3 223.3L242.3 212.7Z" fill="#20354a"/>
+<rect x="254" y="170" width="212" height="96" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M262 170h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="360" y="190" font-size="15" fill="#2e7d4f" font-weight="bold">② 中点公式</text>
+<text x="360" y="218" font-size="12.8">中点 = 两端点之和 ÷ 2</text>
+<text x="360" y="238" font-size="12.8" font-weight="bold">M：(−2 + p)/2</text>
+<text x="360" y="258" font-size="12.8" font-weight="bold">N：(10 + p)/2</text>
+<path d="M469.0 218.0L485.0 218.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M485.0 218.0L476.3 223.3L476.3 212.7Z" fill="#20354a"/>
+<rect x="488" y="170" width="212" height="96" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M496 170h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="594" y="190" font-size="15" fill="#b9770e" font-weight="bold">③ 作差化简</text>
+<text x="594" y="218" font-size="12.8">MN = (10 + p)/2 − (−2 + p)/2</text>
+<text x="594" y="238" font-size="12.8" font-weight="bold">= 12/2 = 6，p 消掉了</text>
+<rect x="20" y="278" width="680" height="40" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="296" font-size="13.2" font-weight="bold">“是否为定值”“与 t 无关” → 化简后 t 的系数为 0。几何上：MN = ½AP + ½PB = ½AB</text>
+<text x="360" y="312" font-size="12.6">含参定值（如 PQ − k·PM 为定值，求 k）→ 化简后令 t 的系数 = 0，解出 k</text>
+</g></svg>

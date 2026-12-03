@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 306"><rect width="720" height="306" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">A9 根号的整数部分与小数部分：先夹在两个整数之间</text>
+<text x="360" y="58" font-size="15">例：√13 的整数部分是 a，小数部分是 b</text>
+<path d="M98.0 128.0L626.0 128.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M626.0 128.0L617.3 133.3L617.3 122.7Z" fill="#20354a"/>
+<path d="M120.0 123.0L120.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M600.0 123.0L600.0 133.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="120" y="152" font-size="14">3 = √9</text>
+<text x="600" y="152" font-size="14">4 = √16</text>
+<circle cx="410.88" cy="128" r="5" fill="#c0392b"/>
+<text x="410.88" y="152" font-size="14" fill="#c0392b" font-weight="bold">√13 ≈ 3.6</text>
+<path d="M120.0 100.0L410.9 100.0" stroke="#2e7d4f" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M120.0 94.0L120.0 106.0" stroke="#2e7d4f" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M410.9 94.0L410.9 106.0" stroke="#2e7d4f" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="265.44" y="93" font-size="13" fill="#2e7d4f">小数部分 = √13 − 3</text>
+<rect x="20" y="172" width="212" height="100" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 172h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="126" y="192" font-size="15" fill="#3976ae" font-weight="bold">① 夹</text>
+<text x="126" y="221" font-size="13.5">找相邻的两个平方数</text>
+<text x="126" y="242" font-size="13.5" font-weight="bold">9 &lt; 13 &lt; 16</text>
+<text x="126" y="263" font-size="13.5" font-weight="bold">3 &lt; √13 &lt; 4</text>
+<path d="M235.0 222.0L251.0 222.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M251.0 222.0L242.3 227.3L242.3 216.7Z" fill="#20354a"/>
+<rect x="254" y="172" width="212" height="100" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M262 172h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="360" y="192" font-size="15" fill="#2e7d4f" font-weight="bold">② 整数部分</text>
+<text x="360" y="221" font-size="13.5">取左边那个整数</text>
+<text x="360" y="242" font-size="13.5"></text>
+<text x="360" y="263" font-size="13.5" font-weight="bold">a = 3</text>
+<path d="M469.0 222.0L485.0 222.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M485.0 222.0L476.3 227.3L476.3 216.7Z" fill="#20354a"/>
+<rect x="488" y="172" width="212" height="100" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M496 172h196a8 8 0 0 1 8 8v20h-212v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="594" y="192" font-size="15" fill="#b9770e" font-weight="bold">③ 小数部分</text>
+<text x="594" y="221" font-size="13.5">原数 − 整数部分</text>
+<text x="594" y="242" font-size="13.5">（不要写成 0.6…）</text>
+<text x="594" y="263" font-size="13.5" font-weight="bold">b = √13 − 3</text>
+<text x="360" y="293" font-size="12.8" fill="#b9770e" font-weight="bold">变式 5 − √13：由 3 &lt; √13 &lt; 4 得 1 &lt; 5 − √13 &lt; 2，整数部分 1，小数部分 (5 − √13) − 1 = 4 − √13</text>
+</g></svg>

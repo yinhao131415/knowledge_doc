@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340"><rect width="720" height="340" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">A3 绝对值最值：|x − a| 就是数轴上 x 到 a 的距离</text>
+<text x="360" y="58" font-size="15">例：求 |x − 1| + |x − 4| 的最小值</text>
+<path d="M68.0 130.0L656.0 130.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M656.0 130.0L647.3 135.3L647.3 124.7Z" fill="#20354a"/>
+<path d="M90.0 125.0L90.0 135.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="90" y="152" font-size="13">−1</text>
+<path d="M167.1 125.0L167.1 135.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="167.143" y="152" font-size="13">0</text>
+<path d="M244.3 125.0L244.3 135.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="244.286" y="152" font-size="13">1</text>
+<path d="M321.4 125.0L321.4 135.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="321.429" y="152" font-size="13">2</text>
+<path d="M398.6 125.0L398.6 135.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="398.571" y="152" font-size="13">3</text>
+<path d="M475.7 125.0L475.7 135.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="475.714" y="152" font-size="13">4</text>
+<path d="M552.9 125.0L552.9 135.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="552.857" y="152" font-size="13">5</text>
+<path d="M630.0 125.0L630.0 135.0" stroke="#20354a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="630" y="152" font-size="13">6</text>
+<circle cx="244.286" cy="130" r="4.5" fill="#3976ae"/>
+<text x="244.286" y="119" font-size="15" fill="#3976ae" font-weight="bold">A</text>
+<circle cx="475.714" cy="130" r="4.5" fill="#3976ae"/>
+<text x="475.714" y="119" font-size="15" fill="#3976ae" font-weight="bold">B</text>
+<circle cx="360" cy="130" r="5" fill="#c0392b"/>
+<text x="360" y="119" font-size="14" fill="#c0392b" font-weight="bold">P(x)</text>
+<path d="M244.3 92.0L360.0 92.0" stroke="#2e7d4f" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M244.3 86.0L244.3 98.0" stroke="#2e7d4f" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M360.0 86.0L360.0 98.0" stroke="#2e7d4f" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="302.143" y="85" font-size="13" fill="#2e7d4f">PA</text>
+<path d="M360.0 92.0L475.7 92.0" stroke="#b9770e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M360.0 86.0L360.0 98.0" stroke="#b9770e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M475.7 86.0L475.7 98.0" stroke="#b9770e" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="417.857" y="85" font-size="13" fill="#b9770e">PB</text>
+<rect x="20" y="176" width="334" height="92" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M28 176h318a8 8 0 0 1 8 8v20h-334v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="187" y="196" font-size="15" fill="#2e7d4f" font-weight="bold">P 在 A、B 之间（1 ≤ x ≤ 4）</text>
+<text x="187" y="225" font-size="13.5">PA + PB = AB = 3</text>
+<text x="187" y="246" font-size="13.5" font-weight="bold">最小，且这一段上处处相等</text>
+<rect x="366" y="176" width="334" height="92" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.4"/>
+<path d="M374 176h318a8 8 0 0 1 8 8v20h-334v-20a8 8 0 0 1 8 -8z" fill="#fbe6e3"/>
+<text x="533" y="196" font-size="15" fill="#c0392b" font-weight="bold">P 在 A 左边或 B 右边</text>
+<text x="533" y="225" font-size="13.5">PA + PB = AB + 多走的两倍</text>
+<text x="533" y="246" font-size="13.5" font-weight="bold">一定大于 3</text>
+<rect x="20" y="282" width="680" height="46" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="302" font-size="13.8" font-weight="bold">偶数个点：x 取中间两个点之间（含端点）都最小；奇数个点：x 取正中间那个点最小</text>
+<text x="360" y="321" font-size="13.5">|x − 1| + |x − 2| + |x − 3|：x = 2 时最小，最小值 = 3 − 1 = 2</text>
+</g></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320"><rect width="720" height="320" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">D1 计数规律：每两个“搭一次”，共 n(n − 1)/2</text>
+<rect x="20" y="48" width="334" height="170" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<path d="M28 48h318a8 8 0 0 1 8 8v20h-334v-20a8 8 0 0 1 8 -8z" fill="#e3eef8"/>
+<text x="187" y="68" font-size="15" fill="#3976ae" font-weight="bold">直线上 4 个点 → 几条线段</text>
+<path d="M40.0 180.0L334.0 180.0" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="60" cy="180" r="4.5" fill="#20354a"/>
+<text x="60" y="202" font-size="14" font-weight="bold">A</text>
+<circle cx="140" cy="180" r="4.5" fill="#20354a"/>
+<text x="140" y="202" font-size="14" font-weight="bold">B</text>
+<circle cx="220" cy="180" r="4.5" fill="#20354a"/>
+<text x="220" y="202" font-size="14" font-weight="bold">C</text>
+<circle cx="310" cy="180" r="4.5" fill="#20354a"/>
+<text x="310" y="202" font-size="14" font-weight="bold">D</text>
+<path d="M60 176Q100.0 122 140 176" stroke="#3976ae" stroke-width="1.8" fill="none"/>
+<path d="M60 176Q140.0 90 220 176" stroke="#3976ae" stroke-width="1.8" fill="none"/>
+<path d="M60 176Q185.0 58 310 176" stroke="#3976ae" stroke-width="1.8" fill="none"/>
+<path d="M140 176Q180.0 122 220 176" stroke="#2e7d4f" stroke-width="1.8" fill="none"/>
+<path d="M140 176Q225.0 90 310 176" stroke="#2e7d4f" stroke-width="1.8" fill="none"/>
+<path d="M220 176Q265.0 122 310 176" stroke="#b9770e" stroke-width="1.8" fill="none"/>
+<text x="187" y="96" font-size="12.8" font-weight="bold">从 A 出发 3 条，B 2 条，C 1 条：3 + 2 + 1 = 6</text>
+<rect x="366" y="48" width="334" height="170" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M374 48h318a8 8 0 0 1 8 8v20h-334v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="533" y="68" font-size="15" fill="#2e7d4f" font-weight="bold">从 O 引 4 条射线 → 几个角</text>
+<path d="M440.0 200.0L535.6 191.6" stroke="#2e7d4f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="547.589" y="195.587" font-size="13" font-weight="bold">A</text>
+<path d="M440.0 200.0L523.1 152.0" stroke="#2e7d4f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="533.531" y="151" font-size="13" font-weight="bold">B</text>
+<path d="M440.0 200.0L490.9 118.6" stroke="#2e7d4f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="497.231" y="113.411" font-size="13" font-weight="bold">C</text>
+<path d="M440.0 200.0L448.4 104.4" stroke="#2e7d4f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="449.413" y="97.411" font-size="13" font-weight="bold">D</text>
+<circle cx="440" cy="200" r="4.5" fill="#20354a"/>
+<text x="440" y="204" font-size="14" font-weight="bold">O</text>
+<text x="620" y="150" font-size="14" font-weight="bold">3 + 2 + 1 = 6</text>
+<text x="620" y="174" font-size="12.5">（小于平角的角）</text>
+<rect x="20" y="230" width="680" height="78" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.2"/>
+<text x="360" y="252" font-size="13.5" font-weight="bold">n 个点的线段数 = n 条射线的角数 = n 人握手次数 = 单循环比赛场数 = n(n − 1)/2</text>
+<text x="360" y="275" font-size="13">n 条直线两两相交，交点最多 n(n − 1)/2 个；往返车票（分方向）是 n(n − 1) 种，不除以 2</text>
+<text x="360" y="297" font-size="13" fill="#b9770e" font-weight="bold">判断要不要除以 2：A—B 和 B—A 算同一个就除，算两个就不除</text>
+</g></svg>
