@@ -27,7 +27,7 @@ function validateBank(bank) {
       const valid = {
         choice: () => question.options.length > 1 && question.options.includes(question.answer),
         multiple: () => Array.isArray(question.options) && new Set(question.options).size === question.options.length && Array.isArray(question.answer) && question.answer.length > 0 && new Set(question.answer).size === question.answer.length && question.answer.every(value => question.options.includes(value)),
-        number: () => rational(question.answer, question.unit) !== null,
+        number: () => rational(question.answer, question.diagnostic ? question.answerUnit : question.unit) !== null,
         text: () => question.answers.some(answer => normalize(answer)),
         rubric: () => question.sample && question.criteria.every(item => item.label && Number.isInteger(item.max) && item.max > 0) &&
           question.criteria.reduce((sum, item) => sum + item.max, 0) === question.max,
@@ -81,8 +81,9 @@ function scoreObjective(question, answer) {
   }
   if (question.type === "text") correct = question.answers.some(value => normalize(value) === normalize(answer));
   if (question.type === "number") {
-    const expected = rational(question.answer, question.unit);
-    const given = rational(answer, question.unit);
+    const unit = question.diagnostic ? question.answerUnit : question.unit;
+    const expected = rational(question.answer, unit);
+    const given = rational(answer, unit);
     correct = !!given && given[0] * expected[1] === expected[0] * given[1];
     if (correct && question.format === "reduced_fraction") correct = /^\+?1\s*\/\s*8$/.test(normalize(answer));
   }
@@ -93,7 +94,7 @@ function reference(question) {
   if (question.type === "multiple") return question.answer.join("、");
   if (question.type === "rubric") return question.sample;
   if (question.type === "text") return question.answers[0];
-  if (question.type === "number") return question.answer.replace(/^-/, "−") + (question.unit || "");
+  if (question.type === "number") return question.answer.replace(/^-/, "−") + ((question.diagnostic ? question.answerUnit : question.unit) || "");
   return question.answer;
 }
 
@@ -536,7 +537,7 @@ class StudySession extends Modal {
       confirmation.hidden = false;
       confirmation.empty();
       const count = spec.questions.filter(question => !this.answers[question.id]?.trim()).length;
-      confirmation.createEl("p", {text: count ? "还有 " + count + " 题没填。确认后空题按 0 分处理。" : "确认交卷后即可查看判分与解析。"});
+      confirmation.createEl("p", {text: count ? "还有 " + count + " 题没填。确认后空题在本次评测中记录为未作答。" : "确认交卷后即可查看判分与解析。"});
       const buttons = confirmation.createDiv({cls: "ks-actions"});
       const goBack = action(buttons, "继续检查", () => { confirmation.hidden = true; });
       action(buttons, "确认交卷", () => this.submit(), true);
@@ -923,7 +924,7 @@ class KnowledgeStudy extends Plugin {
     const topic = this.topics.rat;
     const area = parent.createDiv({cls:"ks-card"});
     area.createEl("h3",{text:"有理数 · 多维诊断（试用）"});
-    area.createEl("p",{text:"已接入显式V2题目；复用旧题的组合题位尚待接入。请选择知识点与维度，未测不等于不会。主观题需按细则人工核对。",cls:"ks-muted"});
+    area.createEl("p",{text:"请选择知识点与维度，未测不等于不会。已覆盖现有80组A/B题位；主观题需按细则人工核对。",cls:"ks-muted"});
     const row=area.createDiv({cls:"ks-actions"});
     const unit=row.createEl("select",{attr:{"aria-label":"知识点"}});
     for(const [id,name] of Object.entries(topic.diagnosticUnits||{})) unit.createEl("option",{value:id,text:name});
