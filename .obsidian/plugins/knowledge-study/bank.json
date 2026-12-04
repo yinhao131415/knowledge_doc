@@ -9561,6 +9561,1652 @@
           "estimatedMinutes": "3–4",
           "explanation": "考查：由拆分因数转为提取共同因数。错因追问：由拆分因数转为提取共同因数",
           "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01a-D1-A",
+          "point": "M7-RAT-01",
+          "prompt": "0是非负数吗？是正数吗？",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D1",
+          "side": "A",
+          "focus": "识别零的分类；不计相对量计算",
+          "level": "L1",
+          "difficulty": "基础",
+          "estimatedMinutes": "1",
+          "sourceRef": "M7-RAT-01-P05（说明零的分类）",
+          "explanation": "识别零的分类；不计相对量计算",
+          "type": "rubric",
+          "sample": "是非负数，不是正数。",
+          "criteria": [
+            {
+              "label": "分别正确判断两类",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01a-D1-B",
+          "point": "M7-RAT-01",
+          "prompt": "0是不是正数？",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D1",
+          "side": "B",
+          "focus": "识别零的分类；不计相对量计算",
+          "level": "L1",
+          "difficulty": "基础",
+          "estimatedMinutes": "1",
+          "sourceRef": "S-A1 的零是否为正数小问",
+          "explanation": "识别零的分类；不计相对量计算",
+          "type": "rubric",
+          "sample": "不是正数。",
+          "criteria": [
+            {
+              "label": "正确判断",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01a-D3-A",
+          "point": "M7-RAT-01",
+          "prompt": "以向东为正，向西9米如何记录？",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "相对量符号",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-01-P01",
+          "explanation": "相对量符号",
+          "type": "number",
+          "answer": "-9",
+          "unitLabel": "米",
+          "answerUnit": "米"
+        },
+        {
+          "id": "M7-RAT-01a-D3-B",
+          "point": "M7-RAT-01",
+          "prompt": "温度零上4℃和零下4℃分别如何记录？",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "相对量符号",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-01-P02",
+          "explanation": "相对量符号",
+          "type": "rubric",
+          "sample": "+4℃、-4℃。",
+          "criteria": [
+            {
+              "label": "两值及符号正确",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01a-D4-A",
+          "point": "M7-RAT-01",
+          "prompt": "判断：负数表示的量一定不好。说明理由。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "辨析正负号的意义与零的边界",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-01-P12（判断并说明）",
+          "explanation": "辨析正负号的意义与零的边界",
+          "type": "rubric",
+          "sample": "错误；符号表示约定方向，不代表好坏。",
+          "criteria": [
+            {
+              "label": "判断正确",
+              "max": 1
+            },
+            {
+              "label": "解释符号意义",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01a-D4-B",
+          "point": "M7-RAT-01",
+          "prompt": "举一个0不是没有实际意义的生活例子，并解释。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "辨析正负号的意义与零的边界",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-01-P16（举例并解释零作为基准）",
+          "explanation": "辨析正负号的意义与零的边界",
+          "type": "rubric",
+          "sample": "如0℃是温度基准，不表示没有温度。",
+          "criteria": [
+            {
+              "label": "合理例子",
+              "max": 1
+            },
+            {
+              "label": "解释零的意义",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01b-D1-A",
+          "point": "M7-RAT-01",
+          "prompt": "判断：所有整数都是有理数。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D1",
+          "side": "A",
+          "focus": "识别有理数与整数的分类关系",
+          "level": "L1",
+          "difficulty": "基础",
+          "estimatedMinutes": "1",
+          "sourceRef": "M7-RAT-01-P10（只判断，不要求证明）",
+          "explanation": "识别有理数与整数的分类关系",
+          "type": "choice",
+          "answer": "正确",
+          "options": [
+            "正确",
+            "错误"
+          ]
+        },
+        {
+          "id": "M7-RAT-01b-D1-B",
+          "point": "M7-RAT-01",
+          "prompt": "-2.0属于整数吗？",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D1",
+          "side": "B",
+          "focus": "识别有理数与整数的分类关系",
+          "level": "L1",
+          "difficulty": "基础",
+          "estimatedMinutes": "1",
+          "sourceRef": "M7-RAT-01-P04（识别整数）",
+          "explanation": "识别有理数与整数的分类关系",
+          "type": "choice",
+          "answer": "是",
+          "options": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "id": "M7-RAT-01b-D3-A",
+          "point": "M7-RAT-01",
+          "prompt": "将-4、0、2/3、5、-0.5按整数/非整数有理数分类，再按正数/负数/零分类。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "两套分类标准",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "N1 的两个分类小问",
+          "explanation": "两套分类标准",
+          "type": "rubric",
+          "sample": "整数-4、0、5；非整数2/3、-0.5。正数2/3、5；负数-4、-0.5；零单列。",
+          "criteria": [
+            {
+              "label": "整数分类",
+              "max": 1
+            },
+            {
+              "label": "符号分类",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01b-D3-B",
+          "point": "M7-RAT-01",
+          "prompt": "将-7、0、3/5、8、-1/4按整数/非整数有理数分类，再按正数/负数/零分类。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "两套分类标准",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "R1 的两个分类小问",
+          "explanation": "两套分类标准",
+          "type": "rubric",
+          "sample": "整数-7、0、8；非整数3/5、-1/4。正数3/5、8；负数-7、-1/4；零单列。",
+          "criteria": [
+            {
+              "label": "整数分类",
+              "max": 1
+            },
+            {
+              "label": "符号分类",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01b-D4-A",
+          "point": "M7-RAT-01",
+          "prompt": "判断：所有小数都不是整数。举反例并纠正。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "形式不决定数的类别",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-01-P11（反例说明）",
+          "explanation": "形式不决定数的类别",
+          "type": "rubric",
+          "sample": "错误，例如3.0=3。",
+          "criteria": [
+            {
+              "label": "判断",
+              "max": 1
+            },
+            {
+              "label": "反例",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02a-D1-A",
+          "point": "M7-RAT-02",
+          "prompt": "写出数轴的三个要素。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D1",
+          "side": "A",
+          "focus": "要素或单位遗漏",
+          "level": "L1–L2",
+          "difficulty": "基础",
+          "estimatedMinutes": "2",
+          "sourceRef": "S-A1 的数轴三要素小问",
+          "explanation": "要素或单位遗漏",
+          "type": "rubric",
+          "sample": "原点、正方向、单位长度。",
+          "criteria": [
+            {
+              "label": "原点",
+              "max": 1
+            },
+            {
+              "label": "正方向",
+              "max": 1
+            },
+            {
+              "label": "单位长度",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02a-D3-A",
+          "point": "M7-RAT-02",
+          "prompt": "在纸上画数轴，标出-1.5、-1、0、1/2。在线注明已完成，家长核对原图。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "画图及描点",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "N2 的画数轴及描点小问",
+          "explanation": "画图及描点",
+          "type": "rubric",
+          "sample": "原点、正方向、均匀单位长度齐全；四点按给定数值准确描点。",
+          "criteria": [
+            {
+              "label": "人工核对纸上数轴三要素",
+              "max": 1
+            },
+            {
+              "label": "人工核对四个点位置",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02a-D3-B",
+          "point": "M7-RAT-02",
+          "prompt": "在纸上画数轴，标出-2.5、-2、0、3/4。在线注明已完成，家长核对原图。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "画图及描点",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "R2 的画数轴及描点小问",
+          "explanation": "画图及描点",
+          "type": "rubric",
+          "sample": "原点、正方向、均匀单位长度齐全；四点按给定数值准确描点。",
+          "criteria": [
+            {
+              "label": "人工核对纸上数轴三要素",
+              "max": 1
+            },
+            {
+              "label": "人工核对四个点位置",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02a-D4-A",
+          "point": "M7-RAT-02",
+          "prompt": "判断：数轴上相邻整数可以画成不同间隔。说明理由。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "等单位条件",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-02-P11（判断并解释等单位条件）",
+          "explanation": "等单位条件",
+          "type": "rubric",
+          "sample": "错误；同一数轴单位长度必须一致。",
+          "criteria": [
+            {
+              "label": "判断",
+              "max": 1
+            },
+            {
+              "label": "理由",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02b-D2-A",
+          "point": "M7-RAT-02",
+          "prompt": "比较-2.4与-2.04，并用数轴解释。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "负数比较须有理由",
+          "level": "L2",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "S-A2 比较小数小问",
+          "explanation": "负数比较须有理由",
+          "type": "rubric",
+          "sample": "-2.4<-2.04；前者在后者左侧。",
+          "criteria": [
+            {
+              "label": "比较正确",
+              "max": 1
+            },
+            {
+              "label": "数轴理由",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02b-D2-B",
+          "point": "M7-RAT-02",
+          "prompt": "比较-3/4与-0.7，并说明负数比较依据。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "负数比较须有理由",
+          "level": "L2",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "S-B2 比较分数与小数小问（补充说明负数比较依据）",
+          "explanation": "负数比较须有理由",
+          "type": "rubric",
+          "sample": "-3/4=-0.75<-0.7；两个负数绝对值较大的反而小。",
+          "criteria": [
+            {
+              "label": "比较正确",
+              "max": 1
+            },
+            {
+              "label": "负数比较依据",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02b-D3-A",
+          "point": "M7-RAT-02",
+          "prompt": "比较-3/5和-2/3，选择关系符号。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "分数小数比较",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-02-P06",
+          "explanation": "分数小数比较",
+          "type": "choice",
+          "answer": ">",
+          "options": [
+            "<",
+            "=",
+            ">"
+          ]
+        },
+        {
+          "id": "M7-RAT-02b-D3-B",
+          "point": "M7-RAT-02",
+          "prompt": "比较-1.25和-6/5，选择关系符号。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "分数小数比较",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-02-P07",
+          "explanation": "分数小数比较",
+          "type": "choice",
+          "answer": "<",
+          "options": [
+            "<",
+            "=",
+            ">"
+          ]
+        },
+        {
+          "id": "M7-RAT-02b-D4-A",
+          "point": "M7-RAT-02",
+          "prompt": "判断：绝对值大的负数一定更大。举反例并纠正。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "比较规则的适用边界",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-02-P10（举反例并纠正）",
+          "explanation": "比较规则的适用边界",
+          "type": "rubric",
+          "sample": "错误，例如-7<-3，但7>3；两个负数绝对值大的反而小。",
+          "criteria": [
+            {
+              "label": "判断",
+              "max": 1
+            },
+            {
+              "label": "反例与规则",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02b-D5-A",
+          "point": "M7-RAT-02",
+          "prompt": "找出-4<x≤1中的全部整数，并说明端点是否包含。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "不等关系与文字条件互换；端点判断",
+          "level": "L3–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "3–4",
+          "sourceRef": "M7-RAT-02-P08（列出整数并说明端点是否包含）",
+          "explanation": "不等关系与文字条件互换；端点判断",
+          "type": "rubric",
+          "sample": "-3、-2、-1、0、1；-4不含、1含。",
+          "criteria": [
+            {
+              "label": "完整整数集合",
+              "max": 1
+            },
+            {
+              "label": "端点判断",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03a-D3-A",
+          "point": "M7-RAT-03",
+          "prompt": "求-(-4)及0的相反数。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "符号和零",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "N3的前两小问",
+          "explanation": "符号和零",
+          "type": "rubric",
+          "sample": "4、0。",
+          "criteria": [
+            {
+              "label": "第一问",
+              "max": 1
+            },
+            {
+              "label": "第二问",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03a-D3-B",
+          "point": "M7-RAT-03",
+          "prompt": "求-(-6)及0的相反数。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "符号和零",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "R3的前两小问",
+          "explanation": "符号和零",
+          "type": "rubric",
+          "sample": "6、0。",
+          "criteria": [
+            {
+              "label": "第一问",
+              "max": 1
+            },
+            {
+              "label": "第二问",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03a-D4-A",
+          "point": "M7-RAT-03",
+          "prompt": "判断：相反数一定是负数。举反例。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "负号不等于负数",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-03-P10（判断并举反例）",
+          "explanation": "负号不等于负数",
+          "type": "rubric",
+          "sample": "错误，如-5的相反数为5。",
+          "criteria": [
+            {
+              "label": "判断",
+              "max": 1
+            },
+            {
+              "label": "反例",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03b-D3-A",
+          "point": "M7-RAT-03",
+          "prompt": "计算|-3|+|-4|-|2|以及|0|，按顺序作答。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "绝对值计算、零及外部负号",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-03-P09及P03的零小问",
+          "explanation": "绝对值计算、零及外部负号",
+          "type": "rubric",
+          "sample": "5、0。",
+          "criteria": [
+            {
+              "label": "第一问5",
+              "max": 1
+            },
+            {
+              "label": "第二问0",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03b-D3-B",
+          "point": "M7-RAT-03",
+          "prompt": "计算-|-7|；比较|-5|和|3|。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "绝对值计算、零及外部负号",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-03-P04及P07",
+          "explanation": "绝对值计算、零及外部负号",
+          "type": "rubric",
+          "sample": "-7；5>3。",
+          "criteria": [
+            {
+              "label": "第一问-7",
+              "max": 1
+            },
+            {
+              "label": "第二问比较正确",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03b-D6-A",
+          "point": "M7-RAT-03",
+          "prompt": "若a<0且|a|=8，求a，并解释条件如何排除另一解。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "逆向条件",
+          "level": "L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "3–4",
+          "sourceRef": "M7-RAT-03-P06（解释负数条件如何排除另一解）",
+          "explanation": "逆向条件",
+          "type": "rubric",
+          "sample": "a=-8；绝对值8对应±8，负数条件排除+8。",
+          "criteria": [
+            {
+              "label": "求值",
+              "max": 1
+            },
+            {
+              "label": "解释条件",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03b-D7-A",
+          "point": "M7-RAT-03",
+          "prompt": "数轴上点P到-3和2的距离之和等于5，P在哪里？若和为7呢？说明为何没有其他解。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "综合迁移（进阶）",
+          "level": "L5",
+          "difficulty": "提高",
+          "estimatedMinutes": "5–8",
+          "sourceRef": "T1",
+          "explanation": "综合迁移（进阶）",
+          "type": "rubric",
+          "sample": "和为5时在[-3,2]任一点；为7时-4或3。区间内和固定5，外部每远离1单位增加2。",
+          "criteria": [
+            {
+              "label": "第一问完整",
+              "max": 1
+            },
+            {
+              "label": "第二问完整",
+              "max": 1
+            },
+            {
+              "label": "区间内外理由",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03b-D7-B",
+          "point": "M7-RAT-03",
+          "prompt": "直线上的三个站点位于-4、1、6；选择服务站位置使到三站距离和最小，并说明理由。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "综合迁移（进阶）",
+          "level": "L5",
+          "difficulty": "提高",
+          "estimatedMinutes": "5–8",
+          "sourceRef": "T2",
+          "explanation": "综合迁移（进阶）",
+          "type": "rubric",
+          "sample": "位置1，最小和10；两外点距离和至少10，再加到1的距离，仅在1同时取等。",
+          "criteria": [
+            {
+              "label": "位置",
+              "max": 1
+            },
+            {
+              "label": "最小和",
+              "max": 1
+            },
+            {
+              "label": "下界与取等",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03b-D8-A",
+          "point": "M7-RAT-03",
+          "prompt": "站点为-4、1、6、9，最佳位置是否唯一？改为任意四个递增有理数，归纳并解释。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D8",
+          "side": "A",
+          "focus": "一般化（进阶）",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "8–10",
+          "sourceRef": "T3",
+          "explanation": "一般化（进阶）",
+          "type": "rubric",
+          "sample": "不唯一，为[1,6]，最小和18。一般a<b<c<d，在[b,c]取最小(d-a)+(c-b)，外内配对下界同时取等。",
+          "criteria": [
+            {
+              "label": "实例",
+              "max": 1
+            },
+            {
+              "label": "一般结论",
+              "max": 1
+            },
+            {
+              "label": "论证",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03c-D3-A",
+          "point": "M7-RAT-03",
+          "prompt": "求|x|=3的全部解。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "03c",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "反求数",
+          "level": "L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "2",
+          "sourceRef": "M7-RAT-03-P05",
+          "explanation": "反求数",
+          "type": "multiple",
+          "answer": [
+            "−3",
+            "3"
+          ],
+          "options": [
+            "−3",
+            "0",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "id": "M7-RAT-03c-D3-B",
+          "point": "M7-RAT-03",
+          "prompt": "求绝对值为4的所有有理数，以及绝对值为0的数。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "03c",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "反求数",
+          "level": "L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "2",
+          "sourceRef": "N3的后两小问",
+          "explanation": "反求数",
+          "type": "rubric",
+          "sample": "±4；0。",
+          "criteria": [
+            {
+              "label": "两解完整",
+              "max": 1
+            },
+            {
+              "label": "零",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-03c-D6-A",
+          "point": "M7-RAT-03",
+          "prompt": "数轴上两点互为相反数且距离12，求两点坐标。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "03c",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "逆向完整性",
+          "level": "L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "3–4",
+          "sourceRef": "M7-RAT-03-P13",
+          "explanation": "逆向完整性",
+          "type": "rubric",
+          "sample": "-6、6；各距原点6。",
+          "criteria": [
+            {
+              "label": "两个坐标",
+              "max": 1
+            },
+            {
+              "label": "对称距离依据",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-04a-D3-A",
+          "point": "M7-RAT-04",
+          "prompt": "计算-8+(-6)。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "同号和分数",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-04-P01",
+          "explanation": "同号和分数",
+          "type": "number",
+          "answer": "-14"
+        },
+        {
+          "id": "M7-RAT-04a-D3-B",
+          "point": "M7-RAT-04",
+          "prompt": "计算-2/3+1/6。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "同号和分数",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-04-P08",
+          "explanation": "同号和分数",
+          "type": "number",
+          "answer": "-1/2"
+        },
+        {
+          "id": "M7-RAT-04a-D4-A",
+          "point": "M7-RAT-04",
+          "prompt": "纠错：-7+2=5。写正确结果及理由。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "异号相加的符号与抵消",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-04-P11（纠正并解释）",
+          "explanation": "异号相加的符号与抵消",
+          "type": "rubric",
+          "sample": "-5；负数绝对值较大，取负号。",
+          "criteria": [
+            {
+              "label": "结果",
+              "max": 1
+            },
+            {
+              "label": "符号依据",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-04b-D3-A",
+          "point": "M7-RAT-04",
+          "prompt": "计算3/4-(-1/8)。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "分数与负数减法",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-04-P09",
+          "explanation": "分数与负数减法",
+          "type": "number",
+          "answer": "7/8"
+        },
+        {
+          "id": "M7-RAT-04b-D3-B",
+          "point": "M7-RAT-04",
+          "prompt": "计算-11-(-6)。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "分数与负数减法",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-04-P07",
+          "explanation": "分数与负数减法",
+          "type": "number",
+          "answer": "-5"
+        },
+        {
+          "id": "M7-RAT-04b-D4-A",
+          "point": "M7-RAT-04",
+          "prompt": "纠错：-6-(-2)=-8。写正确结果及理由。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "减负数",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-04-P12（纠错并解释）",
+          "explanation": "减负数",
+          "type": "rubric",
+          "sample": "-4；减负数改为加其相反数。",
+          "criteria": [
+            {
+              "label": "结果",
+              "max": 1
+            },
+            {
+              "label": "规则",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-04c-D3-A",
+          "point": "M7-RAT-04",
+          "prompt": "初温-3℃，上升8℃再下降11℃，求最终温度、净变化和累计变化大小。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "04c",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "起点变化终点",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "N4的温度小问",
+          "explanation": "起点变化终点",
+          "type": "rubric",
+          "sample": "-6℃；净-3℃；累计19℃。",
+          "criteria": [
+            {
+              "label": "终温",
+              "max": 1
+            },
+            {
+              "label": "净变化",
+              "max": 1
+            },
+            {
+              "label": "累计变化",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-04c-D3-B",
+          "point": "M7-RAT-04",
+          "prompt": "初温-5℃，上升9℃再下降7℃，求最终温度、净变化和累计变化大小。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "04c",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "起点变化终点",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "R4的温度小问",
+          "explanation": "起点变化终点",
+          "type": "rubric",
+          "sample": "-3℃；净+2℃；累计16℃。",
+          "criteria": [
+            {
+              "label": "终温",
+              "max": 1
+            },
+            {
+              "label": "净变化",
+              "max": 1
+            },
+            {
+              "label": "累计变化",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-05a-D3-A",
+          "point": "M7-RAT-05",
+          "prompt": "计算(-2/3)×(9/4)。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "分数及多因数",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-05-P06",
+          "explanation": "分数及多因数",
+          "type": "number",
+          "answer": "-3/2"
+        },
+        {
+          "id": "M7-RAT-05a-D3-B",
+          "point": "M7-RAT-05",
+          "prompt": "计算(-2)×3×(-5)。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "分数及多因数",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-05-P08",
+          "explanation": "分数及多因数",
+          "type": "number",
+          "answer": "30"
+        },
+        {
+          "id": "M7-RAT-05a-D5-A",
+          "point": "M7-RAT-05",
+          "prompt": "温度每小时下降2℃，连续6小时变化多少？写乘法式并解释符号。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "有向重复运动和参考方向改变",
+          "level": "L3–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "3–4",
+          "sourceRef": "M7-RAT-05-P13（写乘法式并解释符号）",
+          "explanation": "有向重复运动和参考方向改变",
+          "type": "rubric",
+          "sample": "6×(-2)=-12℃；负号表示下降。",
+          "criteria": [
+            {
+              "label": "列式与结果",
+              "max": 1
+            },
+            {
+              "label": "符号含义",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-05b-D3-A",
+          "point": "M7-RAT-05",
+          "prompt": "计算(-5/6)÷(-10/9)。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "倒数方向及分数",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-05-P07",
+          "explanation": "倒数方向及分数",
+          "type": "number",
+          "answer": "3/4"
+        },
+        {
+          "id": "M7-RAT-05b-D4-A",
+          "point": "M7-RAT-05",
+          "prompt": "纠错：0÷0=0。说明原因。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "零除数边界",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "S-B5的0÷0小问",
+          "explanation": "零除数边界",
+          "type": "rubric",
+          "sample": "错误；任意数乘0均为0，商不唯一，普通除法不定义。",
+          "criteria": [
+            {
+              "label": "判断",
+              "max": 1
+            },
+            {
+              "label": "不唯一原因",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-05c-D3-A",
+          "point": "M7-RAT-05",
+          "prompt": "计算(-3)³。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "05c",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "直接乘方",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-05-P09",
+          "explanation": "直接乘方",
+          "type": "number",
+          "answer": "-27"
+        },
+        {
+          "id": "M7-RAT-05c-D3-B",
+          "point": "M7-RAT-05",
+          "prompt": "分别计算-4²和(-4)²。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "05c",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "直接乘方",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-05-P10",
+          "explanation": "直接乘方",
+          "type": "rubric",
+          "sample": "-16、16。",
+          "criteria": [
+            {
+              "label": "第一问",
+              "max": 1
+            },
+            {
+              "label": "第二问",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-05c-D4-A",
+          "point": "M7-RAT-05",
+          "prompt": "纠错：(-2)⁴=-16。说明理由。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "05c",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "括号及外部负号",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-05-P11（纠错并解释）",
+          "explanation": "括号及外部负号",
+          "type": "rubric",
+          "sample": "16；负底数偶次幂为正。",
+          "criteria": [
+            {
+              "label": "结果",
+              "max": 1
+            },
+            {
+              "label": "理由",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-05c-D4-B",
+          "point": "M7-RAT-05",
+          "prompt": "纠错：-3²=9。说明理由。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "05c",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "括号及外部负号",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "S-A5的乘方小问",
+          "explanation": "括号及外部负号",
+          "type": "rubric",
+          "sample": "-9；先算3²再取负。",
+          "criteria": [
+            {
+              "label": "结果",
+              "max": 1
+            },
+            {
+              "label": "理由",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06a-D2-A",
+          "point": "M7-RAT-06",
+          "prompt": "比较-4+3×5与(-4+3)×5的结果，并解释。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "括号与层级",
+          "level": "L2",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-06-P01和M7-RAT-06-P02比较并解释",
+          "explanation": "括号与层级",
+          "type": "rubric",
+          "sample": "11与-5；前者先乘，后者先括号。",
+          "criteria": [
+            {
+              "label": "两个结果",
+              "max": 1
+            },
+            {
+              "label": "顺序依据",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06a-D3-A",
+          "point": "M7-RAT-06",
+          "prompt": "计算(-3/4)÷(-3/2)+1/2。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "不同运算层级",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-06-P10",
+          "explanation": "不同运算层级",
+          "type": "number",
+          "answer": "1"
+        },
+        {
+          "id": "M7-RAT-06a-D3-B",
+          "point": "M7-RAT-06",
+          "prompt": "计算-2×[3-(-4)]。",
+          "max": 1,
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "不同运算层级",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "estimatedMinutes": "1–3",
+          "sourceRef": "M7-RAT-06-P09",
+          "explanation": "不同运算层级",
+          "type": "number",
+          "answer": "-14"
+        },
+        {
+          "id": "M7-RAT-06a-D4-A",
+          "point": "M7-RAT-06",
+          "prompt": "纠错：18÷3×2=3。说明理由。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "同级顺序",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-06-P11（纠错并解释同级顺序）",
+          "explanation": "同级顺序",
+          "type": "rubric",
+          "sample": "12；乘除同级从左往右。",
+          "criteria": [
+            {
+              "label": "结果",
+              "max": 1
+            },
+            {
+              "label": "顺序",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06a-D5-A",
+          "point": "M7-RAT-06",
+          "prompt": "水位初始-3米，每小时升1.5米，3小时后又下降2米。列综合算式求最终水位。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "文字转算式",
+          "level": "L3–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "3–4",
+          "sourceRef": "M7-RAT-06-P14",
+          "explanation": "文字转算式",
+          "type": "rubric",
+          "sample": "-3+3×1.5-2=-0.5米。",
+          "criteria": [
+            {
+              "label": "综合算式",
+              "max": 1
+            },
+            {
+              "label": "结果",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06b-D2-A",
+          "point": "M7-RAT-06",
+          "prompt": "用两种方法计算(-12)×(1/4-2/3)，解释分配律为何保证等价。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "06b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "等价原理",
+          "level": "L2",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "M7-RAT-06-P16（两种方法并解释分配律为何保证等价）",
+          "explanation": "等价原理",
+          "type": "rubric",
+          "sample": "先括号得(-12)×(-5/12)=5；分配得-3+8=5；分配律保持等价。",
+          "criteria": [
+            {
+              "label": "先括号",
+              "max": 1
+            },
+            {
+              "label": "分配律",
+              "max": 1
+            },
+            {
+              "label": "等价理由",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06b-D3-A",
+          "point": "M7-RAT-06",
+          "prompt": "用简便方法算-25×17×4、(-7)+12+7+(-2)、(-12)×(1/3-3/4)，写明运算律。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "06b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "交换结合分配",
+          "level": "L3",
+          "difficulty": "中等",
+          "estimatedMinutes": "4–5",
+          "sourceRef": "N7的前三项",
+          "explanation": "交换结合分配",
+          "type": "rubric",
+          "sample": "-1700、10、5；乘法交换结合、加法交换结合、乘法分配律。",
+          "criteria": [
+            {
+              "label": "第一式及运算律",
+              "max": 1
+            },
+            {
+              "label": "第二式及运算律",
+              "max": 1
+            },
+            {
+              "label": "第三式及运算律",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06b-D3-B",
+          "point": "M7-RAT-06",
+          "prompt": "简算-125×9×8、(-9)+15+9+(-5)、(-20)×(1/5-3/4)，写明运算律。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "06b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "交换结合分配",
+          "level": "L3",
+          "difficulty": "中等",
+          "estimatedMinutes": "4–5",
+          "sourceRef": "R7的前三项",
+          "explanation": "交换结合分配",
+          "type": "rubric",
+          "sample": "-9000、10、11；乘法交换结合、加法交换结合、乘法分配律。",
+          "criteria": [
+            {
+              "label": "第一式及运算律",
+              "max": 1
+            },
+            {
+              "label": "第二式及运算律",
+              "max": 1
+            },
+            {
+              "label": "第三式及运算律",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06b-D4-A",
+          "point": "M7-RAT-06",
+          "prompt": "计算8-(3-2)和(8-3)-2，判断是否相等并解释。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "06b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "减法不满足结合律",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "N7的末项（计算两式并解释）",
+          "explanation": "减法不满足结合律",
+          "type": "rubric",
+          "sample": "7与3，不等；减法不满足结合律。",
+          "criteria": [
+            {
+              "label": "两个结果",
+              "max": 1
+            },
+            {
+              "label": "理由",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06b-D4-B",
+          "point": "M7-RAT-06",
+          "prompt": "计算10-(4-3)和(10-4)-3，判断是否相等并解释。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "06b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "减法不满足结合律",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "2–3",
+          "sourceRef": "R7的末项（计算两式并解释）",
+          "explanation": "减法不满足结合律",
+          "type": "rubric",
+          "sample": "9与3，不等；减法不满足结合律。",
+          "criteria": [
+            {
+              "label": "两个结果",
+              "max": 1
+            },
+            {
+              "label": "理由",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06b-D5-A",
+          "point": "M7-RAT-06",
+          "prompt": "用分配律算99×(-7)，写出拆分及运算律。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "06b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "由拆分因数转为提取共同因数",
+          "level": "L3–L4",
+          "difficulty": "中等",
+          "estimatedMinutes": "3–4",
+          "sourceRef": "M7-RAT-06-P15（写出拆分和运算律）",
+          "explanation": "由拆分因数转为提取共同因数",
+          "type": "rubric",
+          "sample": "(100-1)×(-7)=-700+7=-693；分配律。",
+          "criteria": [
+            {
+              "label": "拆分及运算律",
+              "max": 1
+            },
+            {
+              "label": "结果",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
         }
       ],
       "reviews": [
