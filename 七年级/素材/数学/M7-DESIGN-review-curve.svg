@@ -6,10 +6,10 @@
 <line x1="610" y1="104" x2="650" y2="104" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="7 6"/><text x="662" y="110" font-size="17" fill="#475569">未主动复习</text>
 <path d="M96 112 V392 H870" fill="none" stroke="#64748b" stroke-width="2"/>
 <path d="M110 128 C 180 300, 350 352, 860 373" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="7 6"/>
-<path d="M110 128 Q175 235 250 252 L250 148 Q330 216 460 236 L460 140 Q600 187 740 211 L740 144 Q810 155 860 172" fill="none" stroke="#0d9488" stroke-width="3.5" stroke-linejoin="round"/>
-<g stroke="#64c99e" stroke-dasharray="4 5" stroke-width="1.5"><path d="M250 252 V392"/><path d="M460 236 V392"/><path d="M740 211 V392"/></g>
-<g text-anchor="middle" fill="#244b5c"><text x="110" y="422" font-size="18">补学当天</text><text x="250" y="422" font-size="18">1–3 天</text><text x="460" y="422" font-size="18">约 7 天</text><text x="740" y="422" font-size="18">约 14–30 天</text></g>
-<g text-anchor="middle" font-size="16" fill="#475569"><text x="110" y="449">独立验证</text><text x="250" y="449">闭卷回忆</text><text x="460" y="449">平行复测</text><text x="740" y="449">学校测验或抽查</text></g>
+<path d="M110 128 Q200 245 360 262 L360 145 Q530 200 700 222 L700 142 Q790 152 860 165" fill="none" stroke="#0d9488" stroke-width="3.5" stroke-linejoin="round"/>
+<g stroke="#64c99e" stroke-dasharray="4 5" stroke-width="1.5"><path d="M360 262 V392"/><path d="M700 222 V392"/></g>
+<g text-anchor="middle" fill="#244b5c"><text x="110" y="422" font-size="18">补学当天</text><text x="360" y="422" font-size="18">约 1 周</text><text x="700" y="422" font-size="18">约 1 个月或月考</text></g>
+<g text-anchor="middle" font-size="16" fill="#475569"><text x="110" y="449">独立验证</text><text x="360" y="449">闭卷做 1–3 道平行题</text><text x="700" y="449">学校测验或混合抽查</text></g>
 <rect x="45" y="480" width="810" height="60" rx="12" fill="#d1fae5" stroke="#64c99e" stroke-width="2"/>
-<text x="450" y="504" text-anchor="middle" font-size="18" fill="#065f46">不会则缩短间隔，独立通过则延长，稳定掌握后减少重复</text>
-<text x="450" y="528" text-anchor="middle" font-size="16" fill="#065f46">参考窗口可跳过或调整；优先复用学校测验，不强制逐轮复习</text></svg>
+<text x="450" y="504" text-anchor="middle" font-size="18" fill="#065f46">做错就补学并在下个复习日再查；两次独立做对就算已掌握</text>
+<text x="450" y="528" text-anchor="middle" font-size="16" fill="#065f46">学校作业或测验已覆盖就算通过；任务重的那周可以顺延</text></svg>
