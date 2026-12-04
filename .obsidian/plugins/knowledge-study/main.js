@@ -232,7 +232,8 @@ function recordLabel(attempt, topic) {
 function makeSession(topic, kind, options = {}) {
   if (kind === "diagnostic") {
     const {unit, side = "A", dim = "core"} = options;
-    const questions = topic.practice.filter(q => q.diagnostic && q.unit === unit && q.side === side && (dim === "core" ? Number(q.dimensionV2.slice(1)) <= 6 : q.dimensionV2 === dim));
+    const questions = topic.practice.filter(q => q.diagnostic && q.unit === unit && q.side === side && (dim === "core" ? Number(q.dimensionV2.slice(1)) <= 6 : q.dimensionV2 === dim))
+      .sort((a, b) => Number(a.dimensionV2.slice(1)) - Number(b.dimensionV2.slice(1)));
     return {topic, kind, unit, side, dim, key: topic.key + "/diagnostic/" + unit + "/" + side + "/" + dim, questions};
   }
   if (kind === "practice") {
@@ -247,6 +248,25 @@ function makeSession(topic, kind, options = {}) {
       questions: topic.reviews[step][variant]};
   }
   return {topic, kind, key: topic.key + "/" + kind, questions: topic[kind]};
+}
+
+const V2_LABELS = ["概念识记", "原理理解", "基础应用", "边界辨析", "变式应用", "逆向推理", "综合迁移", "探索论证"];
+
+// 八维证据只描述本次作答，不推断掌握等级（M3/M4 需人工确认独立性与未见题条件）。
+function diagnosticEvidence(record) {
+  return V2_LABELS.map((label, index) => {
+    const dimension = "D" + (index + 1);
+    const items = record.items.filter(item => item.dimensionV2 === dimension);
+    const marks = items.map(item => record.marks[item.id]);
+    let status;
+    if (!items.length) status = "未测";
+    else if (items.every(item => !item.answer)) status = "未作答";
+    else if (marks.some(mark => !mark)) status = "待核对";
+    else if (items.every((item, k) => item.answer && marks[k].score === item.max)) status = "本次通过";
+    else if (marks.some(mark => mark.score > 0)) status = "部分证据";
+    else status = "需补学";
+    return {dimension, label, status};
+  });
 }
 
 function makeAttempt(spec, answers) {
@@ -603,9 +623,8 @@ class StudySession extends Modal {
       }
     }
     if (record.kind === "diagnostic") {
-      const labels=["概念识记","原理理解","基础应用","边界辨析","变式应用","逆向推理","综合迁移","探索论证"];
       const list=summary.createEl("ul",{cls:"ks-dimensions",attr:{"aria-label":"八维作答证据"}});
-      for(let i=1;i<=8;i++){const d="D"+i,items=record.items.filter(x=>x.dimensionV2===d),marks=items.map(x=>record.marks[x.id]);let status=!items.length?"未测":items.every(x=>!x.answer)?"未作答":marks.some(x=>!x)?"待核对":items.every((x,k)=>x.answer&&marks[k].score===x.max)?"本次通过":marks.some(x=>x.score>0)?"部分证据":"需补学";list.createEl("li",{text:labels[i-1]+"："+status});}
+      for(const entry of diagnosticEvidence(record)) list.createEl("li",{text:entry.label+"："+entry.status});
       summary.createEl("p",{text:"仅反映本次作答，不直接判定M3/M4；独立性及未见题条件需人工确认。",cls:"ks-muted"});
     }
     if (Object.keys(result.dimensions).length) {

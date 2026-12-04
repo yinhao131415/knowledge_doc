@@ -12,7 +12,7 @@ function loadStudy(requestUrl) {
   const obsidian = {MarkdownRenderChild: class {}, Modal: class {}, Plugin: class {}, PluginSettingTab: class {}, Platform: {}, requestUrl};
   const context = {require: () => obsidian, module: {}, setTimeout, clearTimeout, crypto: {randomUUID}};
   return vm.runInNewContext(pluginSource +
-    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject})", context);
+    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence})", context);
 }
 const core = loadStudy();
 const topics = core.validateBank(JSON.parse(fs.readFileSync(path.join(__dirname, "bank.json"), "utf8")));
@@ -161,4 +161,133 @@ test("home shows one card per subject with the final review first", () => {
     assert.ok(group.every(topic => topic.subject === group[0].subject));
     assert.match(group[0].key, /final$/);
   }
+});
+
+// ---------- V2 多维诊断 ----------
+
+const ROOT = path.join(__dirname, "../../..");
+const diagnostic = topics.rat.practice.filter(question => question.diagnostic);
+const cellKey = question => question.unit + "/" + question.dimensionV2;
+function cells() {
+  const map = new Map();
+  for (const question of diagnostic) {
+    const cell = map.get(cellKey(question)) ?? {};
+    assert.equal(cell[question.side], undefined, "重复题位 " + question.id);
+    cell[question.side] = question;
+    map.set(cellKey(question), cell);
+  }
+  return map;
+}
+function diagnosticAttempt(options, answers = {}, day = "2026-12-05") {
+  const attempt = core.makeAttempt(core.makeSession(topics.rat, "diagnostic", options), answers);
+  attempt.day = day;
+  return attempt;
+}
+const plain = value => JSON.parse(JSON.stringify(value));
+const evidence = attempt => Object.fromEntries(core.diagnosticEvidence(attempt).map(entry => [entry.dimension, entry.status]));
+
+test("V2 diagnostic bank pairs every cell with one A diagnosis and one unseen B retest", () => {
+  const units = topics.rat.diagnosticUnits;
+  assert.equal(Object.keys(units).length, 15);
+  const map = cells();
+  assert.equal(map.size, 80);
+  assert.equal(diagnostic.length, 160);
+  for (const [key, cell] of map) {
+    assert.ok(cell.A && cell.B, "题位缺少 A 或 B：" + key);
+    assert.notEqual(cell.A.prompt, cell.B.prompt, "复测与诊断题面相同：" + key);
+    assert.notEqual(cell.A.sample ?? JSON.stringify(cell.A.answer), cell.B.sample ?? JSON.stringify(cell.B.answer),
+      "诊断题参考答案与复测相同，会提前泄露复测答案：" + key);
+  }
+  for (const question of diagnostic) {
+    assert.ok(units[question.unit], "未登记单元 " + question.unit);
+    assert.match(question.dimensionV2, /^D[1-8]$/);
+    assert.match(question.side, /^[AB]$/);
+    assert.equal(question.id, "M7-RAT-" + question.unit + "-" + question.dimensionV2 + "-" + question.side);
+    assert.equal(question.point, "M7-RAT-" + question.unit.slice(0, 2));
+    for (const field of ["level", "difficulty", "estimatedMinutes", "focus"]) assert.ok(question[field], question.id + " 缺少 " + field);
+    if (question.type === "rubric") assert.ok(question.criteria.length && question.sample, question.id + " 缺少评分要点");
+  }
+});
+
+test("diagnostic reference answers never reveal the other side", () => {
+  for (const cell of cells().values()) {
+    const reference = cell.A.sample ?? "";
+    const retest = cell.B.sample ?? "";
+    assert.doesNotMatch(reference, /(^|[；;，,。\s])(R|B)[\s:：同]/, cell.A.id + " 的参考答案混入了复测内容");
+    if (retest.length > 6) assert.ok(!reference.includes(retest), cell.A.id + " 的参考答案包含复测答案");
+  }
+});
+
+test("rational matrix section 6 and the plugin bank describe the same 80 cells", () => {
+  const matrix = fs.readFileSync(path.join(ROOT, "七年级/数学/有理数/有理数-评测矩阵.md"), "utf8");
+  const section = matrix.slice(matrix.indexOf("## 6."), matrix.indexOf("## 7."));
+  const documented = new Set();
+  for (const line of section.split("\n")) {
+    const columns = line.split("|").slice(1, -1).map(text => text.trim());
+    const unit = /^(\d{2}[a-c]) /.exec(columns[0] ?? "")?.[1];
+    if (!unit || columns.length !== 9) continue;
+    columns.slice(1).forEach((text, index) => { if (text !== "—") documented.add(unit + "/D" + (index + 1)); });
+  }
+  assert.deepEqual([...documented].sort(), [...cells().keys()].sort());
+  for (const id of new Set(matrix.match(/M7-RAT-\d{2}[a-c]-D[1-8]-[AB]/g))) assert.ok(topics.rat.questions[id], "矩阵引用了题库中不存在的题号 " + id);
+  const answers = fs.readFileSync(path.join(ROOT, "七年级/答案/数学/有理数-试点评测答案.md"), "utf8");
+  for (const unit of Object.keys(topics.rat.diagnosticUnits)) assert.match(answers, new RegExp("^### " + unit + " ", "m"), "答案缺少单元 " + unit);
+});
+
+test("diagnostic sessions select by unit, side and dimension without mixing A and B", () => {
+  const core6 = core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "A"});
+  assert.equal(core6.dim, "core");
+  assert.deepEqual(plain(core6.questions.map(question => question.dimensionV2)), ["D1", "D2", "D3", "D4", "D5", "D6"].filter(d => cells().has("03b/" + d)));
+  assert.ok(core6.questions.every(question => question.side === "A"));
+  const retest = core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "B", dim: "D6"});
+  assert.deepEqual(plain(retest.questions.map(question => question.id)), ["M7-RAT-03b-D6-B"]);
+  const optional = core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "A", dim: "D7"});
+  assert.deepEqual(plain(optional.questions.map(question => question.id)), ["M7-RAT-03b-D7-A"]);
+  assert.equal(core.makeSession(topics.rat, "diagnostic", {unit: "01a", side: "A", dim: "D8"}).questions.length, 0);
+  assert.notEqual(core6.key, core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "B"}).key);
+  const ordinary = core.makeSession(topics.rat, "practice", {point: "M7-RAT-03"});
+  assert.ok(ordinary.questions.length && ordinary.questions.every(question => !question.diagnostic), "普通练习混入了诊断题");
+});
+
+test("diagnostic objective answers score automatically, open answers wait for review", () => {
+  const recorded = diagnosticAttempt({unit: "01a", side: "A", dim: "D3"}, {"M7-RAT-01a-D3-A": "−9 米"});
+  assert.deepEqual(plain(recorded.marks["M7-RAT-01a-D3-A"]), {score: 1, source: "rule"});
+  const both = diagnosticAttempt({unit: "03c", side: "A", dim: "D3"}, {"M7-RAT-03c-D3-A": JSON.stringify(["3", "−3"])});
+  assert.equal(both.marks["M7-RAT-03c-D3-A"].score, topics.rat.questions["M7-RAT-03c-D3-A"].max);
+  const one = diagnosticAttempt({unit: "03c", side: "A", dim: "D3"}, {"M7-RAT-03c-D3-A": JSON.stringify(["3"])});
+  assert.equal(one.marks["M7-RAT-03c-D3-A"].score, 0, "漏解不能得分");
+  const open = diagnosticAttempt({unit: "03b", side: "A", dim: "D6"}, {"M7-RAT-03b-D6-A": "a=-8"});
+  assert.equal(open.marks["M7-RAT-03b-D6-A"], null);
+  const result = core.grade(open);
+  assert.equal(result.level, null, "诊断不给卷面等级");
+  assert.deepEqual(plain(result.dimensions), {}, "诊断不进入六维卷面评分");
+  assert.ok(result.pending > 0);
+});
+
+test("evidence report distinguishes untested, blank, pending, passed, partial and failed", () => {
+  const blank = diagnosticAttempt({unit: "03b", side: "A"});
+  const status = evidence(blank);
+  assert.equal(status.D1, "未作答");
+  assert.equal(status.D7, "未测", "核心诊断不包含 D7");
+  assert.equal(status.D8, "未测");
+
+  const pending = diagnosticAttempt({unit: "03b", side: "A", dim: "D6"}, {"M7-RAT-03b-D6-A": "a=-8"});
+  assert.equal(evidence(pending).D6, "待核对");
+  assert.equal(evidence(pending).D1, "未测", "没出的维度是未测，不是需补学");
+  pending.marks["M7-RAT-03b-D6-A"] = {score: topics.rat.questions["M7-RAT-03b-D6-A"].max, source: "manual"};
+  assert.equal(evidence(pending).D6, "本次通过");
+
+  const wrong = diagnosticAttempt({unit: "01a", side: "A", dim: "D3"}, {"M7-RAT-01a-D3-A": "9"});
+  assert.equal(evidence(wrong).D3, "需补学");
+
+  const multi = topics.rat.practice.find(question => question.diagnostic && question.type === "rubric" && question.max > 1);
+  const partial = diagnosticAttempt({unit: multi.unit, side: multi.side, dim: multi.dimensionV2}, {[multi.id]: "只答了一半"});
+  partial.marks[multi.id] = {score: 1, source: "manual"};
+  assert.equal(evidence(partial)[multi.dimensionV2], "部分证据");
+});
+
+test("students can open the V2 diagnostic from the rational assessment page", () => {
+  const page = fs.readFileSync(path.join(ROOT, "七年级/数学/有理数/有理数-专项测评.md"), "utf8");
+  assert.match(page, /```knowledge-study\nrat-diagnostic\n```/);
+  assert.match(pluginSource, /key === "rat-diagnostic"/);
 });
