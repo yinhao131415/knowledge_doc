@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350"><title>为什么 a 小于 0 时 |a| 等于 −a</title><rect width="720" height="350" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="31" font-size="18" font-weight="bold">为什么 a &lt; 0 时，|a| = −a</text>
+<path d="M50 110L672 110" stroke="#20354a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M672 110L663 115.3L663 104.7Z" fill="#20354a"/>
+<path d="M80 105L80 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="80" y="134" font-size="13">−4</text>
+<path d="M150 105L150 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="150" y="134" font-size="13">−3</text>
+<path d="M220 105L220 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="220" y="134" font-size="13">−2</text>
+<path d="M290 105L290 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="290" y="134" font-size="13">−1</text>
+<path d="M360 105L360 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="360" y="134" font-size="13">0</text>
+<path d="M430 105L430 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="430" y="134" font-size="13">1</text>
+<path d="M500 105L500 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="500" y="134" font-size="13">2</text>
+<path d="M570 105L570 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="570" y="134" font-size="13">3</text>
+<path d="M640 105L640 115" stroke="#20354a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="640" y="134" font-size="13">4</text>
+<circle cx="150" cy="110" r="5" fill="#c0392b"/><text x="150" y="88" font-size="16" fill="#c0392b" font-weight="bold">a = −3</text>
+<circle cx="570" cy="110" r="5" fill="#3976ae"/><text x="570" y="88" font-size="16" fill="#3976ae" font-weight="bold">−a = 3</text>
+<path d="M150 146V156H358V146" stroke="#c0392b" stroke-width="1.6" fill="none"/><text x="254" y="176" font-size="14" fill="#c0392b">a 到原点的距离 = 3</text>
+<path d="M362 146V156H570V146" stroke="#3976ae" stroke-width="1.6" fill="none"/><text x="466" y="176" font-size="14" fill="#3976ae">−a 本身就是 3</text>
+<rect x="20" y="198" width="218.667" height="100" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<path d="M28 198h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#e4f3ea"/>
+<text x="129.333" y="218" font-size="15" fill="#2e7d4f" font-weight="bold">a &gt; 0</text>
+<text x="129.333" y="252" font-size="17" font-weight="bold">|a| = a</text>
+<text x="129.333" y="280" font-size="13.5">例：|5| = 5</text>
+<rect x="250.667" y="198" width="218.667" height="100" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<path d="M258.66700000000003 198h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#fbf0dc"/>
+<text x="360.0" y="218" font-size="15" fill="#b9770e" font-weight="bold">a = 0</text>
+<text x="360.0" y="252" font-size="17" font-weight="bold">|a| = 0</text>
+<text x="360.0" y="280" font-size="13.5">0 到原点的距离是 0</text>
+<rect x="481.333" y="198" width="218.667" height="100" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.4"/>
+<path d="M489.333 198h202.667a8 8 0 0 1 8 8v20h-218.667v-20a8 8 0 0 1 8 -8z" fill="#fbe6e3"/>
+<text x="590.666" y="218" font-size="15" fill="#c0392b" font-weight="bold">a &lt; 0</text>
+<text x="590.666" y="252" font-size="17" font-weight="bold">|a| = −a</text>
+<text x="590.666" y="280" font-size="13.5">例：|−3| = −(−3) = 3</text>
+<text x="360" y="330" font-size="14.5">−a 不一定是负数：a 是负数时，−a 反而是正数，正好等于距离</text>
+</g></svg>
