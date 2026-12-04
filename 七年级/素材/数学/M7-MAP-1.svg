@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460"><rect width="720" height="460" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle">
+<text x="360" y="30" font-size="18" font-weight="bold">初一数学知识地图：3 个领域 · 8 条主线</text>
+<rect x="20" y="46" width="300" height="34" rx="8" fill="#3976ae"/>
+<text x="170" y="68" font-size="15" fill="#ffffff" font-weight="bold">数与代数</text>
+<rect x="330" y="46" width="260" height="34" rx="8" fill="#2e7d4f"/>
+<text x="460" y="68" font-size="15" fill="#ffffff" font-weight="bold">图形与几何</text>
+<rect x="600" y="46" width="100" height="34" rx="8" fill="#b9770e"/>
+<text x="650" y="68" font-size="15" fill="#ffffff" font-weight="bold">统计</text>
+<rect x="20" y="92" width="300" height="92" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<text x="170" y="116" font-size="14.5" fill="#3976ae" font-weight="bold">① 数：数越来越多</text>
+<text x="170" y="141" font-size="12.5">正整数 → 有理数（添负数）→ 实数（添无理数）</text>
+<text x="170" y="164" font-size="12.5">怎么表示：数轴　怎么算：符号法则 + 运算律</text>
+<rect x="20" y="195" width="300" height="92" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<text x="170" y="219" font-size="14.5" fill="#3976ae" font-weight="bold">② 式：用字母表示数</text>
+<text x="170" y="244" font-size="12.5">代数式 → 单项式、多项式 → 整式加减</text>
+<text x="170" y="267" font-size="12.5">七下继续：整式乘除 → 因式分解 → 分式</text>
+<rect x="20" y="298" width="300" height="92" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<text x="170" y="322" font-size="14.5" fill="#3976ae" font-weight="bold">③ 关系：相等与不等</text>
+<text x="170" y="347" font-size="12.5">等式性质 → 一元一次方程 → 二元一次方程组</text>
+<text x="170" y="370" font-size="12.5">不等式性质 → 一元一次不等式（组）</text>
+<rect x="330" y="92" width="260" height="70" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<text x="460" y="114" font-size="14.5" fill="#2e7d4f" font-weight="bold">④ 认识图形</text>
+<text x="460" y="136" font-size="12.5">立体图形、展开图、三视图</text>
+<text x="460" y="154" font-size="12.5">立体想成平面，平面还原立体</text>
+<rect x="330" y="168" width="260" height="70" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<text x="460" y="190" font-size="14.5" fill="#2e7d4f" font-weight="bold">⑤ 度量：多长、多大</text>
+<text x="460" y="212" font-size="12.5">线段的长度、角的度数</text>
+<text x="460" y="230" font-size="12.5">中点、角平分线、余角补角</text>
+<rect x="330" y="244" width="260" height="70" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<text x="460" y="266" font-size="14.5" fill="#2e7d4f" font-weight="bold">⑥ 位置关系</text>
+<text x="460" y="288" font-size="12.5">相交线、垂直、平行线</text>
+<text x="460" y="306" font-size="12.5">判定：怎么证平行；性质：平行后有什么</text>
+<rect x="330" y="320" width="260" height="70" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<text x="460" y="342" font-size="14.5" fill="#2e7d4f" font-weight="bold">⑦ 用数定位置</text>
+<text x="460" y="364" font-size="12.5">数轴（一维）→ 平面直角坐标系（二维）</text>
+<text x="460" y="382" font-size="12.5">连接“数”和“形”的桥</text>
+<rect x="600" y="92" width="100" height="298" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<text x="650" y="116" font-size="14.5" fill="#b9770e" font-weight="bold">⑧ 数据</text>
+<text x="650" y="150" font-size="12.5">收集</text>
+<text x="650" y="176" font-size="12.5">↓</text>
+<text x="650" y="202" font-size="12.5">整理（表格）</text>
+<text x="650" y="228" font-size="12.5">↓</text>
+<text x="650" y="254" font-size="12.5">描述（统计图）</text>
+<text x="650" y="280" font-size="12.5">↓</text>
+<text x="650" y="306" font-size="12.5">分析与判断</text>
+<rect x="20" y="404" width="680" height="40" rx="8" fill="#20354a"/>
+<text x="360" y="429" font-size="14" fill="#ffffff">贯穿全部的 4 个想法：数形结合 · 分类讨论 · 整体思想 · 方程思想（化归）</text>
+</g></svg>

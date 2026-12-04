@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420"><rect width="720" height="420" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a">
+<text x="360" y="30" font-size="18" font-weight="bold" text-anchor="middle">数学工具箱：四层工具，各管一件事</text>
+<rect x="20" y="48" width="150" height="76" rx="8" fill="#e3eef8" stroke="#3976ae" stroke-width="1.4"/>
+<text x="95" y="80" font-size="15" fill="#3976ae" font-weight="bold" text-anchor="middle">T1 表示工具</text>
+<text x="95" y="104" font-size="12.5" text-anchor="middle">把题目翻译成数学</text>
+<rect x="180" y="48" width="520" height="76" rx="8" fill="#ffffff" stroke="#3976ae" stroke-width="1.4"/>
+<text x="198" y="80" font-size="14">数轴 · 字母与代数式 · 方程/不等式 · 坐标系</text>
+<text x="198" y="106" font-size="14">线段图 · 表格 · 价格链 · 统计图</text>
+<rect x="20" y="132" width="150" height="76" rx="8" fill="#e4f3ea" stroke="#2e7d4f" stroke-width="1.4"/>
+<text x="95" y="164" font-size="15" fill="#2e7d4f" font-weight="bold" text-anchor="middle">T2 运算变形</text>
+<text x="95" y="188" font-size="12.5" text-anchor="middle">保证每一步都对</text>
+<rect x="180" y="132" width="520" height="76" rx="8" fill="#ffffff" stroke="#2e7d4f" stroke-width="1.4"/>
+<text x="198" y="164" font-size="14">符号法则 · 运算顺序 · 交换律/结合律/分配律</text>
+<text x="198" y="190" font-size="14">去括号 · 合并同类项 · 等式性质 · 不等式性质</text>
+<rect x="20" y="216" width="150" height="76" rx="8" fill="#fbf0dc" stroke="#b9770e" stroke-width="1.4"/>
+<text x="95" y="248" font-size="15" fill="#b9770e" font-weight="bold" text-anchor="middle">T3 推理依据</text>
+<text x="95" y="272" font-size="12.5" text-anchor="middle">几何每一步的理由</text>
+<rect x="180" y="216" width="520" height="76" rx="8" fill="#ffffff" stroke="#b9770e" stroke-width="1.4"/>
+<text x="198" y="248" font-size="14">定义 · 基本事实（两点之间线段最短、两点确定一条直线…）</text>
+<text x="198" y="274" font-size="14">性质与判定（对顶角、同角的余角/补角、平行线）</text>
+<rect x="20" y="300" width="150" height="76" rx="8" fill="#fbe6e3" stroke="#c0392b" stroke-width="1.4"/>
+<text x="95" y="332" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="middle">T4 思想方法</text>
+<text x="95" y="356" font-size="12.5" text-anchor="middle">卡住时怎么想</text>
+<rect x="180" y="300" width="520" height="76" rx="8" fill="#ffffff" stroke="#c0392b" stroke-width="1.4"/>
+<text x="198" y="332" font-size="14">数形结合 · 分类讨论 · 整体思想</text>
+<text x="198" y="358" font-size="14">方程思想 · 化归（把新问题变成会做的）· 从特殊到一般</text>
+<text x="360" y="404" font-size="14" font-weight="bold" text-anchor="middle">做题顺序：① T1 翻译 → ② T4 定思路 → ③ T2/T3 一步步执行 → ④ 代回检验</text>
+</g></svg>
