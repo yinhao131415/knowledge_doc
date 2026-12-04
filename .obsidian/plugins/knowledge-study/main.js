@@ -218,6 +218,7 @@ function studyPlan(topic, attempts, day = today()) {
 }
 
 function sessionLabel(spec) {
+  if (spec.kind === "diagnostic") return (spec.topic.diagnosticUnits?.[spec.unit] || "多维评测") + " · " + (spec.side === "B" ? "独立复测" : "诊断");
   if (spec.kind === "review") return "第 " + REVIEW_DAYS[spec.step] + " 天复习";
   if (spec.kind === "practice") return spec.topic.points[spec.point] + (spec.stage ? " · " + ({"1":"基础巩固","2":"理解与应用","3":"综合与纠错","4":"生活迁移与挑战","all":"全部训练"}[spec.stage] || "分层训练") : "");
   return LABELS[spec.kind];
@@ -228,10 +229,15 @@ function recordLabel(attempt, topic) {
 }
 
 function makeSession(topic, kind, options = {}) {
+  if (kind === "diagnostic") {
+    const {unit, side = "A", dim = "core"} = options;
+    const questions = topic.practice.filter(q => q.diagnostic && q.unit === unit && q.side === side && (dim === "core" ? Number(q.dimensionV2.slice(1)) <= 6 : q.dimensionV2 === dim));
+    return {topic, kind, unit, side, dim, key: topic.key + "/diagnostic/" + unit + "/" + side + "/" + dim, questions};
+  }
   if (kind === "practice") {
     const point = options.point || Object.keys(topic.points)[0];
     const stage = options.stage;
-    const questions = topic.practice.filter(question => question.point === point && (stage ? question.training && (stage === "all" || String(question.stage) === String(stage)) : !question.training));
+    const questions = topic.practice.filter(question => question.point === point && (stage ? question.training && (stage === "all" || String(question.stage) === String(stage)) : !question.training && !question.diagnostic));
     return {topic, kind, point, stage, key: topic.key + "/" + point + (stage ? "/training/" + stage : ""), questions};
   }
   if (kind === "review") {
@@ -244,8 +250,8 @@ function makeSession(topic, kind, options = {}) {
 
 function makeAttempt(spec, answers) {
   const items = spec.questions.map(question => {
-    const {id, point, dimension, max} = question;
-    return {id, point, dimension, max, answer: answers[id]?.trim() || ""};
+    const {id, point, dimension, dimensionV2, unit, max} = question;
+    return {id, point, dimension, dimensionV2, unit, max, answer: answers[id]?.trim() || ""};
   });
   const marks = {};
   for (const item of items) {
@@ -255,7 +261,7 @@ function makeAttempt(spec, answers) {
     else marks[item.id] = {score: scoreObjective(question, item.answer), source: "rule"};
   }
   return {id: globalThis.crypto.randomUUID(), day: today(), topic: spec.topic.key, kind: spec.kind,
-    point: spec.point, stage: spec.stage, cycle: spec.cycle, step: spec.step, items, marks};
+    point: spec.point, stage: spec.stage, unit: spec.unit, side: spec.side, dim: spec.dim, cycle: spec.cycle, step: spec.step, items, marks};
 }
 
 class InvalidMark extends Error {}
@@ -563,7 +569,7 @@ class StudySession extends Modal {
         this.contentEl.querySelector(".ks-result h2")?.focus({preventScroll: true});
       }
       this.plugin.refresh();
-      if (grade(record).pending && this.plugin.state.settings.ai) void this.plugin.gradeAttempt(record.id);
+      if (grade(record).pending && this.plugin.state.settings.ai && record.kind !== "diagnostic") void this.plugin.gradeAttempt(record.id);
     } catch (error) {
       if (!this.contentEl.isConnected) await this.saveDraft();
       throw error;
@@ -585,15 +591,21 @@ class StudySession extends Modal {
     summary.createEl("h2", {attr: {tabindex: "-1"}, text: result.pending ?
       "已评 " + result.score + " / " + (result.max - result.pending) + " 分" : result.score + " / " + result.max + " 分"});
     summary.createEl("p", {text: result.pending ? "整份满分 " + result.max + " 分 · 还有 " + result.pending + " 分待评" :
-      result.level || (result.passed ? "本次练习达标" : "可以再练一轮")});
+      record.kind === "diagnostic" ? "本次证据记录（非掌握等级）" : result.level || (result.passed ? "本次练习达标" : "可以再练一轮")});
     if (result.pending || error) {
       const message = isGrading ? "本地 AI 正按评分细则评阅，稍后可以在学习记录里看结果。" :
         error ? error + "。已判分的题目已保存，剩余题目仍可核对。" :
           "在题目下方可按评分细则逐项给分。";
       const feedback = summary.createDiv({cls: "ks-muted", text: message, attr: {role: "status"}});
-      if (result.pending && plugin.state.settings.ai && !isGrading) {
+      if (result.pending && plugin.state.settings.ai && !isGrading && record.kind !== "diagnostic") {
         action(feedback, "评阅剩余主观题", () => plugin.gradeAttempt(record.id), true);
       }
+    }
+    if (record.kind === "diagnostic") {
+      const labels=["概念识记","原理理解","基础应用","边界辨析","变式应用","逆向推理","综合迁移","探索论证"];
+      const list=summary.createEl("ul",{cls:"ks-dimensions",attr:{"aria-label":"八维作答证据"}});
+      for(let i=1;i<=8;i++){const d="D"+i,items=record.items.filter(x=>x.dimensionV2===d),marks=items.map(x=>record.marks[x.id]);let status=!items.length?"未测":items.every(x=>!x.answer)?"未作答":marks.some(x=>!x)?"待核对":items.every((x,k)=>x.answer&&marks[k].score===x.max)?"本次通过":marks.some(x=>x.score>0)?"部分证据":"需补学";list.createEl("li",{text:labels[i-1]+"："+status});}
+      summary.createEl("p",{text:"仅反映本次作答，不直接判定M3/M4；独立性及未见题条件需人工确认。",cls:"ks-muted"});
     }
     if (Object.keys(result.dimensions).length) {
       const dimensions = summary.createEl("ul", {cls: "ks-dimensions", attr: {"aria-label": "六维得分"}});
@@ -849,7 +861,7 @@ class KnowledgeStudy extends Plugin {
     const next = this.aiQueue.then(async () => {
       if (this.stopping || !this.state.settings.ai) return;
       const attempt = this.attempt(id);
-      const pending = attempt.items.filter(item => attempt.marks[item.id] === null);
+      const pending = attempt.items.filter(item => attempt.marks[item.id] === null && !this.topics[attempt.topic].questions[item.id]?.manualOnly);
       if (!pending.length) return;
       const model = this.state.settings.model;
       const port = await this.local.connect(model);
@@ -888,6 +900,7 @@ class KnowledgeStudy extends Plugin {
     root.empty();
     root.addClass("ks-view");
     if (key === "rat-training") { this.renderTraining(root); return; }
+    if (key === "rat-diagnostic") { this.renderDiagnostic(root); return; }
     if (key === "home" && this.topics.rat?.practice.some(q => q.training)) { const entry = root.createDiv({cls: "ks-card"}); entry.createEl("h2", {text: "数学 · 有理数分层评测"}); this.renderTraining(entry); }
     const topics = key === "home" ? Object.values(this.topics) : [this.topics[key]].filter(Boolean);
     if (!topics.length) {
@@ -904,6 +917,24 @@ class KnowledgeStudy extends Plugin {
       const footer = root.createDiv({cls: "ks-footer"});
       action(footer, "我的学习记录", () => new StudyHistory(this).open());
     }
+  }
+
+  renderDiagnostic(parent) {
+    const topic = this.topics.rat;
+    const area = parent.createDiv({cls:"ks-card"});
+    area.createEl("h3",{text:"有理数 · 多维诊断（试用）"});
+    area.createEl("p",{text:"已接入显式V2题目；复用旧题的组合题位尚待接入。请选择知识点与维度，未测不等于不会。主观题需按细则人工核对。",cls:"ks-muted"});
+    const row=area.createDiv({cls:"ks-actions"});
+    const unit=row.createEl("select",{attr:{"aria-label":"知识点"}});
+    for(const [id,name] of Object.entries(topic.diagnosticUnits||{})) unit.createEl("option",{value:id,text:name});
+    const side=row.createEl("select",{attr:{"aria-label":"评测类型"}});
+    for(const [id,name] of [["A","首次诊断"],["B","独立复测"]]) side.createEl("option",{value:id,text:name});
+    const dim=row.createEl("select",{attr:{"aria-label":"评测维度"}});
+    const labels=["概念识记","原理理解","基础应用","边界辨析","变式应用","逆向推理","综合迁移（选做）","探索论证（选做）"];
+    const update=()=>{dim.empty();dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
+    unit.addEventListener("change",update);side.addEventListener("change",update);update();
+    action(row,"开始答题",()=>{const spec=makeSession(topic,"diagnostic",{unit:unit.value,side:side.value,dim:dim.value});if(!spec.questions.length)throw new Error("该题位尚未接入，请选择其他维度");return this.openSession(spec);},true);
+    action(row,"查看评测记录",()=>new StudyHistory(this,topic).open());
   }
 
   renderTraining(parent) {
