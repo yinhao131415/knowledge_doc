@@ -26,6 +26,7 @@ function validateBank(bank) {
           !Number.isInteger(question.max) || question.max < 1) throw new Error("无效题目 " + question.id);
       const valid = {
         choice: () => question.options.length > 1 && question.options.includes(question.answer),
+        multiple: () => Array.isArray(question.options) && new Set(question.options).size === question.options.length && Array.isArray(question.answer) && question.answer.length > 0 && new Set(question.answer).size === question.answer.length && question.answer.every(value => question.options.includes(value)),
         number: () => rational(question.answer, question.unit) !== null,
         text: () => question.answers.some(answer => normalize(answer)),
         rubric: () => question.sample && question.criteria.every(item => item.label && Number.isInteger(item.max) && item.max > 0) &&
@@ -75,16 +76,21 @@ function rational(value, unit) {
 function scoreObjective(question, answer) {
   let correct = false;
   if (question.type === "choice") correct = question.answer === answer;
+  if (question.type === "multiple") {
+    try { const given = JSON.parse(answer); correct = Array.isArray(given) && given.length === question.answer.length && new Set(given).size === given.length && question.answer.every(value => given.includes(value)); } catch { correct = false; }
+  }
   if (question.type === "text") correct = question.answers.some(value => normalize(value) === normalize(answer));
   if (question.type === "number") {
     const expected = rational(question.answer, question.unit);
     const given = rational(answer, question.unit);
     correct = !!given && given[0] * expected[1] === expected[0] * given[1];
+    if (correct && question.format === "reduced_fraction") correct = /^\+?1\s*\/\s*8$/.test(normalize(answer));
   }
   return correct ? question.max : 0;
 }
 
 function reference(question) {
+  if (question.type === "multiple") return question.answer.join("、");
   if (question.type === "rubric") return question.sample;
   if (question.type === "text") return question.answers[0];
   if (question.type === "number") return question.answer.replace(/^-/, "−") + (question.unit || "");
@@ -141,7 +147,7 @@ function orderedWeak(attempt) {
 }
 
 function followUpPractice(records, after, points, topic, retryReview = false) {
-  const practice = records.slice(records.indexOf(after) + 1).filter(attempt => attempt.kind === "practice");
+  const practice = records.slice(records.indexOf(after) + 1).filter(attempt => attempt.kind === "practice" && !attempt.stage);
   const remaining = new Set(points);
   for (const attempt of practice) {
     const result = grade(attempt);
@@ -213,7 +219,7 @@ function studyPlan(topic, attempts, day = today()) {
 
 function sessionLabel(spec) {
   if (spec.kind === "review") return "第 " + REVIEW_DAYS[spec.step] + " 天复习";
-  if (spec.kind === "practice") return spec.topic.points[spec.point];
+  if (spec.kind === "practice") return spec.topic.points[spec.point] + (spec.stage ? " · " + ({"1":"基础巩固","2":"理解与应用","3":"综合与纠错","4":"生活迁移与挑战","all":"全部训练"}[spec.stage] || "分层训练") : "");
   return LABELS[spec.kind];
 }
 
@@ -224,7 +230,9 @@ function recordLabel(attempt, topic) {
 function makeSession(topic, kind, options = {}) {
   if (kind === "practice") {
     const point = options.point || Object.keys(topic.points)[0];
-    return {topic, kind, point, key: topic.key + "/" + point, questions: topic.practice.filter(question => question.point === point)};
+    const stage = options.stage;
+    const questions = topic.practice.filter(question => question.point === point && (stage ? question.training && (stage === "all" || String(question.stage) === String(stage)) : !question.training));
+    return {topic, kind, point, stage, key: topic.key + "/" + point + (stage ? "/training/" + stage : ""), questions};
   }
   if (kind === "review") {
     const {cycle, step, variant} = options;
@@ -247,7 +255,7 @@ function makeAttempt(spec, answers) {
     else marks[item.id] = {score: scoreObjective(question, item.answer), source: "rule"};
   }
   return {id: globalThis.crypto.randomUUID(), day: today(), topic: spec.topic.key, kind: spec.kind,
-    point: spec.point, cycle: spec.cycle, step: spec.step, items, marks};
+    point: spec.point, stage: spec.stage, cycle: spec.cycle, step: spec.step, items, marks};
 }
 
 class InvalidMark extends Error {}
@@ -477,6 +485,19 @@ class StudySession extends Modal {
       }
       const row = form.createEl("fieldset", {cls: "ks-question"});
       const legend = row.createEl("legend", {text: (index + 1) + ". " + question.prompt});
+      if (question.type === "multiple") {
+        let selected = []; try { selected = JSON.parse(this.answers[question.id] || "[]"); } catch {}
+        if (!Array.isArray(selected)) selected = [];
+        row.createEl("p", {text: "多选题 · 可选择多个答案", cls: "ks-muted"});
+        for (const option of this.options.get(question.id)) {
+          const choice = row.createEl("label", {cls: "ks-choice"});
+          const checkbox = choice.createEl("input", {attr: {type: "checkbox", name: question.id, value: option}});
+          checkbox.checked = selected.includes(option);
+          checkbox.addEventListener("change", () => { selected = checkbox.checked ? [...new Set([...selected, option])] : selected.filter(value => value !== option); this.inputChanged(question.id, selected.length ? JSON.stringify(selected) : ""); });
+          choice.createSpan({text: option});
+        }
+        return;
+      }
       if (question.type === "choice") {
         for (const option of this.options.get(question.id)) {
           const choice = row.createEl("label", {cls: "ks-choice"});
@@ -600,7 +621,9 @@ class StudySession extends Modal {
       if (item.answer && (!mark || mark.score < item.max)) detail.open = true;
       const body = detail.createDiv({cls: "ks-answer-body"});
       body.createEl("p", {text: "你的答案"});
-      body.createEl("blockquote", {text: item.answer || "（留空）"});
+      let displayAnswer = item.answer || "（留空）";
+      if (question?.type === "multiple" && item.answer) { try { displayAnswer = JSON.parse(item.answer).join("、"); } catch {} }
+      body.createEl("blockquote", {text: displayAnswer});
       if (!question) return;
       body.createEl("p", {text: "参考答案"});
       body.createEl("blockquote", {text: reference(question)});
@@ -864,6 +887,8 @@ class KnowledgeStudy extends Plugin {
   render(root, key) {
     root.empty();
     root.addClass("ks-view");
+    if (key === "rat-training") { this.renderTraining(root); return; }
+    if (key === "home" && this.topics.rat?.practice.some(q => q.training)) { const entry = root.createDiv({cls: "ks-card"}); entry.createEl("h2", {text: "数学 · 有理数分层评测"}); this.renderTraining(entry); }
     const topics = key === "home" ? Object.values(this.topics) : [this.topics[key]].filter(Boolean);
     if (!topics.length) {
       root.createEl("p", {text: "这个学习入口没有关联题库。"});
@@ -879,6 +904,21 @@ class KnowledgeStudy extends Plugin {
       const footer = root.createDiv({cls: "ks-footer"});
       action(footer, "我的学习记录", () => new StudyHistory(this).open());
     }
+  }
+
+  renderTraining(parent) {
+    const topic = this.topics.rat;
+    if (!topic) { parent.createEl("p", {text: "有理数题库未加载。"}); return; }
+    const area = parent.createDiv({cls: "ks-card"});
+    area.createEl("h3", {text: "选择知识点与训练层次"});
+    area.createEl("p", {text: "每组4题，按需要选择；题号由系统管理，答题时只显示自然序号。", cls: "ks-muted"});
+    const row = area.createDiv({cls: "ks-actions"});
+    const point = row.createEl("select", {attr: {"aria-label": "选择有理数知识点"}});
+    for (const [id, name] of Object.entries(topic.points)) point.createEl("option", {value: id, text: name});
+    const stage = row.createEl("select", {attr: {"aria-label": "选择训练层次"}});
+    for (const [id, name] of [["1","基础巩固"],["2","理解与应用"],["3","综合与纠错"],["4","生活迁移与挑战"],["all","全部16题（按需）"]]) stage.createEl("option", {value: id, text: name});
+    action(row, "开始答题", () => { const spec = makeSession(topic, "practice", {point: point.value, stage: stage.value}); if (!spec.questions.length) throw new Error("暂无对应题目"); return this.openSession(spec); }, true);
+    action(row, "查看评测记录", () => new StudyHistory(this, topic).open());
   }
 
   renderTopic(parent, topic, others = []) {
@@ -914,6 +954,7 @@ class KnowledgeStudy extends Plugin {
       if (plan.kind !== kind) this.sessionButton(extra, makeSession(topic, kind));
     }
     action(extra, "本专题记录", () => new StudyHistory(this, topic).open());
+    if (topic.key === "rat") action(more, "有理数分层评测（96题）", () => this.app.workspace.openLinkText("七年级/数学/有理数/有理数-分层训练.md", HOME, false, {state: {mode: "preview"}}));
     const practice = more.createDiv({cls: "ks-actions"});
     const select = practice.createEl("select", {attr: {"aria-label": "选择" + topic.title + "的知识点"}});
     for (const [point, title] of Object.entries(topic.points)) {
