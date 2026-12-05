@@ -423,11 +423,11 @@ test("DeepMind links point to real thinking-course stages", () => {
   // 每道选做挑战都要有思维关联
   for (const slot of Object.values(topics.rat.quickChallenge)) assert.ok(links[slot.replace("M7-RAT-", "")], slot + " 缺少 DeepMind 关联");
   // 本机有 DeepMind 仓库时，核对锚点确实存在
-  const deepmind = path.join(ROOT, "../../deepmind_doc/02-数学思维");
+  const deepmind = path.join(ROOT, "../../deepmind_doc/02-学科思维/数学");
   if (!fs.existsSync(deepmind)) return;
   const slug = heading => heading.trim().toLowerCase().replace(/[^\p{L}\p{N}\- ]/gu, "").replace(/ /g, "-");
   for (const [cell, link] of Object.entries(links)) {
-    const [file, anchor] = decodeURIComponent(link.url.split("/02-数学思维/")[1]).split("#");
+    const [file, anchor] = decodeURIComponent(link.url.split("/02-学科思维/数学/")[1]).split("#");
     const text = fs.readFileSync(path.join(deepmind, file), "utf8");
     const anchors = text.split("\n").filter(line => line.startsWith("## ")).map(line => slug(line.slice(3)));
     assert.ok(anchors.includes(anchor), cell + " 的锚点不存在：" + anchor);

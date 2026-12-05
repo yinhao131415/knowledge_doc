@@ -59,7 +59,7 @@ Knowledge 与 DeepMind 共同服务于自主学习和独立思考能力培养。
 
 ### 1.3 建设范围
 
-Knowledge 面向初中多学科，按年级、教材与学习进度积累知识及掌握证据；DeepMind 沉淀不绑定年级的[通用思维](https://github.com/yinhao131415/deepmind_doc/blob/main/01-通用思维/README.md)、[数学思维](https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/README.md)、[英语思维](https://github.com/yinhao131415/deepmind_doc/blob/main/06-英语思维/README.md)与[通用学习方法](https://github.com/yinhao131415/deepmind_doc/blob/main/07-通用学习方法/README.md)。知识与思维的双向融合先在七年级数学验证，英语与通用思维的应用索引由 [DeepMind 实施路线](https://github.com/yinhao131415/deepmind_doc/blob/main/04-实施路线/README.md)维护，其他学科继续按各自教学特点发展。不新建第三仓库，不提前建设复杂编排平台，不把数学思维分类强行套用到其他学科。
+Knowledge 面向初中多学科，按年级、教材与学习进度积累知识及掌握证据；DeepMind 沉淀不绑定年级的[通用思维](https://github.com/yinhao131415/deepmind_doc/blob/main/01-通用思维/README.md)、[数学思维](https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/README.md)、[英语思维](https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/英语/README.md)与[通用学习方法](https://github.com/yinhao131415/deepmind_doc/blob/main/03-通用学习方法/README.md)。知识与思维的双向融合先在七年级数学验证，英语与通用思维的应用索引由 [DeepMind 实施路线](https://github.com/yinhao131415/deepmind_doc/blob/main/06-实施路线/README.md)维护，其他学科继续按各自教学特点发展。不新建第三仓库，不提前建设复杂编排平台，不把数学思维分类强行套用到其他学科。
 
 **承接关系：** G1–G5 决定下一章的学习原则，并作为后续验收的目标来源。
 
@@ -114,7 +114,7 @@ Knowledge 面向初中多学科，按年级、教材与学习进度积累知识�
 |---|---|---|
 | Knowledge L1–L5 | 学科内容层级：基础认知、原理理解、独立应用、综合应用、拓展挑战 | [项目总体设计](../README.md#53-建立循序渐进的分层学习机制) |
 | Knowledge M0–M4 | 学生知识掌握状态：未诊断至熟练保持 | [项目总体设计](../README.md#55-精准诊断与个性化学习路径) |
-| DeepMind L1–L6 | 数学思维成长阶段 | [数学思维课程](https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/README.md) |
+| DeepMind L1–L6 | 数学思维成长阶段 | [数学思维课程](https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/README.md) |
 | Knowledge D1–D8 | 数学题目考查维度：概念识记至探索论证 | [数学课程建设设计 5.6](../七年级/数学/00-课程建设设计.md#56-八维题库设计标准v20) |
 | DeepMind D1–D4 | 思维题目难度 | [DeepMind 四维能力模型](https://github.com/yinhao131415/deepmind_doc/blob/main/00-顶层设计/README.md#四维能力模型) |
 
@@ -165,7 +165,7 @@ Knowledge 面向初中多学科，按年级、教材与学习进度积累知识�
 
 映射记录应逐步包含稳定知识 ID、思维 ID、目标阶段、题目难度、先修要求、关联任务、验证证据及双向链接。不要求每道题关联所有思维；没有可靠关联依据时不强行标注。
 
-学习入口：[七年级数学课程](../七年级/数学/00-学习导航.md) · [DeepMind 数学思维课程](https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/README.md)。
+学习入口：[七年级数学课程](../七年级/数学/00-学习导航.md) · [DeepMind 数学思维课程](https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/README.md)。
 
 **承接关系：** 架构确定了资源归属和关联方式，下一章规定怎样生产资源以及怎样使用它们。
 

@@ -12322,97 +12322,97 @@
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "02b-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "03a-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "05a-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "03b-D6": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "03c-D6": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "05c-D6": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "04b-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "04c-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "01a-D7": {
           "type": "逆向思维",
           "stage": "L2",
           "title": "从目标推必要条件、有序枚举",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l2-原理与方法从目标推必要条件"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l2-原理与方法从目标推必要条件"
         },
         "02a-D7": {
           "type": "数形结合",
           "stage": "L3",
           "title": "独立使用线段图",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l3-独立应用独立使用线段图"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/03-数形结合.md#l3-独立应用独立使用线段图"
         },
         "03b-D7": {
           "type": "数形结合",
           "stage": "L2",
           "title": "选择合适的图形表示",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l2-原理与方法选择合适的图形表示"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/03-数形结合.md#l2-原理与方法选择合适的图形表示"
         },
         "04c-D7": {
           "type": "逆向思维",
           "stage": "L3",
           "title": "多步倒推",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l3-独立应用多步倒推"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l3-独立应用多步倒推"
         },
         "05c-D8": {
           "type": "抽象思维",
           "stage": "L3",
           "title": "独立发现一般规律",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/01-抽象思维.md#l3-独立应用独立发现一般规律"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/01-抽象思维.md#l3-独立应用独立发现一般规律"
         },
         "06b-D8": {
           "type": "整体与分解",
           "stage": "L5",
           "title": "策略优化：配对与分组",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/04-整体与分解.md#l5-综合与创新策略优化"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/04-整体与分解.md#l5-综合与创新策略优化"
         },
         "07b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：分别求范围，再筛选共同条件",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         }
       },
       "comprehensiveSets": {
@@ -16764,133 +16764,133 @@
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "01b-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "01b-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "01b-D7": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "02a-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "02b-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "02b-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "02b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "03a-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "03a-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "03a-D7": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "04a-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "04b-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "04b-D7": {
           "type": "数形结合",
           "stage": "L3",
           "title": "独立使用线段图",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l3-独立应用独立使用线段图"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/03-数形结合.md#l3-独立应用独立使用线段图"
         },
         "05a-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "05b-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "05b-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "05b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：分别求范围，再筛选共同条件",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "06a-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "06a-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：分别求范围，再筛选共同条件",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "05a-D8": {
           "type": "抽象思维",
           "stage": "L3",
           "title": "独立发现一般规律",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/01-抽象思维.md#l3-独立应用独立发现一般规律"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/01-抽象思维.md#l3-独立应用独立发现一般规律"
         },
         "06a-D8": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         }
       },
       "comprehensiveSets": {
@@ -20171,79 +20171,79 @@
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "01b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：分别求范围，再筛选共同条件",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "02b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "02c-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "03a-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "03b-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "04b-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "04b-D7": {
           "type": "整体与分解",
           "stage": "L5",
           "title": "策略优化：配对与分组",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/04-整体与分解.md#l5-综合与创新策略优化"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/04-整体与分解.md#l5-综合与创新策略优化"
         },
         "05b-D4": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "05b-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "05b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：分别求范围，再筛选共同条件",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "01a-D8": {
           "type": "抽象思维",
           "stage": "L3",
           "title": "独立发现一般规律",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/01-抽象思维.md#l3-独立应用独立发现一般规律"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/01-抽象思维.md#l3-独立应用独立发现一般规律"
         },
         "03b-D8": {
           "type": "逻辑推理",
           "stage": "L4",
           "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         }
       },
       "comprehensiveSets": {
@@ -25960,79 +25960,79 @@
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "02b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "03b-D7": {
           "type": "整体与分解",
           "stage": "L5",
           "title": "策略优化：把重复出现的式子看作整体",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/04-整体与分解.md#l5-综合与创新策略优化"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/04-整体与分解.md#l5-综合与创新策略优化"
         },
         "04b-D7": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "05b-D7": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "06b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "07b-D7": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "08b-D7": {
           "type": "数形结合",
           "stage": "L2",
           "title": "选择合适的图形表示",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l2-原理与方法选择合适的图形表示"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/03-数形结合.md#l2-原理与方法选择合适的图形表示"
         },
         "09b-D7": {
           "type": "数形结合",
           "stage": "L3",
           "title": "独立使用线段图",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l3-独立应用独立使用线段图"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/03-数形结合.md#l3-独立应用独立使用线段图"
         },
         "10b-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "01a-D6": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "01b-D6": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "02b-D8": {
           "type": "抽象思维",
           "stage": "L3",
           "title": "独立发现一般规律",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/01-抽象思维.md#l3-独立应用独立发现一般规律"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/01-抽象思维.md#l3-独立应用独立发现一般规律"
         }
       }
     },
@@ -29684,31 +29684,31 @@
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "02c-D7": {
           "type": "数形结合",
           "stage": "L3",
           "title": "独立使用线段图",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l3-独立应用独立使用线段图"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/03-数形结合.md#l3-独立应用独立使用线段图"
         },
         "04c-D7": {
           "type": "逻辑推理",
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "05b-D7": {
           "type": "逆向思维",
           "stage": "L1",
           "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "06b-D7": {
           "type": "数形结合",
           "stage": "L3",
           "title": "独立使用线段图",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l3-独立应用独立使用线段图"
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/03-数形结合.md#l3-独立应用独立使用线段图"
         }
       }
     }
