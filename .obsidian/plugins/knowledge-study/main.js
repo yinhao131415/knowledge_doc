@@ -44,6 +44,11 @@ function validateBank(bank) {
     for (const id of Object.keys(topic.points)) {
       if (!topic.practice.some(question => question.point === id)) throw new Error("知识点缺少练习 " + id);
     }
+    for (const [cell, link] of Object.entries(topic.thinking || {})) {
+      const [unit, dimension] = cell.split("-");
+      if (!topic.practice.some(q => q.diagnostic && q.unit === unit && q.dimensionV2 === dimension) || !link.type || !link.stage ||
+          !/^https:\/\/github\.com\/yinhao131415\/deepthink_doc\//.test(link.url)) throw new Error("DeepThink 关联无效 " + cell);
+    }
     for (const map of [topic.quickHeight, topic.quickChallenge]) {
       for (const [group, slot] of Object.entries(map || {})) {
         if (!topic.points[group] || !topic.questions[slot + "-A"] || !topic.questions[slot + "-B"]) throw new Error("快速诊断指定题位无效 " + slot);
@@ -317,6 +322,21 @@ function diagnosticEvidence(record) {
 }
 
 // 快速诊断按小知识点汇总；没有“本次通过”的小知识点，再进入该点的完整诊断。
+// 没通过的题若关联了 DeepThink 思维方法，提示去哪一课看思路；未核对、留空或已通过的不提示。
+function thinkingSuggestions(record, topic) {
+  const found = new Map();
+  for (const item of record.items) {
+    const link = topic.thinking?.[item.unit + "-" + item.dimensionV2];
+    const mark = record.marks[item.id];
+    if (!link || !item.answer || !mark || mark.score === item.max) continue;
+    const key = link.url;
+    if (!found.has(key)) found.set(key, {...link, units: []});
+    const name = topic.diagnosticUnits?.[item.unit] || item.unit;
+    if (!found.get(key).units.includes(name)) found.get(key).units.push(name);
+  }
+  return [...found.values()];
+}
+
 function quickLayers(record) {
   return Object.entries(QUICK_LAYERS).map(([layer, name]) => ({layer, name, status: evidenceStatus(record, record.items.filter(item => item.layer === layer))}));
 }
@@ -701,6 +721,18 @@ class StudySession extends Modal {
       const list=summary.createEl("ul",{cls:"ks-dimensions",attr:{"aria-label":"八维作答证据"}});
       for(const entry of diagnosticEvidence(record)) list.createEl("li",{text:entry.label+"："+entry.status});
       summary.createEl("p",{text:"仅反映本次作答，不直接判定M3/M4；独立性及未见题条件需人工确认。",cls:"ks-muted"});
+    }
+    if (record.kind === "diagnostic") {
+      const links = thinkingSuggestions(record, topic);
+      if (links.length) {
+        summary.createEl("p", {text: "知识点会了但方法没用上时，可以看 DeepThink 里讲同一种思路的课：", cls: "ks-muted"});
+        const list = summary.createEl("ul", {cls: "ks-dimensions", attr: {"aria-label": "DeepThink 思维方法"}});
+        for (const link of links) {
+          const li = list.createEl("li");
+          li.createEl("a", {text: link.type + " " + link.stage + "：" + link.title, href: link.url});
+          li.createSpan({text: "（" + link.units.join("、") + "）"});
+        }
+      }
     }
     if (Object.keys(result.dimensions).length) {
       const dimensions = summary.createEl("ul", {cls: "ks-dimensions", attr: {"aria-label": "六维得分"}});
