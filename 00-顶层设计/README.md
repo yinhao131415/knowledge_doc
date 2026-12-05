@@ -18,7 +18,7 @@
 | 知识体系层 | [第5章](#5-内容建设与学习运行) | 知识地图、先修依赖、图文课程与题型覆盖 |
 | 测评反馈层 | [第6章](#6-测评与成长反馈)、[第7章](#7-七年级数学试点) | 诊断、补学、复测与实际验证 |
 
-Knowledge 重点负责知识体系、问题解决与综合测评；数学思维的详细定义由 [DeepMind 顶层设计](https://github.com/yinhao131415/deepmind_doc/blob/main/00-顶层设计/README.md) 维护。两库保留相同的 SVG 本地副本，便于 Obsidian 离线阅读；修改总体架构时应同步两库。
+Knowledge 重点负责知识体系、问题解决与综合测评；数学思维、英语思维、通用思维及通用学习方法的详细定义由 [DeepMind 顶层设计](https://github.com/yinhao131415/deepmind_doc/blob/main/00-顶层设计/README.md) 维护。两库保留相同的 SVG 本地副本，便于 Obsidian 离线阅读；修改总体架构时应同步两库。
 
 ## 阅读导航
 
@@ -56,7 +56,7 @@ Knowledge 与 DeepMind 共同服务于自主学习和独立思考能力培养。
 
 ### 1.3 建设范围
 
-Knowledge 面向初中多学科，DeepMind 当前聚焦数学思维；双向融合先在七年级数学验证，其他学科继续按各自教学特点发展。不新建第三仓库，不提前建设复杂编排平台，不把数学思维分类强行套用到其他学科。
+Knowledge 面向初中多学科，按年级、教材与学习进度积累知识及掌握证据；DeepMind 沉淀不绑定年级的[通用思维](https://github.com/yinhao131415/deepmind_doc/blob/main/01-通用思维/README.md)、[数学思维](https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/README.md)、[英语思维](https://github.com/yinhao131415/deepmind_doc/blob/main/06-英语思维/README.md)与[通用学习方法](https://github.com/yinhao131415/deepmind_doc/blob/main/07-通用学习方法/README.md)。知识与思维的双向融合先在七年级数学验证，英语与通用思维的应用索引由 [DeepMind 实施路线](https://github.com/yinhao131415/deepmind_doc/blob/main/04-实施路线/README.md)维护，其他学科继续按各自教学特点发展。不新建第三仓库，不提前建设复杂编排平台，不把数学思维分类强行套用到其他学科。
 
 **承接关系：** G1–G5 决定下一章的学习原则，并作为后续验收的目标来源。
 
@@ -112,9 +112,10 @@ Knowledge 面向初中多学科，DeepMind 当前聚焦数学思维；双向融�
 | Knowledge L1–L5 | 学科内容层级：基础认知、原理理解、独立应用、综合应用、拓展挑战 | [项目总体设计](../README.md#53-建立循序渐进的分层学习机制) |
 | Knowledge M0–M4 | 学生知识掌握状态：未诊断至熟练保持 | [项目总体设计](../README.md#55-精准诊断与个性化学习路径) |
 | DeepMind L1–L6 | 数学思维成长阶段 | [数学思维课程](https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/README.md) |
-| DeepMind D1–D4 | 思维题目难度 | DeepMind 课程规范 |
+| Knowledge D1–D8 | 数学题目考查维度：概念识记至探索论证 | [数学课程建设设计 5.6](../七年级/数学/00-课程建设设计.md#56-八维题库设计标准v20) |
+| DeepMind D1–D4 | 思维题目难度 | [DeepMind 四维能力模型](https://github.com/yinhao131415/deepmind_doc/blob/main/00-顶层设计/README.md#四维能力模型) |
 
-内容层级、学生掌握状态和题目难度不能直接换算；能完成某道高难度题不等于某类思维已经稳定掌握。思维阶段根据多次独立表现及迁移证据判断。
+两库编号同名不同义：Knowledge 的 D4 是“边界辨析”维度，DeepMind 的 D4 是“探究”难度。跨库引用时写明来源，如“Knowledge D6 逆向推理”“DeepMind 逻辑推理 L5”；复习任务中的 D1、D3、D7、D14 仅表示学习后第几天。题号中已有的维度字段保持不变。内容层级、学生掌握状态和题目难度不能直接换算；能完成某道高难度题不等于某类思维已经稳定掌握。思维阶段根据多次独立表现及迁移证据判断。
 
 **承接关系：** 能力模型明确了培养对象，下一章通过架构分工明确由哪些资源与机制实现。
 
