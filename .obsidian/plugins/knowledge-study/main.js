@@ -1074,12 +1074,12 @@ class KnowledgeStudy extends Plugin {
     this.renderDiagnostic(card, topic, false);
     const more = card.createEl("details", {cls: "ks-more"});
     more.createEl("summary", {text: "分层训练（按需练习）"});
-    this.renderTraining(more, topic);
+    this.renderTraining(more, topic, false);
   }
 
   renderDiagnostic(parent, topic = this.topics.rat, wrap = true) {
     const area = parent.createDiv({cls: wrap ? "ks-card" : "ks-diagnostic"});
-    area.createEl("h3",{text:topic.title + " · 多维诊断"});
+    area.createEl("h3",{text:wrap ? topic.title + " · 多维诊断" : "多维诊断"});
     area.createEl("p",{text:"先选主题，再选小知识点和维度；未测不等于不会。挑战题选做，不会做不算课内不达标；主观题需按细则人工核对。",cls:"ks-muted"});
     const groups = diagnosticGroups(topic);
     const choice = this.diagnosticChoice ??= {};
@@ -1108,10 +1108,10 @@ class KnowledgeStudy extends Plugin {
     action(row,"查看评测记录",()=>new StudyHistory(this,topic).open());
   }
 
-  renderTraining(parent, topic = this.topics.rat) {
+  renderTraining(parent, topic = this.topics.rat, wrap = true) {
     if (!topic) { parent.createEl("p", {text: "有理数题库未加载。"}); return; }
-    const area = parent.createDiv({cls: "ks-card"});
-    area.createEl("h3", {text: "选择知识点与训练层次"});
+    const area = parent.createDiv({cls: wrap ? "ks-card" : "ks-diagnostic"});
+    if (wrap) area.createEl("h3", {text: "选择知识点与训练层次"});
     area.createEl("p", {text: "每组4题，按需要选择；题号由系统管理，答题时只显示自然序号。", cls: "ks-muted"});
     const row = area.createDiv({cls: "ks-actions"});
     const point = row.createEl("select", {attr: {"aria-label": "选择有理数知识点"}});
