@@ -44,6 +44,9 @@ function validateBank(bank) {
     for (const id of Object.keys(topic.points)) {
       if (!topic.practice.some(question => question.point === id)) throw new Error("知识点缺少练习 " + id);
     }
+    for (const [group, slot] of Object.entries(topic.quickHeight || {})) {
+      if (!topic.points[group] || !topic.questions[slot + "-A"] || !topic.questions[slot + "-B"]) throw new Error("快速诊断高度题无效 " + slot);
+    }
   }
   return bank.topics;
 }
@@ -234,9 +237,9 @@ function makeSession(topic, kind, options = {}) {
   if (kind === "diagnostic") {
     const {unit, side = "A", dim = "core", group, exclude = []} = options;
     if (unit === QUICK) {
-      const units = diagnosticGroups(topic).find(item => item.point === group)?.units || [];
-      const questions = units.flatMap(item => quickPicks(topic, item.id, side));
-      return {topic, kind, unit, group, side, dim: QUICK, key: topic.key + "/diagnostic/quick/" + group + "/" + side, questions};
+      const plan = quickPlan(topic, group, side);
+      return {topic, kind, unit, group, side, dim: QUICK, key: topic.key + "/diagnostic/quick/" + group + "/" + side,
+        questions: plan.map(entry => entry.question), layers: Object.fromEntries(plan.map(entry => [entry.question.id, entry.layer]))};
     }
     const skip = new Set(exclude);
     const questions = topic.practice.filter(q => q.diagnostic && q.unit === unit && q.side === side && !skip.has(q.id) && (dim === "core" ? Number(q.dimensionV2.slice(1)) <= 6 : q.dimensionV2 === dim))
@@ -267,11 +270,27 @@ function diagnosticGroups(topic) {
 const V2_LABELS = ["概念识记", "原理理解", "基础应用", "边界辨析", "变式应用", "逆向推理", "综合迁移", "探索论证"];
 
 const QUICK = "quick";
-// 快速诊断：每个小知识点 2 题，一题看会不会做（基础应用，缺则变式应用），一题看懂不懂边界（逆向推理，缺则边界辨析）。
-const QUICK_SLOTS = [["D3", "D5"], ["D6", "D4"]];
+// 快速诊断分三层：广度＝每个小知识点一道基础应用（缺则变式应用）；
+// 深度＝每个小知识点一道逆向推理（缺则边界辨析）；高度＝每个主题一道非同构变式应用（题库 quickHeight 指定）。
+const QUICK_LAYERS = {breadth: "广度", depth: "深度", height: "高度"};
 
-function quickPicks(topic, unit, side) {
-  return QUICK_SLOTS.map(slot => slot.map(dimension => topic.practice.find(q => q.diagnostic && q.unit === unit && q.side === side && q.dimensionV2 === dimension)).find(Boolean)).filter(Boolean);
+function diagnosticSlot(topic, unit, side, dimensions) {
+  for (const dimension of dimensions) {
+    const found = topic.practice.find(q => q.diagnostic && q.unit === unit && q.side === side && q.dimensionV2 === dimension);
+    if (found) return found;
+  }
+  return null;
+}
+
+function quickPlan(topic, group, side) {
+  const units = diagnosticGroups(topic).find(item => item.point === group)?.units || [];
+  const plan = [];
+  for (const item of units) plan.push({question: diagnosticSlot(topic, item.id, side, ["D3", "D5"]), layer: "breadth"});
+  for (const item of units) plan.push({question: diagnosticSlot(topic, item.id, side, ["D6", "D4"]), layer: "depth"});
+  const height = topic.quickHeight?.[group];
+  if (height) plan.push({question: topic.questions[height + "-" + side], layer: "height"});
+  const seen = new Set();
+  return plan.filter(entry => entry.question && !seen.has(entry.question.id) && seen.add(entry.question.id));
 }
 
 function evidenceStatus(record, items) {
@@ -293,6 +312,10 @@ function diagnosticEvidence(record) {
 }
 
 // 快速诊断按小知识点汇总；没有“本次通过”的小知识点，再进入该点的完整诊断。
+function quickLayers(record) {
+  return Object.entries(QUICK_LAYERS).map(([layer, name]) => ({layer, name, status: evidenceStatus(record, record.items.filter(item => item.layer === layer))}));
+}
+
 function quickSummary(record, topic) {
   const order = [...new Set(record.items.map(item => item.unit))];
   return order.map(unit => {
@@ -304,7 +327,8 @@ function quickSummary(record, topic) {
 function makeAttempt(spec, answers) {
   const items = spec.questions.map(question => {
     const {id, point, dimension, dimensionV2, unit, max} = question;
-    return {id, point, dimension, dimensionV2, unit, max, answer: answers[id]?.trim() || ""};
+    const layer = spec.layers?.[id];
+    return {id, point, dimension, dimensionV2, unit, max, ...(layer ? {layer} : {}), answer: answers[id]?.trim() || ""};
   });
   const marks = {};
   for (const item of items) {
@@ -656,6 +680,8 @@ class StudySession extends Modal {
     }
     if (record.kind === "diagnostic" && record.unit === QUICK) {
       const rows = quickSummary(record, topic);
+      const layerList=summary.createEl("ul",{cls:"ks-dimensions",attr:{"aria-label":"广度、深度、高度"}});
+      for(const entry of quickLayers(record)) layerList.createEl("li",{text:entry.name+"："+entry.status});
       const list=summary.createEl("ul",{cls:"ks-dimensions",attr:{"aria-label":"各小知识点快速诊断结果"}});
       for(const entry of rows) list.createEl("li",{text:entry.name+"："+entry.status});
       const next = rows.filter(entry => entry.followUp);
@@ -999,7 +1025,7 @@ class KnowledgeStudy extends Plugin {
     const dim=row.createEl("select",{attr:{"aria-label":"评测维度"}});
     const labels=["概念识记","原理理解","基础应用","边界辨析","变式应用","逆向推理","综合迁移（选做）","探索论证（选做）"];
     const fillUnits=()=>{unit.empty();const g=groups.find(x=>x.point===group.value)||groups[0];unit.createEl("option",{value:QUICK,text:"整个主题（快速诊断）"});for(const u of g.units)unit.createEl("option",{value:u.id,text:u.name});};
-    const fillDims=()=>{dim.empty();if(unit.value===QUICK){dim.createEl("option",{value:QUICK,text:"每个小知识点2题"});dim.disabled=true;return;}dim.disabled=false;dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
+    const fillDims=()=>{dim.empty();if(unit.value===QUICK){dim.createEl("option",{value:QUICK,text:"广度＋深度＋高度"});dim.disabled=true;return;}dim.disabled=false;dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
     const remember=()=>Object.assign(choice,{group:group.value,unit:unit.value,side:side.value,dim:dim.value});
     if(groups.some(g=>g.point===choice.group))group.value=choice.group;
     fillUnits();

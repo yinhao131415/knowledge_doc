@@ -12,7 +12,7 @@ function loadStudy(requestUrl) {
   const obsidian = {MarkdownRenderChild: class {}, Modal: class {}, Plugin: class {}, PluginSettingTab: class {}, Platform: {}, requestUrl};
   const context = {require: () => obsidian, module: {}, setTimeout, clearTimeout, crypto: {randomUUID}};
   return vm.runInNewContext(pluginSource +
-    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, sessionLabel})", context);
+    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, quickLayers, sessionLabel})", context);
 }
 const core = loadStudy();
 const topics = core.validateBank(JSON.parse(fs.readFileSync(path.join(__dirname, "bank.json"), "utf8")));
@@ -321,27 +321,41 @@ test("diagnostic picker groups the 15 units under the 6 rational topics", () => 
   assert.deepEqual(absolute.units.map(unit => unit.name), ["相反数", "绝对值", "逆向距离"]);
 });
 
-test("quick diagnosis covers every sub-point of a topic with two complementary questions", () => {
+test("quick diagnosis covers breadth, depth and height of every topic", () => {
   for (const group of core.diagnosticGroups(topics.rat)) {
     for (const side of ["A", "B"]) {
       const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: group.point, side});
-      assert.equal(spec.questions.length, group.units.length * 2, group.name + " 每个小知识点应有2题");
+      const layer = question => spec.layers[question.id];
+      assert.equal(spec.questions.length, group.units.length * 2 + 1, group.name + " 题数应为小知识点×2＋1");
       for (const unit of group.units) {
-        const picked = spec.questions.filter(question => question.unit === unit.id).map(question => question.dimensionV2);
-        assert.ok(["D3", "D5"].includes(picked[0]), unit.name + " 缺少应用题");
-        assert.ok(["D6", "D4"].includes(picked[1]), unit.name + " 缺少边界或逆向题");
+        const mine = spec.questions.filter(question => question.unit === unit.id);
+        assert.ok(mine.some(question => layer(question) === "breadth" && ["D3", "D5"].includes(question.dimensionV2)), unit.name + " 缺少广度题");
+        assert.ok(mine.some(question => layer(question) === "depth" && ["D6", "D4"].includes(question.dimensionV2)), unit.name + " 缺少深度题");
       }
+      const height = spec.questions.filter(question => layer(question) === "height");
+      assert.equal(height.length, 1, group.name + " 应有1道高度题");
+      assert.equal(height[0].dimensionV2, "D5", "高度题是非同构变式应用");
       assert.ok(spec.questions.every(question => question.side === side));
+      assert.equal(new Set(spec.questions.map(question => question.id)).size, spec.questions.length, "题目不能重复");
       const minutes = spec.questions.reduce((sum, question) => sum + Number(String(question.estimatedMinutes).split(/[–-]/).pop()), 0);
-      assert.ok(minutes <= 20, group.name + " 快速诊断预计 " + minutes + " 分钟，超过20分钟");
+      assert.ok(minutes <= 25, group.name + " 快速诊断预计 " + minutes + " 分钟，超过25分钟");
     }
   }
   const absolute = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
-  assert.ok(absolute.questions.some(question => question.id === "M7-RAT-03b-D6-A"), "绝对值优先考逆向推理");
+  assert.ok(absolute.questions.some(question => question.id === "M7-RAT-03b-D6-A"), "绝对值深度题优先考逆向推理");
+  assert.ok(absolute.questions.some(question => question.id === "M7-RAT-03b-D5-A"), "绝对值主题高度题为字母条件化简");
   assert.equal(core.sessionLabel(absolute), "相反数与绝对值 · 快速诊断");
   const retest = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "B"});
   assert.equal(core.sessionLabel(retest), "相反数与绝对值 · 快速复测");
   assert.notEqual(absolute.key, retest.key);
+});
+
+test("quick result reports breadth, depth and height separately", () => {
+  const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
+  const attempt = core.makeAttempt(spec, Object.fromEntries(spec.questions.map(question => [question.id, "作答"])));
+  for (const question of spec.questions) attempt.marks[question.id] = {score: spec.layers[question.id] === "breadth" ? question.max : 0, source: "manual"};
+  assert.deepEqual(plain(core.quickLayers(attempt)).map(entry => [entry.name, entry.status]),
+    [["广度", "本次通过"], ["深度", "需补学"], ["高度", "需补学"]]);
 });
 
 test("quick result points only the failed sub-points to a full diagnosis without repeating questions", () => {
