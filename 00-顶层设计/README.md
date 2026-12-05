@@ -18,7 +18,7 @@
 | 知识体系层 | [第5章](#5-内容建设与学习运行) | 知识地图、先修依赖、图文课程与题型覆盖 |
 | 测评反馈层 | [第6章](#6-测评与成长反馈)、[第7章](#7-七年级数学试点) | 诊断、补学、复测与实际验证 |
 
-Knowledge 重点负责知识体系、问题解决与综合测评；数学思维的详细定义由 [DeepMind 顶层设计](https://github.com/yinhao131415/deepmind_doc/blob/main/01-顶层设计/README.md) 维护。两库保留相同的 SVG 本地副本，便于 Obsidian 离线阅读；修改总体架构时应同步两库。
+Knowledge 重点负责知识体系、问题解决与综合测评；数学思维的详细定义由 [DeepMind 顶层设计](https://github.com/yinhao131415/deepmind_doc/blob/main/00-顶层设计/README.md) 维护。两库保留相同的 SVG 本地副本，便于 Obsidian 离线阅读；修改总体架构时应同步两库。
 
 ## 阅读导航
 
