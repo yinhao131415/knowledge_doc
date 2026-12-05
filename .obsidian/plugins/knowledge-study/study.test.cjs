@@ -291,3 +291,22 @@ test("students can open the V2 diagnostic from the rational assessment page", ()
   assert.match(page, /```knowledge-study\nrat-diagnostic\n```/);
   assert.match(pluginSource, /key === "rat-diagnostic"/);
 });
+
+test("absolute-value rubrics score the result and the reason separately", () => {
+  const generic = /完整、正确体现本题要求的所有关键结果及理由/;
+  for (const question of diagnostic.filter(q => (q.unit === "03b" || q.unit === "03c") && q.type === "rubric")) {
+    assert.ok(question.criteria.every(c => !generic.test(c.label)), question.id + " 仍把结果和理由合成一项");
+    assert.ok(question.criteria.every(c => !/判断及/.test(c.label)), question.id + " 仍把判断和理由合成一项");
+  }
+  for (const id of ["M7-RAT-03b-D4-A", "M7-RAT-03b-D4-B"]) {
+    const labels = topics.rat.questions[id].criteria.map(c => c.label);
+    assert.equal(labels.filter(label => label.includes("判断")).length, 3);
+    assert.equal(labels.filter(label => /反例|理由/.test(label)).length, 3);
+  }
+  // 三个判断全对但没写理由：应是部分证据，而不是需补学。
+  const question = topics.rat.questions["M7-RAT-03b-D4-A"];
+  const attempt = diagnosticAttempt({unit: "03b", side: "A", dim: "D4"}, {[question.id]: "①错 ②错 ③对"});
+  const criteria = question.criteria.map(c => (c.label.includes("判断") ? c.max : 0));
+  attempt.marks[question.id] = {score: criteria.reduce((sum, value) => sum + value, 0), criteria, source: "manual"};
+  assert.equal(evidence(attempt).D4, "部分证据");
+});
