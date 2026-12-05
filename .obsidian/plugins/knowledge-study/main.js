@@ -17,8 +17,14 @@ function validateBank(bank) {
   for (const [key, topic] of Object.entries(bank.topics)) {
     topic.key = key;
     topic.questions = {};
+    // mode "diagnostic": the topic is studied through the multidimensional diagnostic only, without A/B papers or spaced review rounds.
+    const diagnosticMode = topic.mode === "diagnostic";
+    topic.a ??= [];
+    topic.b ??= [];
+    topic.reviews ??= [];
     if (!topic.title || !topic.lesson || !topic.paper || !Object.keys(topic.points).length ||
-        topic.reviews.length !== REVIEW_DAYS.length || topic.reviews.some(round => !round.length || round.some(set => !set.length))) {
+        (diagnosticMode ? !Object.keys(topic.diagnosticUnits || {}).length || topic.a.length || topic.b.length || topic.reviews.length :
+          topic.reviews.length !== REVIEW_DAYS.length || topic.reviews.some(round => !round.length || round.some(set => !set.length)))) {
       throw new Error("专题缺少课程、知识点或复习题");
     }
     for (const question of [...topic.a, ...topic.b, ...topic.practice, ...topic.reviews.flat(2)]) {
@@ -36,7 +42,7 @@ function validateBank(bank) {
       ids.add(question.id);
       topic.questions[question.id] = question;
     }
-    for (const kind of ["a", "b"]) {
+    for (const kind of diagnosticMode ? [] : ["a", "b"]) {
       const totals = groupScores(topic[kind].map(question => ({dimension: question.dimension, max: question.max, score: 0})), "dimension");
       if (Object.keys(totals).length !== Object.keys(DIMENSIONS).length ||
           Object.entries(DIMENSIONS).some(([label, max]) => totals[label]?.max !== max)) throw new Error("六维总分错误 " + key + "/" + kind);
@@ -226,6 +232,14 @@ function studyPlan(topic, attempts, day = today()) {
     return {kind: day < due ? "waiting" : "review", cycle: anchor.id, step, variant, due,
       detail: (day < due ? "下次" : "已到期") + " · 第 " + REVIEW_DAYS[step] + " 天复习 · " + due};
   }
+}
+
+function diagnosticPlan(topic, attempts) {
+  const records = attempts.filter(record => record.topic === topic.key && record.kind === "diagnostic");
+  const pending = records.findLast(record => grade(record).pending);
+  if (pending) return {kind: "result", record: pending, detail: "上次诊断还有主观题等待核对，核对后就能看到证据。"};
+  if (!records.length) return {kind: "start", detail: "先选一个主题做快速诊断，看看哪些小知识点需要补学。"};
+  return {kind: "continue", detail: "按上次诊断补学没过的小知识点，隔几天再用复测题独立检验。"};
 }
 
 function sessionLabel(spec) {
@@ -1030,7 +1044,6 @@ class KnowledgeStudy extends Plugin {
     root.addClass("ks-view");
     if (key === "rat-training") { this.renderTraining(root); return; }
     if (key === "rat-diagnostic") { this.renderDiagnostic(root); return; }
-    if (key === "home" && this.topics.rat?.practice.some(q => q.training)) { const entry = root.createDiv({cls: "ks-card"}); entry.createEl("h2", {text: "数学 · 有理数分层评测"}); this.renderTraining(entry); }
     const topics = key === "home" ? Object.values(this.topics) : [this.topics[key]].filter(Boolean);
     if (!topics.length) {
       root.createEl("p", {text: "这个学习入口没有关联题库。"});
@@ -1038,7 +1051,8 @@ class KnowledgeStudy extends Plugin {
     }
     const cards = root.createDiv({cls: "ks-cards"});
     if (key === "home") {
-      for (const [main, ...others] of groupBySubject(topics)) this.renderTopic(cards, main, others);
+      for (const [main, ...others] of groupBySubject(topics.filter(topic => topic.mode !== "diagnostic"))) this.renderTopic(cards, main, others);
+      for (const topic of topics.filter(topic => topic.mode === "diagnostic")) this.renderDiagnosticTopic(cards, topic);
     } else {
       for (const topic of topics) this.renderTopic(cards, topic);
     }
@@ -1048,10 +1062,24 @@ class KnowledgeStudy extends Plugin {
     }
   }
 
-  renderDiagnostic(parent) {
-    const topic = this.topics.rat;
-    const area = parent.createDiv({cls:"ks-card"});
-    area.createEl("h3",{text:"有理数 · 多维诊断（试用）"});
+  renderDiagnosticTopic(parent, topic) {
+    const plan = diagnosticPlan(topic, this.state.attempts);
+    const card = parent.createDiv({cls: "ks-card", attr: {"data-subject": topic.key}});
+    card.createEl("p", {text: topic.subject, cls: "ks-subject"});
+    card.createEl("h2", {text: topic.title});
+    card.createEl("p", {text: plan.detail, cls: "ks-plan"});
+    const actions = card.createDiv({cls: "ks-actions"});
+    if (plan.kind === "result") action(actions, "查看待核对结果", () => this.openResult(plan.record), true);
+    action(actions, "打开图文课", () => this.openLesson(topic));
+    this.renderDiagnostic(card, topic, false);
+    const more = card.createEl("details", {cls: "ks-more"});
+    more.createEl("summary", {text: "分层训练（按需练习）"});
+    this.renderTraining(more, topic);
+  }
+
+  renderDiagnostic(parent, topic = this.topics.rat, wrap = true) {
+    const area = parent.createDiv({cls: wrap ? "ks-card" : "ks-diagnostic"});
+    area.createEl("h3",{text:topic.title + " · 多维诊断"});
     area.createEl("p",{text:"先选主题，再选小知识点和维度；未测不等于不会。挑战题选做，不会做不算课内不达标；主观题需按细则人工核对。",cls:"ks-muted"});
     const groups = diagnosticGroups(topic);
     const choice = this.diagnosticChoice ??= {};
@@ -1080,8 +1108,7 @@ class KnowledgeStudy extends Plugin {
     action(row,"查看评测记录",()=>new StudyHistory(this,topic).open());
   }
 
-  renderTraining(parent) {
-    const topic = this.topics.rat;
+  renderTraining(parent, topic = this.topics.rat) {
     if (!topic) { parent.createEl("p", {text: "有理数题库未加载。"}); return; }
     const area = parent.createDiv({cls: "ks-card"});
     area.createEl("h3", {text: "选择知识点与训练层次"});
@@ -1096,6 +1123,7 @@ class KnowledgeStudy extends Plugin {
   }
 
   renderTopic(parent, topic, others = []) {
+    if (topic.mode === "diagnostic") return this.renderDiagnosticTopic(parent, topic);
     const plan = studyPlan(topic, this.state.attempts);
     const card = parent.createDiv({cls: "ks-card", attr: {"data-subject": topic.key}});
     card.createEl("p", {text: topic.subject, cls: "ks-subject"});
@@ -1128,7 +1156,6 @@ class KnowledgeStudy extends Plugin {
       if (plan.kind !== kind) this.sessionButton(extra, makeSession(topic, kind));
     }
     action(extra, "本专题记录", () => new StudyHistory(this, topic).open());
-    if (topic.key === "rat") action(more, "有理数分层评测（96题）", () => this.app.workspace.openLinkText("七年级/数学/有理数/有理数-分层训练.md", HOME, false, {state: {mode: "preview"}}));
     const practice = more.createDiv({cls: "ks-actions"});
     const select = practice.createEl("select", {attr: {"aria-label": "选择" + topic.title + "的知识点"}});
     for (const [point, title] of Object.entries(topic.points)) {

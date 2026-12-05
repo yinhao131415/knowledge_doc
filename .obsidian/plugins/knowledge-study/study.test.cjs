@@ -12,7 +12,7 @@ function loadStudy(requestUrl) {
   const obsidian = {MarkdownRenderChild: class {}, Modal: class {}, Plugin: class {}, PluginSettingTab: class {}, Platform: {}, requestUrl};
   const context = {require: () => obsidian, module: {}, setTimeout, clearTimeout, crypto: {randomUUID}};
   return vm.runInNewContext(pluginSource +
-    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, quickLayers, sessionLabel, thinkingSuggestions, lessonLink})", context);
+    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, quickLayers, sessionLabel, thinkingSuggestions, lessonLink, diagnosticPlan})", context);
 }
 const core = loadStudy();
 const topics = core.validateBank(JSON.parse(fs.readFileSync(path.join(__dirname, "bank.json"), "utf8")));
@@ -37,7 +37,7 @@ function submit(topic, kind, day, options, select = perfectAnswer, markRubrics =
 }
 
 test("each paper totals 100 and open questions stay pending until reviewed", () => {
-  for (const topic of Object.values(topics)) {
+  for (const topic of Object.values(topics).filter(topic => topic.mode !== "diagnostic")) {
     for (const kind of ["a", "b"]) {
       const attempt = submit(topic, kind, "2026-12-01", {}, perfectAnswer, false);
       const result = core.grade(attempt);
@@ -56,22 +56,24 @@ test("formative grade checks dimensions and distinguishes exact equivalent answe
   for (const item of attempt.items) if (item.dimension === "记忆") attempt.marks[item.id].score = 0;
   assert.equal(core.grade(attempt).score, 90);
   assert.equal(core.grade(attempt).level, "继续补学");
-  const fraction = topics.rat.practice.find(question => question.answer === "-3/4");
-  assert.equal(core.scoreObjective(fraction, "−０.７５"), 1);
-  assert.equal(core.scoreObjective(fraction, "3 / -4"), 1);
-  assert.equal(core.scoreObjective(fraction, "−3/0"), 0);
-  assert.equal(core.scoreObjective(fraction, "(-3)/4"), 0);
+  const fraction = topics.rat.questions["M7-RAT-05-P07"];
+  assert.equal(fraction.answer, "3/4");
+  assert.equal(core.scoreObjective(fraction, "０.７５"), fraction.max);
+  assert.equal(core.scoreObjective(fraction, "-3 / -4"), fraction.max);
+  assert.equal(core.scoreObjective(fraction, "3/0"), 0);
+  assert.equal(core.scoreObjective(fraction, "(3)/4"), 0);
   const contraction = topics.ps.a.find(question => question.answers?.includes("does not eat"));
   assert.equal(core.scoreObjective(contraction, "Doesn’t   eat"), 5);
   assert.equal(core.scoreObjective(contraction, "doesn't eats"), 0);
 });
 
 test("A paper recommends the lost knowledge point, then B after targeted practice", () => {
-  const topic = topics.rat;
-  const a = submit(topic, "a", "2026-12-01", {}, question => question.point === "M7-RAT-05" ? "" : perfectAnswer(question));
+  const topic = topics.m7final;
+  const lost = topic.a.at(-1).point;
+  const a = submit(topic, "a", "2026-12-01", {}, question => question.point === lost ? "" : perfectAnswer(question));
   const plan = core.studyPlan(topic, [a], "2026-12-01");
   assert.equal(plan.kind, "practice");
-  assert.equal(plan.point, "M7-RAT-05");
+  assert.equal(plan.point, lost);
   const practice = submit(topic, "practice", "2026-12-01", plan);
   assert.equal(core.studyPlan(topic, [a, practice], "2026-12-01").kind, "b");
 });
@@ -141,7 +143,8 @@ test("a failed review restarts after targeted practice with a different version"
 });
 
 test("AI marks accept only bounded rubric scores and surface a malformed response as pending", async () => {
-  const subject = topics.rat.a.find(question => question.type === "rubric");
+  const subject = {id: "fixture-axis", prompt: "写出数轴的三个要素。", max: 6, type: "rubric", sample: "原点、正方向、单位长度。",
+    criteria: [{max: 2, label: "写出原点"}, {max: 2, label: "写出正方向"}, {max: 2, label: "写出单位长度"}]};
   const awards = {
     criterion_1: {evidence: "原点", points: 2},
     criterion_2: {evidence: "", points: 0},
@@ -171,6 +174,19 @@ test("home shows one card per subject with the final review first", () => {
     assert.ok(group.every(topic => topic.subject === group[0].subject));
     assert.match(group[0].key, /final$/);
   }
+});
+
+test("rational topic uses only the multidimensional diagnostic, without old papers or review rounds", () => {
+  const topic = topics.rat;
+  assert.equal(topic.mode, "diagnostic");
+  assert.deepEqual([topic.a.length, topic.b.length, topic.reviews.length], [0, 0, 0]);
+  assert.ok(topic.practice.every(question => question.diagnostic || question.training), "仍有旧专项练习题");
+  assert.equal(core.diagnosticPlan(topic, []).kind, "start");
+  const open = core.makeAttempt(core.makeSession(topic, "diagnostic", {unit: "03b", side: "A", dim: "D6"}), {"M7-RAT-03b-D6-A": "a=-8"});
+  assert.equal(core.diagnosticPlan(topic, [open]).kind, "result");
+  open.marks["M7-RAT-03b-D6-A"] = {score: 2, source: "manual"};
+  assert.equal(core.diagnosticPlan(topic, [open]).kind, "continue");
+  assert.match(pluginSource, /renderDiagnosticTopic\(cards, topic\)/);
 });
 
 // ---------- V2 多维诊断 ----------
@@ -255,8 +271,8 @@ test("diagnostic sessions select by unit, side and dimension without mixing A an
   assert.deepEqual(plain(optional.questions.map(question => question.id)), ["M7-RAT-03b-D7-A"]);
   assert.equal(core.makeSession(topics.rat, "diagnostic", {unit: "01a", side: "A", dim: "D8"}).questions.length, 0);
   assert.notEqual(core6.key, core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "B"}).key);
-  const ordinary = core.makeSession(topics.rat, "practice", {point: "M7-RAT-03"});
-  assert.ok(ordinary.questions.length && ordinary.questions.every(question => !question.diagnostic), "普通练习混入了诊断题");
+  const ordinary = core.makeSession(topics.rat, "practice", {point: "M7-RAT-03", stage: "all"});
+  assert.ok(ordinary.questions.length && ordinary.questions.every(question => question.training && !question.diagnostic), "分层训练混入了诊断题");
 });
 
 test("diagnostic objective answers score automatically, open answers wait for review", () => {
