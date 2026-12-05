@@ -219,6 +219,7 @@ function studyPlan(topic, attempts, day = today()) {
 }
 
 function sessionLabel(spec) {
+  if (spec.kind === "diagnostic" && spec.unit === QUICK) return (spec.topic.points?.[spec.group] || "整个主题") + " · " + (spec.side === "B" ? "快速复测" : "快速诊断");
   if (spec.kind === "diagnostic") return (spec.topic.diagnosticUnits?.[spec.unit] || "多维评测") + " · " + (spec.side === "B" ? "独立复测" : "诊断");
   if (spec.kind === "review") return "第 " + REVIEW_DAYS[spec.step] + " 天复习";
   if (spec.kind === "practice") return spec.topic.points[spec.point] + (spec.stage ? " · " + ({"1":"基础巩固","2":"理解与应用","3":"综合与纠错","4":"生活迁移与挑战","all":"全部训练"}[spec.stage] || "分层训练") : "");
@@ -231,10 +232,16 @@ function recordLabel(attempt, topic) {
 
 function makeSession(topic, kind, options = {}) {
   if (kind === "diagnostic") {
-    const {unit, side = "A", dim = "core"} = options;
-    const questions = topic.practice.filter(q => q.diagnostic && q.unit === unit && q.side === side && (dim === "core" ? Number(q.dimensionV2.slice(1)) <= 6 : q.dimensionV2 === dim))
+    const {unit, side = "A", dim = "core", group, exclude = []} = options;
+    if (unit === QUICK) {
+      const units = diagnosticGroups(topic).find(item => item.point === group)?.units || [];
+      const questions = units.flatMap(item => quickPicks(topic, item.id, side));
+      return {topic, kind, unit, group, side, dim: QUICK, key: topic.key + "/diagnostic/quick/" + group + "/" + side, questions};
+    }
+    const skip = new Set(exclude);
+    const questions = topic.practice.filter(q => q.diagnostic && q.unit === unit && q.side === side && !skip.has(q.id) && (dim === "core" ? Number(q.dimensionV2.slice(1)) <= 6 : q.dimensionV2 === dim))
       .sort((a, b) => Number(a.dimensionV2.slice(1)) - Number(b.dimensionV2.slice(1)));
-    return {topic, kind, unit, side, dim, key: topic.key + "/diagnostic/" + unit + "/" + side + "/" + dim, questions};
+    return {topic, kind, unit, side, dim, key: topic.key + "/diagnostic/" + unit + "/" + side + "/" + dim + (skip.size ? "/rest" : ""), questions};
   }
   if (kind === "practice") {
     const point = options.point || Object.keys(topic.points)[0];
@@ -259,20 +266,38 @@ function diagnosticGroups(topic) {
 
 const V2_LABELS = ["概念识记", "原理理解", "基础应用", "边界辨析", "变式应用", "逆向推理", "综合迁移", "探索论证"];
 
+const QUICK = "quick";
+// 快速诊断：每个小知识点 2 题，一题看会不会做（基础应用，缺则变式应用），一题看懂不懂边界（逆向推理，缺则边界辨析）。
+const QUICK_SLOTS = [["D3", "D5"], ["D6", "D4"]];
+
+function quickPicks(topic, unit, side) {
+  return QUICK_SLOTS.map(slot => slot.map(dimension => topic.practice.find(q => q.diagnostic && q.unit === unit && q.side === side && q.dimensionV2 === dimension)).find(Boolean)).filter(Boolean);
+}
+
+function evidenceStatus(record, items) {
+  const marks = items.map(item => record.marks[item.id]);
+  if (!items.length) return "未测";
+  if (items.every(item => !item.answer)) return "未作答";
+  if (marks.some(mark => !mark)) return "待核对";
+  if (items.every((item, k) => item.answer && marks[k].score === item.max)) return "本次通过";
+  if (marks.some(mark => mark.score > 0)) return "部分证据";
+  return "需补学";
+}
+
 // 八维证据只描述本次作答，不推断掌握等级（M3/M4 需人工确认独立性与未见题条件）。
 function diagnosticEvidence(record) {
   return V2_LABELS.map((label, index) => {
     const dimension = "D" + (index + 1);
-    const items = record.items.filter(item => item.dimensionV2 === dimension);
-    const marks = items.map(item => record.marks[item.id]);
-    let status;
-    if (!items.length) status = "未测";
-    else if (items.every(item => !item.answer)) status = "未作答";
-    else if (marks.some(mark => !mark)) status = "待核对";
-    else if (items.every((item, k) => item.answer && marks[k].score === item.max)) status = "本次通过";
-    else if (marks.some(mark => mark.score > 0)) status = "部分证据";
-    else status = "需补学";
-    return {dimension, label, status};
+    return {dimension, label, status: evidenceStatus(record, record.items.filter(item => item.dimensionV2 === dimension))};
+  });
+}
+
+// 快速诊断按小知识点汇总；没有“本次通过”的小知识点，再进入该点的完整诊断。
+function quickSummary(record, topic) {
+  const order = [...new Set(record.items.map(item => item.unit))];
+  return order.map(unit => {
+    const status = evidenceStatus(record, record.items.filter(item => item.unit === unit));
+    return {unit, name: topic.diagnosticUnits?.[unit] || unit, status, followUp: status !== "本次通过" && status !== "待核对"};
   });
 }
 
@@ -289,7 +314,7 @@ function makeAttempt(spec, answers) {
     else marks[item.id] = {score: scoreObjective(question, item.answer), source: "rule"};
   }
   return {id: globalThis.crypto.randomUUID(), day: today(), topic: spec.topic.key, kind: spec.kind,
-    point: spec.point, stage: spec.stage, unit: spec.unit, side: spec.side, dim: spec.dim, cycle: spec.cycle, step: spec.step, items, marks};
+    point: spec.point, stage: spec.stage, unit: spec.unit, group: spec.group, side: spec.side, dim: spec.dim, cycle: spec.cycle, step: spec.step, items, marks};
 }
 
 class InvalidMark extends Error {}
@@ -629,7 +654,19 @@ class StudySession extends Modal {
         action(feedback, "评阅剩余主观题", () => plugin.gradeAttempt(record.id), true);
       }
     }
-    if (record.kind === "diagnostic") {
+    if (record.kind === "diagnostic" && record.unit === QUICK) {
+      const rows = quickSummary(record, topic);
+      const list=summary.createEl("ul",{cls:"ks-dimensions",attr:{"aria-label":"各小知识点快速诊断结果"}});
+      for(const entry of rows) list.createEl("li",{text:entry.name+"："+entry.status});
+      const next = rows.filter(entry => entry.followUp);
+      if (next.length) {
+        summary.createEl("p",{text:"下面的小知识点建议继续做完整诊断（不重复刚做过的题）：",cls:"ks-muted"});
+        const buttons = summary.createDiv({cls:"ks-actions"});
+        for (const entry of next) action(buttons, "继续诊断：" + entry.name, () => plugin.openSession(makeSession(topic, "diagnostic", {unit: entry.unit, side: record.side, dim: "core", exclude: record.items.map(item => item.id)})));
+      } else if (!result.pending) {
+        summary.createEl("p",{text:"各小知识点本次都通过，约一周后可做一次快速复测。",cls:"ks-muted"});
+      }
+    } else if (record.kind === "diagnostic") {
       const list=summary.createEl("ul",{cls:"ks-dimensions",attr:{"aria-label":"八维作答证据"}});
       for(const entry of diagnosticEvidence(record)) list.createEl("li",{text:entry.label+"："+entry.status});
       summary.createEl("p",{text:"仅反映本次作答，不直接判定M3/M4；独立性及未见题条件需人工确认。",cls:"ks-muted"});
@@ -961,8 +998,8 @@ class KnowledgeStudy extends Plugin {
     for(const [id,name] of [["A","首次诊断"],["B","独立复测"]]) side.createEl("option",{value:id,text:name});
     const dim=row.createEl("select",{attr:{"aria-label":"评测维度"}});
     const labels=["概念识记","原理理解","基础应用","边界辨析","变式应用","逆向推理","综合迁移（选做）","探索论证（选做）"];
-    const fillUnits=()=>{unit.empty();const g=groups.find(x=>x.point===group.value)||groups[0];for(const u of g.units)unit.createEl("option",{value:u.id,text:u.name});};
-    const fillDims=()=>{dim.empty();dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
+    const fillUnits=()=>{unit.empty();const g=groups.find(x=>x.point===group.value)||groups[0];unit.createEl("option",{value:QUICK,text:"整个主题（快速诊断）"});for(const u of g.units)unit.createEl("option",{value:u.id,text:u.name});};
+    const fillDims=()=>{dim.empty();if(unit.value===QUICK){dim.createEl("option",{value:QUICK,text:"每个小知识点2题"});dim.disabled=true;return;}dim.disabled=false;dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
     const remember=()=>Object.assign(choice,{group:group.value,unit:unit.value,side:side.value,dim:dim.value});
     if(groups.some(g=>g.point===choice.group))group.value=choice.group;
     fillUnits();
@@ -974,7 +1011,7 @@ class KnowledgeStudy extends Plugin {
     unit.addEventListener("change",()=>{fillDims();remember();});
     side.addEventListener("change",()=>{fillDims();remember();});
     dim.addEventListener("change",remember);
-    action(row,"开始答题",()=>{remember();const spec=makeSession(topic,"diagnostic",{unit:unit.value,side:side.value,dim:dim.value});if(!spec.questions.length)throw new Error("该题位尚未接入，请选择其他维度");return this.openSession(spec);},true);
+    action(row,"开始答题",()=>{remember();const spec=makeSession(topic,"diagnostic",{unit:unit.value,group:group.value,side:side.value,dim:dim.value});if(!spec.questions.length)throw new Error("该题位尚未接入，请选择其他维度");return this.openSession(spec);},true);
     action(row,"查看评测记录",()=>new StudyHistory(this,topic).open());
   }
 

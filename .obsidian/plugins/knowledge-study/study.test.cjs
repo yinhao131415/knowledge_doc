@@ -12,7 +12,7 @@ function loadStudy(requestUrl) {
   const obsidian = {MarkdownRenderChild: class {}, Modal: class {}, Plugin: class {}, PluginSettingTab: class {}, Platform: {}, requestUrl};
   const context = {require: () => obsidian, module: {}, setTimeout, clearTimeout, crypto: {randomUUID}};
   return vm.runInNewContext(pluginSource +
-    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups})", context);
+    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, sessionLabel})", context);
 }
 const core = loadStudy();
 const topics = core.validateBank(JSON.parse(fs.readFileSync(path.join(__dirname, "bank.json"), "utf8")));
@@ -319,4 +319,48 @@ test("diagnostic picker groups the 15 units under the 6 rational topics", () => 
   assert.deepEqual(listed.slice().sort(), Object.keys(topics.rat.diagnosticUnits).sort(), "分组后不能丢失或重复评测单元");
   const absolute = groups.find(group => group.point === "M7-RAT-03");
   assert.deepEqual(absolute.units.map(unit => unit.name), ["相反数", "绝对值", "逆向距离"]);
+});
+
+test("quick diagnosis covers every sub-point of a topic with two complementary questions", () => {
+  for (const group of core.diagnosticGroups(topics.rat)) {
+    for (const side of ["A", "B"]) {
+      const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: group.point, side});
+      assert.equal(spec.questions.length, group.units.length * 2, group.name + " 每个小知识点应有2题");
+      for (const unit of group.units) {
+        const picked = spec.questions.filter(question => question.unit === unit.id).map(question => question.dimensionV2);
+        assert.ok(["D3", "D5"].includes(picked[0]), unit.name + " 缺少应用题");
+        assert.ok(["D6", "D4"].includes(picked[1]), unit.name + " 缺少边界或逆向题");
+      }
+      assert.ok(spec.questions.every(question => question.side === side));
+      const minutes = spec.questions.reduce((sum, question) => sum + Number(String(question.estimatedMinutes).split(/[–-]/).pop()), 0);
+      assert.ok(minutes <= 20, group.name + " 快速诊断预计 " + minutes + " 分钟，超过20分钟");
+    }
+  }
+  const absolute = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
+  assert.ok(absolute.questions.some(question => question.id === "M7-RAT-03b-D6-A"), "绝对值优先考逆向推理");
+  assert.equal(core.sessionLabel(absolute), "相反数与绝对值 · 快速诊断");
+  const retest = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "B"});
+  assert.equal(core.sessionLabel(retest), "相反数与绝对值 · 快速复测");
+  assert.notEqual(absolute.key, retest.key);
+});
+
+test("quick result points only the failed sub-points to a full diagnosis without repeating questions", () => {
+  const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
+  const answers = Object.fromEntries(spec.questions.map(question => [question.id, "作答"]));
+  const attempt = core.makeAttempt(spec, answers);
+  assert.equal(attempt.group, "M7-RAT-03");
+  for (const question of spec.questions) {
+    const full = question.unit !== "03b";
+    attempt.marks[question.id] = {score: full ? question.max : 0, source: "manual"};
+  }
+  const summary = plain(core.quickSummary(attempt, topics.rat));
+  assert.deepEqual(summary.map(entry => [entry.name, entry.status, entry.followUp]),
+    [["相反数", "本次通过", false], ["绝对值", "需补学", true], ["逆向距离", "本次通过", false]]);
+  const pending = core.makeAttempt(spec, answers);
+  assert.ok(core.quickSummary(pending, topics.rat).every(entry => entry.status === "待核对" && !entry.followUp), "未核对前不推荐");
+  const followUp = core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "A", dim: "core", exclude: attempt.items.map(item => item.id)});
+  const seen = new Set(attempt.items.map(item => item.id));
+  assert.ok(followUp.questions.length >= 3);
+  assert.ok(followUp.questions.every(question => !seen.has(question.id)), "完整诊断不应重复快速诊断做过的题");
+  assert.notEqual(followUp.key, core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "A"}).key);
 });
