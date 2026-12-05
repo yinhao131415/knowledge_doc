@@ -113,7 +113,7 @@ Knowledge 面向初中多学科，按年级、教材与学习进度积累知识�
 | 尺度 | 含义 | 权威定义 |
 |---|---|---|
 | Knowledge L1–L5 | 学科内容层级：基础认知、原理理解、独立应用、综合应用、拓展挑战 | [项目总体设计](../README.md#53-建立循序渐进的分层学习机制) |
-| Knowledge M0–M4 | 学生知识掌握状态：未诊断至熟练保持 | [项目总体设计](../README.md#55-精准诊断与个性化学习路径) |
+| Knowledge M0–M4 | 学生知识掌握状态：未验证至稳定掌握 | [项目总体设计](../README.md#55-精准诊断与个性化学习路径) |
 | DeepMind L1–L6 | 数学思维成长阶段 | [数学思维课程](https://github.com/yinhao131415/deepmind_doc/blob/main/02-学科思维/数学/README.md) |
 | Knowledge D1–D8 | 数学题目考查维度：概念识记至探索论证 | [数学课程建设设计 5.6](../七年级上/数学/00-课程建设设计.md#56-八维题库设计标准v20) |
 | DeepMind D1–D4 | 思维题目难度 | [DeepMind 四维能力模型](https://github.com/yinhao131415/deepmind_doc/blob/main/00-顶层设计/README.md#四维能力模型) |
