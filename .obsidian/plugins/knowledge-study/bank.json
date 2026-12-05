@@ -17074,13 +17074,13 @@
         {
           "id": "M7-ALG-01b-D3-A",
           "point": "M7-ALG-01",
-          "prompt": "单价a元的书买3本另付5元运费，列总价式。",
+          "prompt": "一辆车每小时行驶v千米，行驶3小时后又行驶5千米，表示总路程。",
           "type": "rubric",
           "max": 1,
-          "sample": "3a+5。",
+          "sample": "3v+5（千米）。",
           "criteria": [
             {
-              "label": "3a+5。",
+              "label": "正确表达3小时路程及额外路程",
               "max": 1
             }
           ],
@@ -17097,13 +17097,13 @@
         {
           "id": "M7-ALG-01b-D3-B",
           "point": "M7-ALG-01",
-          "prompt": "单价b元的盒子买4个另付2元运费，列总价式。",
+          "prompt": "一根绳每段长b米，4段再加2米，表示总长度。",
           "type": "rubric",
           "max": 1,
-          "sample": "4b+2。",
+          "sample": "4b+2（米）。",
           "criteria": [
             {
-              "label": "4b+2。",
+              "label": "正确表达4段长度及额外长度",
               "max": 1
             }
           ],
@@ -17468,13 +17468,17 @@
         {
           "id": "M7-ALG-02a-D5-A",
           "point": "M7-ALG-02",
-          "prompt": "写一个系数为−2、次数为4且含x、y两个字母的单项式，给出两种不同答案。",
+          "prompt": "写出两个不同的单项式，均含x、y两个字母，系数为−2，次数为4；说明为何满足条件。",
           "type": "rubric",
-          "max": 1,
-          "sample": "例如−2x³y、−2x²y²。",
+          "max": 2,
+          "sample": "例如−2x³y、−2x²y²；系数均为−2，指数和均为4。",
           "criteria": [
             {
-              "label": "例如−2x³y、−2x²y²。",
+              "label": "两个不同且满足条件的式子",
+              "max": 1
+            },
+            {
+              "label": "解释系数与指数和",
               "max": 1
             }
           ],
@@ -17491,13 +17495,17 @@
         {
           "id": "M7-ALG-02a-D5-B",
           "point": "M7-ALG-02",
-          "prompt": "写两个系数为3/5、次数为5且含a、b的不同单项式。",
+          "prompt": "写出两个不同的单项式，均含a、b，系数为3/5，次数为5；说明为何满足条件。",
           "type": "rubric",
-          "max": 1,
-          "sample": "例如(3/5)a⁴b、(3/5)a²b³。",
+          "max": 2,
+          "sample": "例如(3/5)a⁴b、(3/5)a²b³；系数均为3/5，指数和均为5。",
           "criteria": [
             {
-              "label": "例如(3/5)a⁴b、(3/5)a²b³。",
+              "label": "两个不同且满足条件的式子",
+              "max": 1
+            },
+            {
+              "label": "解释系数与指数和",
               "max": 1
             }
           ],
@@ -17927,17 +17935,17 @@
         {
           "id": "M7-ALG-02c-D4-B",
           "point": "M7-ALG-02",
-          "prompt": "含根号的式子一定不是整式吗？举反例（根号内为常数）。",
+          "prompt": "含分母的式子一定不是整式吗？举一个分母为非零数的反例并说明。",
           "type": "rubric",
           "max": 2,
-          "sample": "否；如√2·x，√2是实数系数。",
+          "sample": "否；如y/7=(1/7)y，是单项式。",
           "criteria": [
             {
-              "label": "否",
+              "label": "正确判断",
               "max": 1
             },
             {
-              "label": "如√2·x，√2是实数系数。",
+              "label": "有效反例及依据",
               "max": 1
             }
           ],
@@ -18139,13 +18147,17 @@
         {
           "id": "M7-ALG-03a-D4-B",
           "point": "M7-ALG-03",
-          "prompt": "系数相同的单项式一定同类吗？举例。",
+          "prompt": "次数相同的单项式一定同类吗？用含两个字母的式子举反例并解释。",
           "type": "rubric",
-          "max": 1,
-          "sample": "否，例如3x和3y。",
+          "max": 2,
+          "sample": "否；例如a²b与ab²均为三次，但对应字母指数不同。",
           "criteria": [
             {
-              "label": "否，例如3x和3y。",
+              "label": "正确判断",
+              "max": 1
+            },
+            {
+              "label": "有效反例及理由",
               "max": 1
             }
           ],
@@ -18370,13 +18382,17 @@
         {
           "id": "M7-ALG-03b-D5-A",
           "point": "M7-ALG-03",
-          "prompt": "化简5m²n−3mn²+2nm²−4+mn²+6。",
+          "prompt": "化简6m²n−4mn²+nm²−5+2mn²+8，并列出分组依据。",
           "type": "rubric",
-          "max": 1,
-          "sample": "7m²n−2mn²+2。",
+          "max": 2,
+          "sample": "7m²n−2mn²+3；m²n与nm²同类，mn²项同类，常数同类。",
           "criteria": [
             {
-              "label": "7m²n−2mn²+2。",
+              "label": "正确分组",
+              "max": 1
+            },
+            {
+              "label": "合并结果正确",
               "max": 1
             }
           ],
@@ -18393,13 +18409,17 @@
         {
           "id": "M7-ALG-03b-D5-B",
           "point": "M7-ALG-03",
-          "prompt": "化简4a²b−2ab²+3ba²+5−3ab²−8。",
+          "prompt": "化简4a²b−2ab²+3ba²+5−3ab²−8，并列出分组依据。",
           "type": "rubric",
-          "max": 1,
-          "sample": "7a²b−5ab²−3。",
+          "max": 2,
+          "sample": "7a²b−5ab²−3；a²b与ba²同类，ab²项同类，常数同类。",
           "criteria": [
             {
-              "label": "7a²b−5ab²−3。",
+              "label": "正确分组",
+              "max": 1
+            },
+            {
+              "label": "合并结果正确",
               "max": 1
             }
           ],
@@ -18470,17 +18490,21 @@
         {
           "id": "M7-ALG-03b-D7-A",
           "point": "M7-ALG-03",
-          "prompt": "一组同类项2x²、−5x²、kx²合并后为0，再加3x与−x，求k和最终结果。",
+          "prompt": "一个长方形长为3x+2、宽为x−1（x>1）。另一个长方形长为2x+3、宽为2x−2。①写出两个周长并化简；②周长是否总相等？③若第一块宽增加1而长不变，周长相差多少？",
           "type": "rubric",
-          "max": 2,
-          "sample": "k=3；最终2x。",
+          "max": 3,
+          "sample": "①8x+2与8x+2；②恒等，因为化简式相同；③第一块周长多2。",
           "criteria": [
             {
-              "label": "k=3",
+              "label": "两个周长正确",
               "max": 1
             },
             {
-              "label": "最终2x。",
+              "label": "用恒等变形说明相等",
+              "max": 1
+            },
+            {
+              "label": "宽度变化对应周长变化",
               "max": 1
             }
           ],
@@ -18497,17 +18521,21 @@
         {
           "id": "M7-ALG-03b-D7-B",
           "point": "M7-ALG-03",
-          "prompt": "一组同类项4a²、−7a²、ma²合并后为0，再加5a与−2a，求m和最终结果。",
+          "prompt": "甲长方形长为4y−1、宽为y+2，乙长为3y+3、宽为2y−2（y>1）。①化简两周长；②判断是否总相等；③若乙的长减少1而宽不变，周长相差多少？",
           "type": "rubric",
-          "max": 2,
-          "sample": "m=3；最终3a。",
+          "max": 3,
+          "sample": "①10y+2与10y+2；②恒等，因为化简式相同；③甲周长多2。",
           "criteria": [
             {
-              "label": "m=3",
+              "label": "两个周长正确",
               "max": 1
             },
             {
-              "label": "最终3a。",
+              "label": "用恒等变形说明相等",
+              "max": 1
+            },
+            {
+              "label": "长度变化对应周长变化",
               "max": 1
             }
           ],
@@ -18778,13 +18806,13 @@
         {
           "id": "M7-ALG-04b-D3-A",
           "point": "M7-ALG-04",
-          "prompt": "化简3(2x−1)−2(x+4)。",
+          "prompt": "化简4(2x−1)−3(x+2)。",
           "type": "rubric",
           "max": 1,
-          "sample": "4x−11。",
+          "sample": "5x−10。",
           "criteria": [
             {
-              "label": "4x−11。",
+              "label": "分配律及合并结果正确",
               "max": 1
             }
           ],
@@ -18878,17 +18906,17 @@
         {
           "id": "M7-ALG-04b-D5-A",
           "point": "M7-ALG-04",
-          "prompt": "化简2[3x−(x−4)]−(2x+1)，说明外层负号。",
+          "prompt": "化简2[4x−(2x−3)]−(x+5)，说明外层负号。",
           "type": "rubric",
           "max": 2,
-          "sample": "2x+7；减去括号内各项。",
+          "sample": "3x+1；减去整个括号时每项变号。",
           "criteria": [
             {
-              "label": "2x+7",
+              "label": "正确化简",
               "max": 1
             },
             {
-              "label": "减去括号内各项。",
+              "label": "说明外层负号",
               "max": 1
             }
           ],
@@ -18908,14 +18936,14 @@
           "prompt": "化简3[2y−(y−2)]−(y+4)，说明外层负号。",
           "type": "rubric",
           "max": 2,
-          "sample": "2y+2；减去括号内各项。",
+          "sample": "2y+2；减去整个括号时每项变号。",
           "criteria": [
             {
-              "label": "2y+2",
+              "label": "正确化简",
               "max": 1
             },
             {
-              "label": "减去括号内各项。",
+              "label": "说明外层负号",
               "max": 1
             }
           ],
@@ -19106,13 +19134,17 @@
         {
           "id": "M7-ALG-05a-D3-A",
           "point": "M7-ALG-05",
-          "prompt": "当a=−2时求3a²−2a+1。",
+          "prompt": "当a=−2时求3a²−2a+1，写出代入式。",
           "type": "rubric",
-          "max": 1,
-          "sample": "17。",
+          "max": 2,
+          "sample": "3×(−2)²−2×(−2)+1；17。",
           "criteria": [
             {
-              "label": "17。",
+              "label": "负数代入与括号正确",
+              "max": 1
+            },
+            {
+              "label": "计算结果17",
               "max": 1
             }
           ],
@@ -19129,13 +19161,17 @@
         {
           "id": "M7-ALG-05a-D3-B",
           "point": "M7-ALG-05",
-          "prompt": "当b=−3时求2b²+b−1。",
+          "prompt": "当b=−3时求2b²+b−1，写出代入式。",
           "type": "rubric",
-          "max": 1,
-          "sample": "14。",
+          "max": 2,
+          "sample": "2×(−3)²+(−3)−1；14。",
           "criteria": [
             {
-              "label": "14。",
+              "label": "负数代入与括号正确",
+              "max": 1
+            },
+            {
+              "label": "计算结果14",
               "max": 1
             }
           ],
@@ -19206,17 +19242,17 @@
         {
           "id": "M7-ALG-05a-D5-A",
           "point": "M7-ALG-05",
-          "prompt": "化简3x²−2x−(x²+4x)，再代入x=−2。",
+          "prompt": "化简4x²−3x−(x²+2x)，再代入x=−2。",
           "type": "rubric",
           "max": 2,
-          "sample": "2x²−6x；20。",
+          "sample": "3x²−5x；22。",
           "criteria": [
             {
-              "label": "2x²−6x",
+              "label": "化简正确",
               "max": 1
             },
             {
-              "label": "20。",
+              "label": "代入结果正确",
               "max": 1
             }
           ],
@@ -19314,13 +19350,17 @@
         {
           "id": "M7-ALG-05b-D3-A",
           "point": "M7-ALG-05",
-          "prompt": "已知2a−b=7，求6a−3b+2。",
+          "prompt": "已知2a−b=6，求6a−3b+4，写出整体代入过程。",
           "type": "rubric",
-          "max": 1,
-          "sample": "23。",
+          "max": 2,
+          "sample": "3(2a−b)+4；22。",
           "criteria": [
             {
-              "label": "23。",
+              "label": "正确提取整体",
+              "max": 1
+            },
+            {
+              "label": "计算结果正确",
               "max": 1
             }
           ],
@@ -19337,13 +19377,17 @@
         {
           "id": "M7-ALG-05b-D3-B",
           "point": "M7-ALG-05",
-          "prompt": "已知3m+n=−2，求6m+2n−5。",
+          "prompt": "已知3m+n=−2，求6m+2n−5，写出整体代入过程。",
           "type": "rubric",
-          "max": 1,
-          "sample": "−9。",
+          "max": 2,
+          "sample": "2(3m+n)−5；−9。",
           "criteria": [
             {
-              "label": "−9。",
+              "label": "正确提取整体",
+              "max": 1
+            },
+            {
+              "label": "计算结果正确",
               "max": 1
             }
           ],
@@ -19468,17 +19512,17 @@
         {
           "id": "M7-ALG-05b-D6-A",
           "point": "M7-ALG-05",
-          "prompt": "已知a−b=2，b−c=−3，求(a−c)²−3(a−c)+1。",
+          "prompt": "已知a−b=3，b−c=−5，求(a−c)²−2(a−c)+1。",
           "type": "rubric",
           "max": 2,
-          "sample": "a−c=−1；结果5。",
+          "sample": "a−c=−2；结果9。",
           "criteria": [
             {
-              "label": "a−c=−1",
+              "label": "消去中间量",
               "max": 1
             },
             {
-              "label": "结果5。",
+              "label": "整体代入及计算正确",
               "max": 1
             }
           ],
@@ -19522,17 +19566,21 @@
         {
           "id": "M7-ALG-05b-D7-A",
           "point": "M7-ALG-05",
-          "prompt": "每行7个数的连续整数表，用十字框取中心及上下左右共5数，中心x。求和，并判断和为2030时能否成框。",
+          "prompt": "从1开始的正整数每行排7个，用十字框取中心及上下左右共5数，中心为x。①表示和；②判断和为2050时能否成框，若能列出五数。",
           "type": "rubric",
-          "max": 2,
-          "sample": "和5x；x=406为7的倍数，在最后一列，不能成框。",
+          "max": 3,
+          "sample": "①5x；②x=410，在第59行第4列，可以成框；五数403、409、410、411、417。",
           "criteria": [
             {
-              "label": "和5x",
+              "label": "正确表示5x",
               "max": 1
             },
             {
-              "label": "x=406为7的倍数，在最后一列，不能成框。",
+              "label": "检查中心不是边界且有上方",
+              "max": 1
+            },
+            {
+              "label": "列全五数",
               "max": 1
             }
           ],
@@ -19549,17 +19597,21 @@
         {
           "id": "M7-ALG-05b-D7-B",
           "point": "M7-ALG-05",
-          "prompt": "每行6个数的连续正整数表取同样十字框，求和，并判断和为180时能否成框。",
+          "prompt": "从1开始的正整数每行排6个，用同样十字框。①表示和；②判断和为175时能否成框，若能列出五数。",
           "type": "rubric",
-          "max": 2,
-          "sample": "和5x；x=36在最后一列，不能成框。",
+          "max": 3,
+          "sample": "①5x；②x=35，在第6行第5列，可以成框；五数29、34、35、36、41。",
           "criteria": [
             {
-              "label": "和5x",
+              "label": "正确表示5x",
               "max": 1
             },
             {
-              "label": "x=36在最后一列，不能成框。",
+              "label": "检查中心不是边界且有上方",
+              "max": 1
+            },
+            {
+              "label": "列全五数",
               "max": 1
             }
           ],
@@ -19686,21 +19738,21 @@
           "id": "M7-ALG-04-C01",
           "point": "M7-ALG-04",
           "title": "逆向还原",
-          "prompt": "已知B=2x²−3x+1。误将A−2B算为A+2B，得到5x²−2x+3。①求A；②求正确的A−2B；③说明错误结果与正确结果相差什么。",
+          "prompt": "已知B=3x²−2x+4。误将A−2B算为A+2B，得到7x²+x+2。①求A；②求正确的A−2B；③不重新求A，说明如何由错误结果直接得到正确结果。",
           "type": "rubric",
           "max": 3,
-          "sample": "①x²+4x+1；②−3x²+10x−1；③错误结果减正确结果为4B。",
+          "sample": "①x²+5x−6；②−5x²+9x−14；③错误结果减4B。",
           "criteria": [
             {
-              "label": "①x²+4x+1",
+              "label": "逆向还原A",
               "max": 1
             },
             {
-              "label": "②−3x²+10x−1",
+              "label": "正确计算A−2B",
               "max": 1
             },
             {
-              "label": "③错误结果减正确结果为4B。",
+              "label": "解释差值为4B",
               "max": 1
             }
           ],
@@ -19723,25 +19775,25 @@
           "id": "M7-ALG-05-C01",
           "point": "M7-ALG-05",
           "title": "共享边与一般规律",
-          "prompt": "一排n个单位正方形相邻共边。①推导小棒数；②若改为2行n列网格，推导小棒数；③说明为什么不能直接把一行结果乘2；④当n=5时计算两种用量。",
+          "prompt": "用小棒搭成m行n列的单位正方形网格（相邻边共享）。①分别表示横边、竖边数；②推导总根数；③当m=2,n=5时计算；④若再增加一列，需要增加多少根？解释。",
           "type": "rubric",
           "max": 4,
-          "sample": "①3n+1；②横边3n、竖边2(n+1)，共5n+2；③两行之间共享n条边，须扣除重复；④16、27。",
+          "sample": "①横边(m+1)n，竖边(n+1)m；②2mn+m+n；③27；④2m+1，因为新增m+1条横边及m条竖边。",
           "criteria": [
             {
-              "label": "①3n+1",
+              "label": "横边与竖边分别正确",
               "max": 1
             },
             {
-              "label": "②横边3n、竖边2(n+1)，共5n+2",
+              "label": "一般公式正确",
               "max": 1
             },
             {
-              "label": "③两行之间共享n条边，须扣除重复",
+              "label": "代入结果27",
               "max": 1
             },
             {
-              "label": "④16、27。",
+              "label": "增量及理由正确",
               "max": 1
             }
           ],
@@ -19790,12 +19842,6 @@
         "M7-ALG-05": "M7-ALG-05b-D7"
       },
       "thinking": {
-        "01a-D4": {
-          "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
-        },
         "01b-D4": {
           "type": "逻辑推理",
           "stage": "L4",
@@ -19803,28 +19849,16 @@
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "01b-D7": {
-          "type": "逆向思维",
-          "stage": "L1",
-          "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
-        },
-        "02a-D4": {
           "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
-        },
-        "02b-D4": {
-          "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "stage": "L5",
+          "title": "分类讨论：分别求范围，再筛选共同条件",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "02b-D7": {
-          "type": "逆向思维",
-          "stage": "L1",
-          "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "type": "逻辑推理",
+          "stage": "L5",
+          "title": "分类讨论：列全情况再用条件筛选",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "02c-D4": {
           "type": "逻辑推理",
@@ -19838,12 +19872,6 @@
           "title": "用反例检验陌生说法",
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
-        "03b-D4": {
-          "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
-        },
         "03b-D6": {
           "type": "逆向思维",
           "stage": "L1",
@@ -19851,22 +19879,10 @@
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "03b-D7": {
-          "type": "逆向思维",
-          "stage": "L1",
-          "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
-        },
-        "04a-D4": {
           "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
-        },
-        "04b-D4": {
-          "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "stage": "L5",
+          "title": "分类讨论：列全情况再用条件筛选",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "04b-D6": {
           "type": "逆向思维",
@@ -19879,12 +19895,6 @@
           "stage": "L1",
           "title": "倒序撤销与代回检验",
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
-        },
-        "05a-D4": {
-          "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "05b-D4": {
           "type": "逻辑推理",
@@ -19899,10 +19909,10 @@
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "05b-D7": {
-          "type": "数形结合",
-          "stage": "L3",
-          "title": "独立使用线段图",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l3-独立应用独立使用线段图"
+          "type": "逻辑推理",
+          "stage": "L5",
+          "title": "分类讨论：分别求范围，再筛选共同条件",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         }
       },
       "comprehensiveSets": {
