@@ -180,7 +180,7 @@ test("rational topic uses only the multidimensional diagnostic, without old pape
   const topic = topics.rat;
   assert.equal(topic.mode, "diagnostic");
   assert.deepEqual([topic.a.length, topic.b.length, topic.reviews.length], [0, 0, 0]);
-  assert.ok(topic.practice.every(question => question.diagnostic || question.training), "仍有旧专项练习题");
+  assert.ok(topic.practice.every(question => question.diagnostic || question.training || question.comprehensive), "仍有旧专项练习题");
   assert.equal(core.diagnosticPlan(topic, []).kind, "start");
   const open = core.makeAttempt(core.makeSession(topic, "diagnostic", {unit: "03b", side: "A", dim: "D6"}), {"M7-RAT-03b-D6-A": "a=-8"});
   assert.equal(core.diagnosticPlan(topic, [open]).kind, "result");
@@ -451,4 +451,21 @@ test("unanswered quick diagnosis is not mistaken for a knowledge gap", () => {
   const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
   const record = core.makeAttempt(spec, {});
   assert.ok(core.quickSummary(record, topics.rat).every(entry => entry.status === "未作答" && !entry.followUp));
+});
+
+
+test("rational comprehensive assessments cover all themes and retain separate sessions", () => {
+  const topic = topics.rat;
+  assert.equal(Object.keys(topic.comprehensiveSets).length, Object.keys(topic.points).length + 1);
+  for (const [group, set] of Object.entries(topic.comprehensiveSets)) {
+    const spec = core.makeSession(topic, "comprehensive", {group});
+    assert.equal(spec.questions.length, set.ids.length);
+    assert.ok(spec.questions.some(q => q.comprehensive && q.relatedUnits.length >= 2));
+    assert.equal(core.sessionLabel(spec), set.title);
+    assert.equal(core.makeAttempt(spec, {}).kind, "comprehensive");
+    assert.ok(spec.questions.every(q => q.manualOnly));
+  }
+  const chapter = core.makeSession(topic, "comprehensive", {group:"chapter"});
+  assert.equal(new Set(chapter.questions.map(q=>q.point)).size,Object.keys(topic.points).length);
+  assert.ok(chapter.questions.every(q=>q.comprehensive));
 });

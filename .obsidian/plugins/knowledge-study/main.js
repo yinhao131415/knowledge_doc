@@ -55,6 +55,9 @@ function validateBank(bank) {
       if (!topic.practice.some(q => q.diagnostic && q.unit === unit && q.dimensionV2 === dimension) || !link.type || !link.stage ||
           !/^https:\/\/github\.com\/yinhao131415\/deepmind_doc\//.test(link.url)) throw new Error("DeepMind 关联无效 " + cell);
     }
+    for (const set of Object.values(topic.comprehensiveSets || {})) {
+      if (!set.title || !set.ids?.length || new Set(set.ids).size !== set.ids.length || set.ids.some(id => !topic.questions[id])) throw new Error("综合评测题目无效");
+    }
     for (const map of [topic.quickHeight, topic.quickChallenge]) {
       for (const [group, slot] of Object.entries(map || {})) {
         if (!topic.points[group] || !topic.questions[slot + "-A"] || !topic.questions[slot + "-B"]) throw new Error("快速诊断指定题位无效 " + slot);
@@ -243,6 +246,7 @@ function diagnosticPlan(topic, attempts) {
 }
 
 function sessionLabel(spec) {
+  if (spec.kind === "comprehensive") return spec.topic.comprehensiveSets?.[spec.group]?.title || "综合评测";
   if (spec.kind === "diagnostic" && spec.unit === QUICK) return (spec.topic.points?.[spec.group] || "整个主题") + " · " + (spec.side === "B" ? "快速复测" : "快速诊断");
   if (spec.kind === "diagnostic") return (spec.topic.diagnosticUnits?.[spec.unit] || "多维评测") + " · " + (spec.side === "B" ? "独立复测" : "诊断");
   if (spec.kind === "review") return "第 " + REVIEW_DAYS[spec.step] + " 天复习";
@@ -255,6 +259,11 @@ function recordLabel(attempt, topic) {
 }
 
 function makeSession(topic, kind, options = {}) {
+  if (kind === "comprehensive") {
+    const group = options.group || "chapter";
+    const set = topic.comprehensiveSets?.[group];
+    return {topic, kind, group, key: topic.key + "/comprehensive/" + group, questions: (set?.ids || []).map(id => topic.questions[id]).filter(Boolean)};
+  }
   if (kind === "diagnostic") {
     const {unit, side = "A", dim = "core", group, exclude = []} = options;
     if (unit === QUICK) {
@@ -270,7 +279,7 @@ function makeSession(topic, kind, options = {}) {
   if (kind === "practice") {
     const point = options.point || Object.keys(topic.points)[0];
     const stage = options.stage;
-    const questions = topic.practice.filter(question => question.point === point && (stage ? question.training && (stage === "all" || String(question.stage) === String(stage)) : !question.training && !question.diagnostic));
+    const questions = topic.practice.filter(question => question.point === point && (stage ? question.training && (stage === "all" || String(question.stage) === String(stage)) : !question.training && !question.diagnostic && !question.comprehensive));
     return {topic, kind, point, stage, key: topic.key + "/" + point + (stage ? "/training/" + stage : ""), questions};
   }
   if (kind === "review") {
@@ -687,7 +696,7 @@ class StudySession extends Modal {
         this.contentEl.querySelector(".ks-result h2")?.focus({preventScroll: true});
       }
       this.plugin.refresh();
-      if (grade(record).pending && this.plugin.state.settings.ai && record.kind !== "diagnostic") void this.plugin.gradeAttempt(record.id);
+      if (grade(record).pending && this.plugin.state.settings.ai && !["diagnostic", "comprehensive"].includes(record.kind)) void this.plugin.gradeAttempt(record.id);
     } catch (error) {
       if (!this.contentEl.isConnected) await this.saveDraft();
       throw error;
@@ -709,13 +718,13 @@ class StudySession extends Modal {
     summary.createEl("h2", {attr: {tabindex: "-1"}, text: result.pending ?
       "已评 " + result.score + " / " + (result.max - result.pending) + " 分" : result.score + " / " + result.max + " 分"});
     summary.createEl("p", {text: result.pending ? "整份满分 " + result.max + " 分 · 还有 " + result.pending + " 分待评" :
-      record.kind === "diagnostic" ? "本次证据记录（非掌握等级）" : result.level || (result.passed ? "本次练习达标" : "可以再练一轮")});
+      ["diagnostic", "comprehensive"].includes(record.kind) ? "本次作答证据（非掌握等级）" : result.level || (result.passed ? "本次练习达标" : "可以再练一轮")});
     if (result.pending || error) {
       const message = isGrading ? "本地 AI 正按评分细则评阅，稍后可以在学习记录里看结果。" :
         error ? error + "。已判分的题目已保存，剩余题目仍可核对。" :
           "在题目下方可按评分细则逐项给分。";
       const feedback = summary.createDiv({cls: "ks-muted", text: message, attr: {role: "status"}});
-      if (result.pending && plugin.state.settings.ai && !isGrading && record.kind !== "diagnostic") {
+      if (result.pending && plugin.state.settings.ai && !isGrading && !["diagnostic", "comprehensive"].includes(record.kind)) {
         action(feedback, "评阅剩余主观题", () => plugin.gradeAttempt(record.id), true);
       }
     }
@@ -757,7 +766,10 @@ class StudySession extends Modal {
         dimensions.createEl("li", {text: label + " " + entry.score + "/" + max + (entry.pending ? "（待评 " + entry.pending + "）" : "")});
       }
     }
-    if (!result.pending && result.weak.length) {
+    if (record.kind === "comprehensive") {
+      summary.createEl("p", {text:"综合评测只反馈本次表现。留空、选做未完成或挑战失败均不直接判定课内薄弱；请按小问评分并结合解题过程观察思路。", cls:"ks-muted"});
+    }
+    if (record.kind !== "comprehensive" && !result.pending && result.weak.length) {
       const items = contentEl.createDiv({cls: "ks-next"});
       items.createEl("h3", {text: "看看哪些知识点可以再练"});
       const actions = items.createDiv({cls: "ks-actions"});
@@ -1044,6 +1056,7 @@ class KnowledgeStudy extends Plugin {
     root.addClass("ks-view");
     if (key === "rat-training") { this.renderTraining(root); return; }
     if (key === "rat-diagnostic") { this.renderDiagnostic(root); return; }
+    if (key === "rat-comprehensive") { this.renderComprehensive(root, this.topics.rat); return; }
     const topics = key === "home" ? Object.values(this.topics) : [this.topics[key]].filter(Boolean);
     if (!topics.length) {
       root.createEl("p", {text: "这个学习入口没有关联题库。"});
@@ -1075,6 +1088,7 @@ class KnowledgeStudy extends Plugin {
     if (plan.kind === "result") action(actions, "查看待核对结果", () => this.openResult(plan.record), true);
     action(actions, "打开图文课", () => this.openLesson(topic));
     this.renderDiagnostic(container, topic, false);
+    if (topic.comprehensiveSets) this.renderComprehensive(container, topic, false);
     const more = container.createEl("details", {cls: "ks-more"});
     more.createEl("summary", {text: "分层训练（按需练习）"});
     this.renderTraining(more, topic, false);
@@ -1108,6 +1122,18 @@ class KnowledgeStudy extends Plugin {
     side.addEventListener("change",()=>{fillDims();remember();});
     dim.addEventListener("change",remember);
     action(row,"开始答题",()=>{remember();const spec=makeSession(topic,"diagnostic",{unit:unit.value,group:group.value,side:side.value,dim:dim.value});if(!spec.questions.length)throw new Error("该题位尚未接入，请选择其他维度");return this.openSession(spec);},true);
+    action(row,"查看评测记录",()=>new StudyHistory(this,topic).open());
+  }
+
+  renderComprehensive(parent, topic, wrap = true) {
+    if (!topic?.comprehensiveSets) return;
+    const area = parent.createDiv({cls: wrap ? "ks-card" : "ks-diagnostic"});
+    area.createEl("h3", {text:"综合评测"});
+    area.createEl("p", {text:"学完一个主题或整个章节后按需选择。题目有综合难度，不限时，可暂停，不要求做完；主观题按小问人工核对。", cls:"ks-muted"});
+    const row = area.createDiv({cls:"ks-actions"});
+    const group = row.createEl("select", {attr:{"aria-label":"综合评测范围"}});
+    for (const [id, set] of Object.entries(topic.comprehensiveSets)) group.createEl("option", {value:id, text:set.title});
+    action(row,"开始综合评测",()=>this.openSession(makeSession(topic,"comprehensive",{group:group.value})),true);
     action(row,"查看评测记录",()=>new StudyHistory(this,topic).open());
   }
 
