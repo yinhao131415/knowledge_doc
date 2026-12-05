@@ -16777,6 +16777,3186 @@
           ]
         }
       }
+    },
+    "alg": {
+      "title": "代数式",
+      "subject": "数学",
+      "lesson": "七年级/数学/代数式/代数式.md",
+      "lessonHeadings": "title",
+      "paper": "七年级/数学/代数式/代数式-专项测评.md",
+      "mode": "diagnostic",
+      "points": {
+        "M7-ALG-01": "用字母表示数与代数式",
+        "M7-ALG-02": "整式与结构识别",
+        "M7-ALG-03": "同类项与合并",
+        "M7-ALG-04": "整式加减与去括号",
+        "M7-ALG-05": "代数式求值与等价变形"
+      },
+      "practice": [
+        {
+          "id": "M7-ALG-01a-D2-A",
+          "point": "M7-ALG-01",
+          "prompt": "为什么十位a、个位b的两位数写成10a+b而不是ab？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "a表示a个十，b表示b个一；ab表示乘积。",
+          "criteria": [
+            {
+              "label": "a表示a个十，b表示b个一",
+              "max": 1
+            },
+            {
+              "label": "ab表示乘积。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "字母、数位与书写规范",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01a-D2-B",
+          "point": "M7-ALG-01",
+          "prompt": "为什么百位a、十位b、个位c的三位数不是abc？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "数位权分别100、10、1；正确为100a+10b+c，abc为乘积。",
+          "criteria": [
+            {
+              "label": "数位权分别100、10、1",
+              "max": 1
+            },
+            {
+              "label": "正确为100a+10b+c，abc为乘积。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "字母、数位与书写规范",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01a-D3-A",
+          "point": "M7-ALG-01",
+          "prompt": "写出x乘以−3、a除以5、n与2的和的4倍。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "−3x；a/5；4(n+2)。",
+          "criteria": [
+            {
+              "label": "−3x",
+              "max": 1
+            },
+            {
+              "label": "a/5",
+              "max": 1
+            },
+            {
+              "label": "4(n+2)。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "字母、数位与书写规范",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01a-D3-B",
+          "point": "M7-ALG-01",
+          "prompt": "写出y乘以−2、b除以7、m与3的差的5倍。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "−2y；b/7；5(m−3)。",
+          "criteria": [
+            {
+              "label": "−2y",
+              "max": 1
+            },
+            {
+              "label": "b/7",
+              "max": 1
+            },
+            {
+              "label": "5(m−3)。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "字母、数位与书写规范",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01a-D4-A",
+          "point": "M7-ALG-01",
+          "prompt": "判断a3、3×a、3a中哪些符合通常的代数式书写规范，解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "3a规范；a3数字应在前，3×a通常省略乘号。",
+          "criteria": [
+            {
+              "label": "3a规范",
+              "max": 1
+            },
+            {
+              "label": "a3数字应在前，3×a通常省略乘号。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "字母、数位与书写规范",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01a-D4-B",
+          "point": "M7-ALG-01",
+          "prompt": "判断x÷4、x/4、4x中哪些能规范表示x除以4。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "x/4；x÷4通常改分数，4x表示乘法。",
+          "criteria": [
+            {
+              "label": "x/4",
+              "max": 1
+            },
+            {
+              "label": "x÷4通常改分数，4x表示乘法。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "字母、数位与书写规范",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01a-D5-A",
+          "point": "M7-ALG-01",
+          "prompt": "个位为m，十位比个位大2，列出两位数并说明m的范围。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "11m+20；m为0至7的整数。",
+          "criteria": [
+            {
+              "label": "11m+20",
+              "max": 1
+            },
+            {
+              "label": "m为0至7的整数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "字母、数位与书写规范",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01a-D5-B",
+          "point": "M7-ALG-01",
+          "prompt": "十位为n，个位比十位小3，列出两位数并说明n的范围。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "11n−3；n为3至9的整数。",
+          "criteria": [
+            {
+              "label": "11n−3",
+              "max": 1
+            },
+            {
+              "label": "n为3至9的整数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "字母、数位与书写规范",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D2-A",
+          "point": "M7-ALG-01",
+          "prompt": "3a+5与3(a+5)分别表示怎样的费用？构造情境。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "例如3件单价a加一次5元；3件每件另收5元。",
+          "criteria": [
+            {
+              "label": "例如3件单价a加一次5元",
+              "max": 1
+            },
+            {
+              "label": "3件每件另收5元。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "代数式意义与实际取值",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D2-B",
+          "point": "M7-ALG-01",
+          "prompt": "解释4b+2与4(b+2)的费用差别。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "一次固定费用2元；每件另收2元共4次。",
+          "criteria": [
+            {
+              "label": "一次固定费用2元",
+              "max": 1
+            },
+            {
+              "label": "每件另收2元共4次。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "代数式意义与实际取值",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D3-A",
+          "point": "M7-ALG-01",
+          "prompt": "单价a元的书买3本另付5元运费，列总价式。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "3a+5。",
+          "criteria": [
+            {
+              "label": "3a+5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "代数式意义与实际取值",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D3-B",
+          "point": "M7-ALG-01",
+          "prompt": "单价b元的盒子买4个另付2元运费，列总价式。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "4b+2。",
+          "criteria": [
+            {
+              "label": "4b+2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "代数式意义与实际取值",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D4-A",
+          "point": "M7-ALG-01",
+          "prompt": "边长为x的正方形能否取x=0或−1？说明代数值与实际意义的区别。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不能；实际边长必须正，式子有数值不等于实际可行。",
+          "criteria": [
+            {
+              "label": "不能",
+              "max": 1
+            },
+            {
+              "label": "实际边长必须正，式子有数值不等于实际可行。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "代数式意义与实际取值",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D4-B",
+          "point": "M7-ALG-01",
+          "prompt": "长为a+2、宽为a的长方形，a=−1或0能否表示实际长方形？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "均不能；宽必须正，代数计算不保证几何可行。",
+          "criteria": [
+            {
+              "label": "均不能",
+              "max": 1
+            },
+            {
+              "label": "宽必须正，代数计算不保证几何可行。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "代数式意义与实际取值",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D5-A",
+          "point": "M7-ALG-01",
+          "prompt": "买3本单价a元的书另付5元，预算50元，允许零价，写出a的范围（可用文字）。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "3a+5不超过50；0≤a≤15。",
+          "criteria": [
+            {
+              "label": "3a+5不超过50",
+              "max": 1
+            },
+            {
+              "label": "0≤a≤15。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "代数式意义与实际取值",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D5-B",
+          "point": "M7-ALG-01",
+          "prompt": "买4盒单价b元的物品另付2元，预算42元，允许零价，写出b的范围。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "4b+2不超过42；0≤b≤10。",
+          "criteria": [
+            {
+              "label": "4b+2不超过42",
+              "max": 1
+            },
+            {
+              "label": "0≤b≤10。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "代数式意义与实际取值",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D7-A",
+          "point": "M7-ALG-01",
+          "prompt": "两种配送方案A=8+2n元、B=14+n元，n为正整数。求差值并判断何时同价及哪种便宜。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "A−B=n−6；n=6同价；1至5时A便宜，7及以上B便宜。",
+          "criteria": [
+            {
+              "label": "A−B=n−6",
+              "max": 1
+            },
+            {
+              "label": "n=6同价",
+              "max": 1
+            },
+            {
+              "label": "1至5时A便宜，7及以上B便宜。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "代数式意义与实际取值",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01b-D7-B",
+          "point": "M7-ALG-01",
+          "prompt": "两种方案P=6+3n、Q=16+n，n为正整数。求差值并判断何时同价及哪种便宜。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "P−Q=2n−10；n=5同价；1至4时P便宜，6及以上Q便宜。",
+          "criteria": [
+            {
+              "label": "P−Q=2n−10",
+              "max": 1
+            },
+            {
+              "label": "n=5同价",
+              "max": 1
+            },
+            {
+              "label": "1至4时P便宜，6及以上Q便宜。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "代数式意义与实际取值",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：代数式意义与实际取值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02a-D2-A",
+          "point": "M7-ALG-02",
+          "prompt": "为什么−3x²y的次数是3，系数是−3？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "字母指数2+1=3；数因数含负号−3。",
+          "criteria": [
+            {
+              "label": "字母指数2+1=3",
+              "max": 1
+            },
+            {
+              "label": "数因数含负号−3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "单项式、系数、次数",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：单项式、系数、次数；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02a-D2-B",
+          "point": "M7-ALG-02",
+          "prompt": "为什么−4ab³的次数是4，系数是−4？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "指数1+3=4；数因数−4。",
+          "criteria": [
+            {
+              "label": "指数1+3=4",
+              "max": 1
+            },
+            {
+              "label": "数因数−4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "单项式、系数、次数",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：单项式、系数、次数；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02a-D3-A",
+          "point": "M7-ALG-02",
+          "prompt": "写出−5a²b、x/3、7的系数和次数。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "−5、3；1/3、1；7、0。",
+          "criteria": [
+            {
+              "label": "−5、3",
+              "max": 1
+            },
+            {
+              "label": "1/3、1",
+              "max": 1
+            },
+            {
+              "label": "7、0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "单项式、系数、次数",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：单项式、系数、次数；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02a-D3-B",
+          "point": "M7-ALG-02",
+          "prompt": "写出−2xy³、y/5、−9的系数和次数。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "−2、4；1/5、1；−9、0。",
+          "criteria": [
+            {
+              "label": "−2、4",
+              "max": 1
+            },
+            {
+              "label": "1/5、1",
+              "max": 1
+            },
+            {
+              "label": "−9、0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "单项式、系数、次数",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：单项式、系数、次数；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02a-D4-A",
+          "point": "M7-ALG-02",
+          "prompt": "2πr的次数是否为2？−x的系数是否为1？说明。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "均否；π是常数，次数1；−x系数−1。",
+          "criteria": [
+            {
+              "label": "均否",
+              "max": 1
+            },
+            {
+              "label": "π是常数，次数1",
+              "max": 1
+            },
+            {
+              "label": "−x系数−1。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "单项式、系数、次数",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：单项式、系数、次数；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02a-D4-B",
+          "point": "M7-ALG-02",
+          "prompt": "−πa²的次数是否为3？y的系数是否为0？说明。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "均否；π是常数，次数2；y系数1。",
+          "criteria": [
+            {
+              "label": "均否",
+              "max": 1
+            },
+            {
+              "label": "π是常数，次数2",
+              "max": 1
+            },
+            {
+              "label": "y系数1。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "单项式、系数、次数",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：单项式、系数、次数；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02a-D5-A",
+          "point": "M7-ALG-02",
+          "prompt": "写一个系数为−2、次数为4且含x、y两个字母的单项式，给出两种不同答案。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "例如−2x³y、−2x²y²。",
+          "criteria": [
+            {
+              "label": "例如−2x³y、−2x²y²。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "单项式、系数、次数",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：单项式、系数、次数；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02a-D5-B",
+          "point": "M7-ALG-02",
+          "prompt": "写两个系数为3/5、次数为5且含a、b的不同单项式。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "例如(3/5)a⁴b、(3/5)a²b³。",
+          "criteria": [
+            {
+              "label": "例如(3/5)a⁴b、(3/5)a²b³。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "单项式、系数、次数",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：单项式、系数、次数；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D2-A",
+          "point": "M7-ALG-02",
+          "prompt": "为什么−2x²+3x−1的次数是2而不是3？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "次数取最高次项的次数；不是各项次数相加。",
+          "criteria": [
+            {
+              "label": "次数取最高次项的次数",
+              "max": 1
+            },
+            {
+              "label": "不是各项次数相加。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D2-B",
+          "point": "M7-ALG-02",
+          "prompt": "为什么x³+2xy−4的次数是3而不是5？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "最高次项x³为3次；不把各项次数相加。",
+          "criteria": [
+            {
+              "label": "最高次项x³为3次",
+              "max": 1
+            },
+            {
+              "label": "不把各项次数相加。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D3-A",
+          "point": "M7-ALG-02",
+          "prompt": "写出2x²−xy+5的各项、次数、常数项。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "2x²、−xy、5；2；5。",
+          "criteria": [
+            {
+              "label": "2x²、−xy、5",
+              "max": 1
+            },
+            {
+              "label": "2",
+              "max": 1
+            },
+            {
+              "label": "5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D3-B",
+          "point": "M7-ALG-02",
+          "prompt": "写出3a³−2ab−6的各项、次数、常数项。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "3a³、−2ab、−6；3；−6。",
+          "criteria": [
+            {
+              "label": "3a³、−2ab、−6",
+              "max": 1
+            },
+            {
+              "label": "3",
+              "max": 1
+            },
+            {
+              "label": "−6。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D4-A",
+          "point": "M7-ALG-02",
+          "prompt": "x²y²+x³的次数是3吗？解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不是；x²y²为4次，最高4次。",
+          "criteria": [
+            {
+              "label": "不是",
+              "max": 1
+            },
+            {
+              "label": "x²y²为4次，最高4次。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D4-B",
+          "point": "M7-ALG-02",
+          "prompt": "a⁵+a²b⁴的次数是5吗？解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不是；a²b⁴为6次，最高6次。",
+          "criteria": [
+            {
+              "label": "不是",
+              "max": 1
+            },
+            {
+              "label": "a²b⁴为6次，最高6次。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D5-A",
+          "point": "M7-ALG-02",
+          "prompt": "构造一个三次三项式，常数项−2，且其中两项含x。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "例如x³+2x−2；符合三次、三项、常数条件。",
+          "criteria": [
+            {
+              "label": "例如x³+2x−2",
+              "max": 1
+            },
+            {
+              "label": "符合三次、三项、常数条件。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D5-B",
+          "point": "M7-ALG-02",
+          "prompt": "构造一个四次三项式，常数项5，且其中两项含y。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "例如y⁴−3y²+5；满足条件。",
+          "criteria": [
+            {
+              "label": "例如y⁴−3y²+5",
+              "max": 1
+            },
+            {
+              "label": "满足条件。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D7-A",
+          "point": "M7-ALG-02",
+          "prompt": "构造两个不同的二次三项式，常数项均为−1，并说明两式相减后为何可能降次。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "例如x²+2x−1与x²−3x−1；最高次项抵消，差为5x。",
+          "criteria": [
+            {
+              "label": "例如x²+2x−1与x²−3x−1",
+              "max": 1
+            },
+            {
+              "label": "最高次项抵消，差为5x。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02b-D7-B",
+          "point": "M7-ALG-02",
+          "prompt": "构造两个不同的三次三项式，常数项均为2，相减后为一次式，说明原因。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "例如x³+3x+2与x³−x+2；三次项和常数抵消，差4x。",
+          "criteria": [
+            {
+              "label": "例如x³+3x+2与x³−x+2",
+              "max": 1
+            },
+            {
+              "label": "三次项和常数抵消，差4x。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "多项式、项、次数、常数项",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：多项式、项、次数、常数项；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02c-D2-A",
+          "point": "M7-ALG-02",
+          "prompt": "为什么x/3是整式而3/x不是？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "x/3=(1/3)x，字母指数为非负整数；3/x含字母分母。",
+          "criteria": [
+            {
+              "label": "x/3=(1/3)x，字母指数为非负整数",
+              "max": 1
+            },
+            {
+              "label": "3/x含字母分母。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02c",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "整式与非整式",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整式与非整式；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02c-D2-B",
+          "point": "M7-ALG-02",
+          "prompt": "解释y/5与2/y在整式分类上的区别。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "y/5=(1/5)y是整式；2/y字母在分母，不是。",
+          "criteria": [
+            {
+              "label": "y/5=(1/5)y是整式",
+              "max": 1
+            },
+            {
+              "label": "2/y字母在分母，不是。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02c",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "整式与非整式",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整式与非整式；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02c-D3-A",
+          "point": "M7-ALG-02",
+          "prompt": "分类：7、x/3、3/x、x²+1。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "整式7、x/3、x²+1；非整式3/x。",
+          "criteria": [
+            {
+              "label": "整式7、x/3、x²+1",
+              "max": 1
+            },
+            {
+              "label": "非整式3/x。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02c",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "整式与非整式",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整式与非整式；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02c-D3-B",
+          "point": "M7-ALG-02",
+          "prompt": "分类：9、y/5、2/y、y²−1。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "整式9、y/5、y²−1；非整式2/y。",
+          "criteria": [
+            {
+              "label": "整式9、y/5、y²−1",
+              "max": 1
+            },
+            {
+              "label": "非整式2/y。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02c",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "整式与非整式",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整式与非整式；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02c-D4-A",
+          "point": "M7-ALG-02",
+          "prompt": "含分数形式的式子一定不是整式吗？举反例。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "否；如x/2=(1/2)x。",
+          "criteria": [
+            {
+              "label": "否",
+              "max": 1
+            },
+            {
+              "label": "如x/2=(1/2)x。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02c",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "整式与非整式",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整式与非整式；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02c-D4-B",
+          "point": "M7-ALG-02",
+          "prompt": "含根号的式子一定不是整式吗？举反例（根号内为常数）。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "否；如√2·x，√2是实数系数。",
+          "criteria": [
+            {
+              "label": "否",
+              "max": 1
+            },
+            {
+              "label": "如√2·x，√2是实数系数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02c",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "整式与非整式",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整式与非整式；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02c-D5-A",
+          "point": "M7-ALG-02",
+          "prompt": "从−a、2/a、(a+1)/3、a²−1中筛出整式，并指出单项式。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "整式−a、(a+1)/3、a²−1；其中−a是单项式。",
+          "criteria": [
+            {
+              "label": "整式−a、(a+1)/3、a²−1",
+              "max": 1
+            },
+            {
+              "label": "其中−a是单项式。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02c",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "整式与非整式",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：整式与非整式；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-02c-D5-B",
+          "point": "M7-ALG-02",
+          "prompt": "从−b、5/b、(b−2)/4、b³+1中筛出整式并指出单项式。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "整式−b、(b−2)/4、b³+1；−b是单项式。",
+          "criteria": [
+            {
+              "label": "整式−b、(b−2)/4、b³+1",
+              "max": 1
+            },
+            {
+              "label": "−b是单项式。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02c",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "整式与非整式",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：整式与非整式；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03a-D2-A",
+          "point": "M7-ALG-03",
+          "prompt": "为什么3xy和−2yx是同类项，而3x²y不是？",
+          "type": "rubric",
+          "max": 3,
+          "sample": "xy=yx；前两项对应字母指数相同；第三项x指数不同。",
+          "criteria": [
+            {
+              "label": "xy=yx",
+              "max": 1
+            },
+            {
+              "label": "前两项对应字母指数相同",
+              "max": 1
+            },
+            {
+              "label": "第三项x指数不同。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "同类项判定",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：同类项判定；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03a-D2-B",
+          "point": "M7-ALG-03",
+          "prompt": "为什么4ab和−7ba同类，而2ab²不同类？",
+          "type": "rubric",
+          "max": 3,
+          "sample": "ab=ba；前两项字母指数相同；第三项b指数不同。",
+          "criteria": [
+            {
+              "label": "ab=ba",
+              "max": 1
+            },
+            {
+              "label": "前两项字母指数相同",
+              "max": 1
+            },
+            {
+              "label": "第三项b指数不同。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "同类项判定",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：同类项判定；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03a-D3-A",
+          "point": "M7-ALG-03",
+          "prompt": "从2x²y、−3yx²、4xy²、7中找同类项。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "2x²y与−3yx²。",
+          "criteria": [
+            {
+              "label": "2x²y与−3yx²。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "同类项判定",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：同类项判定；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03a-D3-B",
+          "point": "M7-ALG-03",
+          "prompt": "从3a²b、−4ba²、5ab²、9中找同类项。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "3a²b与−4ba²。",
+          "criteria": [
+            {
+              "label": "3a²b与−4ba²。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "同类项判定",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：同类项判定；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03a-D4-A",
+          "point": "M7-ALG-03",
+          "prompt": "次数相同的单项式一定同类吗？举例。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "否，例如x²和xy同为二次却不同类。",
+          "criteria": [
+            {
+              "label": "否，例如x²和xy同为二次却不同类。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "同类项判定",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：同类项判定；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03a-D4-B",
+          "point": "M7-ALG-03",
+          "prompt": "系数相同的单项式一定同类吗？举例。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "否，例如3x和3y。",
+          "criteria": [
+            {
+              "label": "否，例如3x和3y。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "同类项判定",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：同类项判定；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03a-D5-A",
+          "point": "M7-ALG-03",
+          "prompt": "若3x^my²与−5x³y^n同类，写出m、n。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "m=3；n=2。",
+          "criteria": [
+            {
+              "label": "m=3",
+              "max": 1
+            },
+            {
+              "label": "n=2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "同类项判定",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：同类项判定；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03a-D5-B",
+          "point": "M7-ALG-03",
+          "prompt": "若−2a^pb³与4a²b^q同类，写出p、q。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "p=2；q=3。",
+          "criteria": [
+            {
+              "label": "p=2",
+              "max": 1
+            },
+            {
+              "label": "q=3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "同类项判定",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：同类项判定；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D2-A",
+          "point": "M7-ALG-03",
+          "prompt": "用分配律解释2x²+5x²为何等于7x²。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "(2+5)x²=7x²；只合并数因数。",
+          "criteria": [
+            {
+              "label": "(2+5)x²=7x²",
+              "max": 1
+            },
+            {
+              "label": "只合并数因数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "合并同类项与抵消",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D2-B",
+          "point": "M7-ALG-03",
+          "prompt": "用分配律解释−3ab+8ab为何等于5ab。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "(−3+8)ab=5ab；字母部分不变。",
+          "criteria": [
+            {
+              "label": "(−3+8)ab=5ab",
+              "max": 1
+            },
+            {
+              "label": "字母部分不变。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "合并同类项与抵消",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D3-A",
+          "point": "M7-ALG-03",
+          "prompt": "化简3xy−2yx+4x²−4x²。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "xy。",
+          "criteria": [
+            {
+              "label": "xy。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "合并同类项与抵消",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D3-B",
+          "point": "M7-ALG-03",
+          "prompt": "化简4ab−7ba+5a²−5a²。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "−3ab。",
+          "criteria": [
+            {
+              "label": "−3ab。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "合并同类项与抵消",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D4-A",
+          "point": "M7-ALG-03",
+          "prompt": "纠正3x²+2x²=5x⁴，并解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "应为5x²；指数不变。",
+          "criteria": [
+            {
+              "label": "应为5x²",
+              "max": 1
+            },
+            {
+              "label": "指数不变。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "合并同类项与抵消",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D4-B",
+          "point": "M7-ALG-03",
+          "prompt": "纠正2ab+3ab=5a²b²，并解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "应为5ab；字母指数不变。",
+          "criteria": [
+            {
+              "label": "应为5ab",
+              "max": 1
+            },
+            {
+              "label": "字母指数不变。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "合并同类项与抵消",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D5-A",
+          "point": "M7-ALG-03",
+          "prompt": "化简5m²n−3mn²+2nm²−4+mn²+6。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "7m²n−2mn²+2。",
+          "criteria": [
+            {
+              "label": "7m²n−2mn²+2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "合并同类项与抵消",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D5-B",
+          "point": "M7-ALG-03",
+          "prompt": "化简4a²b−2ab²+3ba²+5−3ab²−8。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "7a²b−5ab²−3。",
+          "criteria": [
+            {
+              "label": "7a²b−5ab²−3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "合并同类项与抵消",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D6-A",
+          "point": "M7-ALG-03",
+          "prompt": "3x²+kx²+2化简后不含x，求k并解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "k=−3；同类项系数和为0。",
+          "criteria": [
+            {
+              "label": "k=−3",
+              "max": 1
+            },
+            {
+              "label": "同类项系数和为0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "合并同类项与抵消",
+          "level": "L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D6-B",
+          "point": "M7-ALG-03",
+          "prompt": "5a²+ma²−7化简后不含a，求m并解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "m=−5；系数和为0。",
+          "criteria": [
+            {
+              "label": "m=−5",
+              "max": 1
+            },
+            {
+              "label": "系数和为0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "合并同类项与抵消",
+          "level": "L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D7-A",
+          "point": "M7-ALG-03",
+          "prompt": "一组同类项2x²、−5x²、kx²合并后为0，再加3x与−x，求k和最终结果。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "k=3；最终2x。",
+          "criteria": [
+            {
+              "label": "k=3",
+              "max": 1
+            },
+            {
+              "label": "最终2x。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "合并同类项与抵消",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D7-B",
+          "point": "M7-ALG-03",
+          "prompt": "一组同类项4a²、−7a²、ma²合并后为0，再加5a与−2a，求m和最终结果。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "m=3；最终3a。",
+          "criteria": [
+            {
+              "label": "m=3",
+              "max": 1
+            },
+            {
+              "label": "最终3a。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "合并同类项与抵消",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04a-D2-A",
+          "point": "M7-ALG-04",
+          "prompt": "用分配律解释−(a−b)为什么等于−a+b。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−1乘每项；−1乘−b为+b。",
+          "criteria": [
+            {
+              "label": "−1乘每项",
+              "max": 1
+            },
+            {
+              "label": "−1乘−b为+b。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "括号前正负号",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：括号前正负号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04a-D2-B",
+          "point": "M7-ALG-04",
+          "prompt": "用分配律解释−(x+y−2)的结果。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−1乘每项；−x−y+2。",
+          "criteria": [
+            {
+              "label": "−1乘每项",
+              "max": 1
+            },
+            {
+              "label": "−x−y+2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "括号前正负号",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：括号前正负号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04a-D3-A",
+          "point": "M7-ALG-04",
+          "prompt": "化简5x−(2x−3)+1。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "3x+4。",
+          "criteria": [
+            {
+              "label": "3x+4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "括号前正负号",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：括号前正负号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04a-D3-B",
+          "point": "M7-ALG-04",
+          "prompt": "化简7y−(3y−2)+4。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "4y+6。",
+          "criteria": [
+            {
+              "label": "4y+6。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "括号前正负号",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：括号前正负号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04a-D4-A",
+          "point": "M7-ALG-04",
+          "prompt": "纠正−(2x−3)=−2x−3，说明错误。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−2x+3；每项都变号。",
+          "criteria": [
+            {
+              "label": "−2x+3",
+              "max": 1
+            },
+            {
+              "label": "每项都变号。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "括号前正负号",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：括号前正负号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04a-D4-B",
+          "point": "M7-ALG-04",
+          "prompt": "纠正−(a−4+2b)=−a−4+2b。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−a+4−2b；全部变号。",
+          "criteria": [
+            {
+              "label": "−a+4−2b",
+              "max": 1
+            },
+            {
+              "label": "全部变号。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "括号前正负号",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：括号前正负号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04a-D5-A",
+          "point": "M7-ALG-04",
+          "prompt": "化简A−B，A=3x²−x+2，B=x²+2x−5。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "2x²−3x+7。",
+          "criteria": [
+            {
+              "label": "2x²−3x+7。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "括号前正负号",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：括号前正负号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04a-D5-B",
+          "point": "M7-ALG-04",
+          "prompt": "化简P−Q，P=4y²+2y−3，Q=2y²−y+6。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "2y²+3y−9。",
+          "criteria": [
+            {
+              "label": "2y²+3y−9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "括号前正负号",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：括号前正负号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D2-A",
+          "point": "M7-ALG-04",
+          "prompt": "为什么−2(x−3)=−2x+6？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−2分别乘x和−3；负负得正。",
+          "criteria": [
+            {
+              "label": "−2分别乘x和−3",
+              "max": 1
+            },
+            {
+              "label": "负负得正。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "分配律与多层括号",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D2-B",
+          "point": "M7-ALG-04",
+          "prompt": "解释−3(y−2)=−3y+6。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−3乘y和−2；负负得正。",
+          "criteria": [
+            {
+              "label": "−3乘y和−2",
+              "max": 1
+            },
+            {
+              "label": "负负得正。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "分配律与多层括号",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D3-A",
+          "point": "M7-ALG-04",
+          "prompt": "化简3(2x−1)−2(x+4)。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "4x−11。",
+          "criteria": [
+            {
+              "label": "4x−11。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "分配律与多层括号",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D3-B",
+          "point": "M7-ALG-04",
+          "prompt": "化简2(3y−4)−3(y+1)。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "3y−11。",
+          "criteria": [
+            {
+              "label": "3y−11。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "分配律与多层括号",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D4-A",
+          "point": "M7-ALG-04",
+          "prompt": "纠正2(x−3)=2x−3，并说明。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "2x−6；常数项也乘2。",
+          "criteria": [
+            {
+              "label": "2x−6",
+              "max": 1
+            },
+            {
+              "label": "常数项也乘2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "分配律与多层括号",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D4-B",
+          "point": "M7-ALG-04",
+          "prompt": "纠正−3(a+2)=−3a+2，并说明。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−3a−6；每项乘−3。",
+          "criteria": [
+            {
+              "label": "−3a−6",
+              "max": 1
+            },
+            {
+              "label": "每项乘−3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "分配律与多层括号",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D5-A",
+          "point": "M7-ALG-04",
+          "prompt": "化简2[3x−(x−4)]−(2x+1)，说明外层负号。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "2x+7；减去括号内各项。",
+          "criteria": [
+            {
+              "label": "2x+7",
+              "max": 1
+            },
+            {
+              "label": "减去括号内各项。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "分配律与多层括号",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D5-B",
+          "point": "M7-ALG-04",
+          "prompt": "化简3[2y−(y−2)]−(y+4)，说明外层负号。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "2y+2；减去括号内各项。",
+          "criteria": [
+            {
+              "label": "2y+2",
+              "max": 1
+            },
+            {
+              "label": "减去括号内各项。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "分配律与多层括号",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D6-A",
+          "point": "M7-ALG-04",
+          "prompt": "若A+B=5x−2，B=2x+3，求A及A−B。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "A=3x−5；A−B=x−8。",
+          "criteria": [
+            {
+              "label": "A=3x−5",
+              "max": 1
+            },
+            {
+              "label": "A−B=x−8。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "分配律与多层括号",
+          "level": "L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D6-B",
+          "point": "M7-ALG-04",
+          "prompt": "若P+Q=7y+1，Q=3y−2，求P及P−Q。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "P=4y+3；P−Q=y+5。",
+          "criteria": [
+            {
+              "label": "P=4y+3",
+              "max": 1
+            },
+            {
+              "label": "P−Q=y+5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "分配律与多层括号",
+          "level": "L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D7-A",
+          "point": "M7-ALG-04",
+          "prompt": "把A−B误算成A+B得4x+3，B=x−2，求正确结果并说明两结果的关系。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "A=3x+5；正确2x+7；错误减正确=2B。",
+          "criteria": [
+            {
+              "label": "A=3x+5",
+              "max": 1
+            },
+            {
+              "label": "正确2x+7",
+              "max": 1
+            },
+            {
+              "label": "错误减正确=2B。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "分配律与多层括号",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-04b-D7-B",
+          "point": "M7-ALG-04",
+          "prompt": "把P−Q误算成P+Q得6y−1，Q=2y+3，求正确结果及两结果关系。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "P=4y−4；正确2y−7；错误减正确=2Q。",
+          "criteria": [
+            {
+              "label": "P=4y−4",
+              "max": 1
+            },
+            {
+              "label": "正确2y−7",
+              "max": 1
+            },
+            {
+              "label": "错误减正确=2Q。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "分配律与多层括号",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：分配律与多层括号；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05a-D2-A",
+          "point": "M7-ALG-05",
+          "prompt": "x=−2时，为什么x²和−x²的值不同？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "x²=(−2)²=4；−x²=−4，外部负号不参与平方。",
+          "criteria": [
+            {
+              "label": "x²=(−2)²=4",
+              "max": 1
+            },
+            {
+              "label": "−x²=−4，外部负号不参与平方。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "负数代入与化简求值",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：负数代入与化简求值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05a-D2-B",
+          "point": "M7-ALG-05",
+          "prompt": "y=−3时，为什么2y²与(2y)²不同？",
+          "type": "rubric",
+          "max": 3,
+          "sample": "2y²=18；(2y)²=36；平方作用范围不同。",
+          "criteria": [
+            {
+              "label": "2y²=18",
+              "max": 1
+            },
+            {
+              "label": "(2y)²=36",
+              "max": 1
+            },
+            {
+              "label": "平方作用范围不同。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "负数代入与化简求值",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：负数代入与化简求值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05a-D3-A",
+          "point": "M7-ALG-05",
+          "prompt": "当a=−2时求3a²−2a+1。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "17。",
+          "criteria": [
+            {
+              "label": "17。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "负数代入与化简求值",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：负数代入与化简求值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05a-D3-B",
+          "point": "M7-ALG-05",
+          "prompt": "当b=−3时求2b²+b−1。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "14。",
+          "criteria": [
+            {
+              "label": "14。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "负数代入与化简求值",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：负数代入与化简求值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05a-D4-A",
+          "point": "M7-ALG-05",
+          "prompt": "纠正x=−2时x²=−2²=−4。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "应代入(−2)²=4；负数整体平方。",
+          "criteria": [
+            {
+              "label": "应代入(−2)²=4",
+              "max": 1
+            },
+            {
+              "label": "负数整体平方。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "负数代入与化简求值",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：负数代入与化简求值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05a-D4-B",
+          "point": "M7-ALG-05",
+          "prompt": "纠正y=−3时−y²=(−(−3))²=9。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−y²=−(−3)²=−9；负号在平方外。",
+          "criteria": [
+            {
+              "label": "−y²=−(−3)²=−9",
+              "max": 1
+            },
+            {
+              "label": "负号在平方外。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "负数代入与化简求值",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：负数代入与化简求值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05a-D5-A",
+          "point": "M7-ALG-05",
+          "prompt": "化简3x²−2x−(x²+4x)，再代入x=−2。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "2x²−6x；20。",
+          "criteria": [
+            {
+              "label": "2x²−6x",
+              "max": 1
+            },
+            {
+              "label": "20。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "负数代入与化简求值",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：负数代入与化简求值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05a-D5-B",
+          "point": "M7-ALG-05",
+          "prompt": "化简4y²+y−(2y²−3y)，再代入y=−3。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "2y²+4y；6。",
+          "criteria": [
+            {
+              "label": "2y²+4y",
+              "max": 1
+            },
+            {
+              "label": "6。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "负数代入与化简求值",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：负数代入与化简求值；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D2-A",
+          "point": "M7-ALG-05",
+          "prompt": "已知a+b=5，为什么3a+3b可直接求出而不必分别求a、b？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "分配律3(a+b)=15；只需整体值。",
+          "criteria": [
+            {
+              "label": "分配律3(a+b)=15",
+              "max": 1
+            },
+            {
+              "label": "只需整体值。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "整体代入、恒等与检验",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D2-B",
+          "point": "M7-ALG-05",
+          "prompt": "已知m−n=4，为什么2m−2n可直接求出？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "2(m−n)=8；不需分别求值。",
+          "criteria": [
+            {
+              "label": "2(m−n)=8",
+              "max": 1
+            },
+            {
+              "label": "不需分别求值。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "整体代入、恒等与检验",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D3-A",
+          "point": "M7-ALG-05",
+          "prompt": "已知2a−b=7，求6a−3b+2。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "23。",
+          "criteria": [
+            {
+              "label": "23。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "整体代入、恒等与检验",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D3-B",
+          "point": "M7-ALG-05",
+          "prompt": "已知3m+n=−2，求6m+2n−5。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "−9。",
+          "criteria": [
+            {
+              "label": "−9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "整体代入、恒等与检验",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D4-A",
+          "point": "M7-ALG-05",
+          "prompt": "x与x²在x=1时相等，能否断言恒等？给出反例。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不能；x=2时2与4不同。",
+          "criteria": [
+            {
+              "label": "不能",
+              "max": 1
+            },
+            {
+              "label": "x=2时2与4不同。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "整体代入、恒等与检验",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D4-B",
+          "point": "M7-ALG-05",
+          "prompt": "2x与x+2在x=2时相等，能否断言恒等？给出反例。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不能；x=0时0与2不同。",
+          "criteria": [
+            {
+              "label": "不能",
+              "max": 1
+            },
+            {
+              "label": "x=0时0与2不同。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "整体代入、恒等与检验",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D5-A",
+          "point": "M7-ALG-05",
+          "prompt": "化简3(x²−2x)−(3x²−6x+5)，判断是否与x无关。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−5；所有含x项抵消。",
+          "criteria": [
+            {
+              "label": "−5",
+              "max": 1
+            },
+            {
+              "label": "所有含x项抵消。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "整体代入、恒等与检验",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D5-B",
+          "point": "M7-ALG-05",
+          "prompt": "化简2(y²+3y)−(2y²+6y−7)，判断是否与y无关。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "7；所有含y项抵消。",
+          "criteria": [
+            {
+              "label": "7",
+              "max": 1
+            },
+            {
+              "label": "所有含y项抵消。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "整体代入、恒等与检验",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D6-A",
+          "point": "M7-ALG-05",
+          "prompt": "已知a−b=2，b−c=−3，求(a−c)²−3(a−c)+1。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "a−c=−1；结果5。",
+          "criteria": [
+            {
+              "label": "a−c=−1",
+              "max": 1
+            },
+            {
+              "label": "结果5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "整体代入、恒等与检验",
+          "level": "L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D6-B",
+          "point": "M7-ALG-05",
+          "prompt": "已知p−q=−2，q−r=5，求(p−r)²−2(p−r)+1。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "p−r=3；结果4。",
+          "criteria": [
+            {
+              "label": "p−r=3",
+              "max": 1
+            },
+            {
+              "label": "结果4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "整体代入、恒等与检验",
+          "level": "L4",
+          "difficulty": "灵活",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D7-A",
+          "point": "M7-ALG-05",
+          "prompt": "每行7个数的连续整数表，用十字框取中心及上下左右共5数，中心x。求和，并判断和为2030时能否成框。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "和5x；x=406为7的倍数，在最后一列，不能成框。",
+          "criteria": [
+            {
+              "label": "和5x",
+              "max": 1
+            },
+            {
+              "label": "x=406为7的倍数，在最后一列，不能成框。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "整体代入、恒等与检验",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-05b-D7-B",
+          "point": "M7-ALG-05",
+          "prompt": "每行6个数的连续正整数表取同样十字框，求和，并判断和为180时能否成框。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "和5x；x=36在最后一列，不能成框。",
+          "criteria": [
+            {
+              "label": "和5x",
+              "max": 1
+            },
+            {
+              "label": "x=36在最后一列，不能成框。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "整体代入、恒等与检验",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "manualOnly": true,
+          "explanation": "错因追问：整体代入、恒等与检验；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-01-C01",
+          "point": "M7-ALG-01",
+          "title": "数位与规律",
+          "prompt": "十位a、个位b的两位数（a为1至9，b为1至9）。①表示原数与交换数位后的数；②化简原数减交换数；③若差为27，列出所有可能的原数。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①10a+b与10b+a；②9(a−b)；③a−b=3，原数41、52、63、74、85、96。",
+          "criteria": [
+            {
+              "label": "①10a+b与10b+a",
+              "max": 1
+            },
+            {
+              "label": "②9(a−b)",
+              "max": 1
+            },
+            {
+              "label": "③a−b=3，原数41、52、63、74、85、96。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "01a",
+            "01b"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "抽象思维",
+            "分类讨论"
+          ],
+          "explanation": "按小问核对，接受不同正确方法。"
+        },
+        {
+          "id": "M7-ALG-02-C01",
+          "point": "M7-ALG-02",
+          "title": "构造与结构",
+          "prompt": "构造一个含x、y的四次三项式，常数项−3，最高次项系数−2；①写出一个例子；②逐项说明次数；③将最高次项的系数改为0，说明剩余式子的次数如何确定。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①如−2x³y+xy−3；②4、2、0；③最高次项消失，剩余xy−3为二次式，具体次数取剩余项最高次数。",
+          "criteria": [
+            {
+              "label": "①如−2x³y+xy−3",
+              "max": 1
+            },
+            {
+              "label": "②4、2、0",
+              "max": 1
+            },
+            {
+              "label": "③最高次项消失，剩余xy−3为二次式，具体次数取剩余项最高次数。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "02a",
+            "02b",
+            "02c"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "分类讨论",
+            "结构分析"
+          ],
+          "explanation": "按小问核对，接受不同正确方法。"
+        },
+        {
+          "id": "M7-ALG-03-C01",
+          "point": "M7-ALG-03",
+          "title": "同类项条件与参数",
+          "prompt": "已知3x^my²和−5x³y^n是同类项。①求m、n；②合并两项；③再加上kx³y²，若最终结果为0，求k并解释。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①m=3,n=2；②−2x³y²；③k=2，合并后系数为0。",
+          "criteria": [
+            {
+              "label": "①m=3,n=2",
+              "max": 1
+            },
+            {
+              "label": "②−2x³y²",
+              "max": 1
+            },
+            {
+              "label": "③k=2，合并后系数为0。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "03a",
+            "03b"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "逆向思维",
+            "逻辑推理"
+          ],
+          "explanation": "按小问核对，接受不同正确方法。"
+        },
+        {
+          "id": "M7-ALG-04-C01",
+          "point": "M7-ALG-04",
+          "title": "逆向还原",
+          "prompt": "已知B=2x²−3x+1。误将A−2B算为A+2B，得到5x²−2x+3。①求A；②求正确的A−2B；③说明错误结果与正确结果相差什么。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①x²+4x+1；②−3x²+10x−1；③错误结果减正确结果为4B。",
+          "criteria": [
+            {
+              "label": "①x²+4x+1",
+              "max": 1
+            },
+            {
+              "label": "②−3x²+10x−1",
+              "max": 1
+            },
+            {
+              "label": "③错误结果减正确结果为4B。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "04a",
+            "04b",
+            "03b"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "逆向思维",
+            "整体与分解"
+          ],
+          "explanation": "按小问核对，接受不同正确方法。"
+        },
+        {
+          "id": "M7-ALG-05-C01",
+          "point": "M7-ALG-05",
+          "title": "共享边与一般规律",
+          "prompt": "一排n个单位正方形相邻共边。①推导小棒数；②若改为2行n列网格，推导小棒数；③说明为什么不能直接把一行结果乘2；④当n=5时计算两种用量。",
+          "type": "rubric",
+          "max": 4,
+          "sample": "①3n+1；②横边3n、竖边2(n+1)，共5n+2；③两行之间共享n条边，须扣除重复；④16、27。",
+          "criteria": [
+            {
+              "label": "①3n+1",
+              "max": 1
+            },
+            {
+              "label": "②横边3n、竖边2(n+1)，共5n+2",
+              "max": 1
+            },
+            {
+              "label": "③两行之间共享n条边，须扣除重复",
+              "max": 1
+            },
+            {
+              "label": "④16、27。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "01a",
+            "03b",
+            "04b",
+            "05b"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "数形结合",
+            "归纳思维"
+          ],
+          "explanation": "按小问核对，接受不同正确方法。"
+        }
+      ],
+      "diagnosticUnits": {
+        "01a": "字母、数位与书写规范",
+        "01b": "代数式意义与实际取值",
+        "02a": "单项式、系数、次数",
+        "02b": "多项式、项、次数、常数项",
+        "02c": "整式与非整式",
+        "03a": "同类项判定",
+        "03b": "合并同类项与抵消",
+        "04a": "括号前正负号",
+        "04b": "分配律与多层括号",
+        "05a": "负数代入与化简求值",
+        "05b": "整体代入、恒等与检验"
+      },
+      "quickHeight": {
+        "M7-ALG-01": "M7-ALG-01b-D5",
+        "M7-ALG-02": "M7-ALG-02c-D5",
+        "M7-ALG-03": "M7-ALG-03b-D5",
+        "M7-ALG-04": "M7-ALG-04b-D5",
+        "M7-ALG-05": "M7-ALG-05b-D5"
+      },
+      "quickChallenge": {
+        "M7-ALG-01": "M7-ALG-01b-D7",
+        "M7-ALG-02": "M7-ALG-02b-D7",
+        "M7-ALG-03": "M7-ALG-03b-D7",
+        "M7-ALG-04": "M7-ALG-04b-D7",
+        "M7-ALG-05": "M7-ALG-05b-D7"
+      },
+      "thinking": {
+        "01a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "01b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "01b-D7": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "02a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "02b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "02b-D7": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "02c-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "03a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "03b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "03b-D6": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "03b-D7": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "04a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "04b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "04b-D6": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "04b-D7": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "05a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "05b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "05b-D6": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "05b-D7": {
+          "type": "数形结合",
+          "stage": "L3",
+          "title": "独立使用线段图",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l3-独立应用独立使用线段图"
+        }
+      },
+      "comprehensiveSets": {
+        "M7-ALG-01": {
+          "title": "用字母表示数与代数式 · 综合评测",
+          "ids": [
+            "M7-ALG-01-C01",
+            "M7-ALG-01b-D5-A",
+            "M7-ALG-01b-D7-A"
+          ]
+        },
+        "M7-ALG-02": {
+          "title": "整式与结构识别 · 综合评测",
+          "ids": [
+            "M7-ALG-02-C01",
+            "M7-ALG-02c-D5-A",
+            "M7-ALG-02b-D7-A"
+          ]
+        },
+        "M7-ALG-03": {
+          "title": "同类项与合并 · 综合评测",
+          "ids": [
+            "M7-ALG-03-C01",
+            "M7-ALG-03b-D5-A",
+            "M7-ALG-03b-D7-A"
+          ]
+        },
+        "M7-ALG-04": {
+          "title": "整式加减与去括号 · 综合评测",
+          "ids": [
+            "M7-ALG-04-C01",
+            "M7-ALG-04b-D5-A",
+            "M7-ALG-04b-D7-A"
+          ]
+        },
+        "M7-ALG-05": {
+          "title": "代数式求值与等价变形 · 综合评测",
+          "ids": [
+            "M7-ALG-05-C01",
+            "M7-ALG-05b-D5-A",
+            "M7-ALG-05b-D7-A"
+          ]
+        },
+        "chapter": {
+          "title": "代数式 · 章节综合评测",
+          "ids": [
+            "M7-ALG-01-C01",
+            "M7-ALG-02-C01",
+            "M7-ALG-03-C01",
+            "M7-ALG-04-C01",
+            "M7-ALG-05-C01"
+          ]
+        }
+      }
     }
   }
 }
