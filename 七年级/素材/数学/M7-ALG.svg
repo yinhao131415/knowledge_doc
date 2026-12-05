@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160"><rect width="720" height="160" rx="12" fill="#f1f6fb"/><g font-family="sans-serif" text-anchor="middle" fill="#20354a"><text x="360" y="30" font-size="20">整式与合并同类项</text><rect x="15" y="55" width="220" height="65" rx="10" fill="#c7e1fa"/><text x="125" y="94" font-size="18">2x + 3x</text><rect x="250" y="55" width="220" height="65" rx="10" fill="#e2edd5"/><text x="360" y="94" font-size="18">相同的字母部分</text><rect x="485" y="55" width="220" height="65" rx="10" fill="#f8e4b7"/><text x="595" y="94" font-size="18">5x</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3976ae"/></marker></defs><rect width="720" height="230" rx="12" fill="#f3f7fb"/><g font-family="sans-serif" fill="#20354a" text-anchor="middle"><text x="360" y="30" font-size="18" font-weight="bold">从具体数量到一般规律：用小棒搭正方形</text>
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<rect x="40" y="70" width="36" height="36" stroke="#3976ae"/>
+<rect x="130" y="70" width="36" height="36" stroke="#3976ae"/>
+<path d="M166,70 H202 V106 H166" stroke="#d9822b"/>
+<rect x="250" y="70" width="36" height="36" stroke="#3976ae"/>
+<path d="M286,70 H322 V106 H286" stroke="#d9822b"/>
+<path d="M322,70 H358 V106 H322" stroke="#d9822b"/>
+</g>
+<text x="58" y="136" font-size="14">1 个</text><text x="58" y="156" font-size="14">4 根</text>
+<text x="166" y="136" font-size="14">2 个</text><text x="166" y="156" font-size="14">4 + 3 = 7 根</text>
+<text x="304" y="136" font-size="14">3 个</text><text x="304" y="156" font-size="14">4 + 3×2 = 10 根</text>
+<line x1="385" y1="100" x2="440" y2="100" stroke="#3976ae" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="450" y="52" width="250" height="110" rx="10" fill="#ffffff" stroke="#9fbad3"/>
+<text x="575" y="80" font-size="15" fill="#3976ae" font-weight="bold">n 个正方形</text>
+<text x="575" y="108" font-size="16">4 + 3(n − 1) = 3n + 1 根</text>
+<text x="575" y="140" font-size="14" fill="#2e7d4f">检验：n = 3 时 3×3 + 1 = 10 ✓</text>
+<text x="360" y="200" font-size="14">蓝色是第 1 个正方形的 4 根；橙色是之后每个正方形新增的 3 根（左边与前一个共用）</text>
+</g></svg>

@@ -17198,6 +17198,72 @@
           "explanation": "错因追问：字母、数位与书写规范；查看规则、符号、结构或方法是否理解。"
         },
         {
+          "id": "M7-ALG-01a-D8-A",
+          "point": "M7-ALG-01",
+          "prompt": "【选做挑战】①任意写几个两位数，把每个数与交换十位、个位后的数相加，你发现和有什么规律？②用代数式说明这个规律一定成立；③三位数交换百位与个位后，与原数之差有什么规律？说明理由。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①和都是11的倍数；②(10a+b)+(10b+a)=11(a+b)；③(100a+10b+c)−(100c+10b+a)=99(a−c)，差是99的倍数。",
+          "criteria": [
+            {
+              "label": "发现和是11的倍数",
+              "max": 1
+            },
+            {
+              "label": "用11(a+b)说明",
+              "max": 1
+            },
+            {
+              "label": "得出99(a−c)并说明",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D8",
+          "side": "A",
+          "focus": "数位规律的发现与说明",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "数位规律的发现与说明（选做，不计入课内达标）",
+          "manualOnly": true,
+          "comparison": "transfer"
+        },
+        {
+          "id": "M7-ALG-01a-D8-B",
+          "point": "M7-ALG-01",
+          "prompt": "【选做挑战】①任意写几个三位数，用每个数减去它的各位数字之和，你发现差有什么规律？②用代数式说明这个规律一定成立；③由此说明：各位数字之和是3的倍数的三位数，本身也是3的倍数。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①差都是9的倍数；②(100a+10b+c)−(a+b+c)=99a+9b=9(11a+b)；③原数=9(11a+b)+(a+b+c)，两部分都是3的倍数，所以原数是3的倍数。",
+          "criteria": [
+            {
+              "label": "发现差是9的倍数",
+              "max": 1
+            },
+            {
+              "label": "用9(11a+b)说明",
+              "max": 1
+            },
+            {
+              "label": "把原数拆成两部分说明是3的倍数",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D8",
+          "side": "B",
+          "focus": "数位规律的发现与说明",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "数位规律的发现与说明（选做，不计入课内达标）",
+          "manualOnly": true,
+          "comparison": "transfer"
+        },
+        {
           "id": "M7-ALG-01b-D2-A",
           "point": "M7-ALG-01",
           "prompt": "3a+5与3(a+5)分别表示怎样的费用？构造情境。",
@@ -18616,17 +18682,21 @@
         {
           "id": "M7-ALG-03b-D6-A",
           "point": "M7-ALG-03",
-          "prompt": "3x²+kx²+2化简后不含x，求k并解释。",
+          "prompt": "若关于 x 的多项式 mx³−2x²+3x³+nx²−x+5 化简后不含三次项和二次项，求 m、n，并写出化简结果。",
           "type": "rubric",
-          "max": 2,
-          "sample": "k=−3；同类项系数和为0。",
+          "max": 3,
+          "sample": "化简得(m+3)x³+(n−2)x²−x+5；令m+3=0、n−2=0，m=−3，n=2；结果为−x+5。",
           "criteria": [
             {
-              "label": "k=−3",
+              "label": "正确合并成(m+3)x³+(n−2)x²−x+5",
               "max": 1
             },
             {
-              "label": "同类项系数和为0。",
+              "label": "令两项系数为0得m=−3、n=2",
+              "max": 1
+            },
+            {
+              "label": "化简结果−x+5",
               "max": 1
             }
           ],
@@ -18643,17 +18713,21 @@
         {
           "id": "M7-ALG-03b-D6-B",
           "point": "M7-ALG-03",
-          "prompt": "5a²+ma²−7化简后不含a，求m并解释。",
+          "prompt": "若关于 y 的多项式 ay⁴+3y²−2y⁴+by²+y−1 化简后是一次二项式，求 a、b，并写出化简结果。",
           "type": "rubric",
-          "max": 2,
-          "sample": "m=−5；系数和为0。",
+          "max": 3,
+          "sample": "化简得(a−2)y⁴+(b+3)y²+y−1；一次二项式要求四次项和二次项系数为0，a=2，b=−3；结果为y−1。",
           "criteria": [
             {
-              "label": "m=−5",
+              "label": "正确合并成(a−2)y⁴+(b+3)y²+y−1",
               "max": 1
             },
             {
-              "label": "系数和为0。",
+              "label": "由“一次二项式”得a=2、b=−3",
+              "max": 1
+            },
+            {
+              "label": "化简结果y−1",
               "max": 1
             }
           ],
@@ -18728,6 +18802,72 @@
           "difficulty": "综合",
           "manualOnly": true,
           "explanation": "错因追问：合并同类项与抵消；查看规则、符号、结构或方法是否理解。"
+        },
+        {
+          "id": "M7-ALG-03b-D8-A",
+          "point": "M7-ALG-03",
+          "prompt": "【选做挑战】判断并说明理由（正确的用代数式说明，错误的举反例）：①任意三个连续整数之和一定是3的倍数；②任意四个连续整数之和一定是4的倍数。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①对，设为n−1、n、n+1，和为3n；②错，如1+2+3+4=10，设为n、n+1、n+2、n+3时和为4n+6，不一定是4的倍数。",
+          "criteria": [
+            {
+              "label": "①判断正确并用3n说明",
+              "max": 1
+            },
+            {
+              "label": "②判断错误并举反例",
+              "max": 1
+            },
+            {
+              "label": "②用4n+6说明原因",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D8",
+          "side": "A",
+          "focus": "连续整数之和的猜想与论证",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "连续整数之和的猜想与论证（选做，不计入课内达标）",
+          "manualOnly": true,
+          "comparison": "transfer"
+        },
+        {
+          "id": "M7-ALG-03b-D8-B",
+          "point": "M7-ALG-03",
+          "prompt": "【选做挑战】判断并说明理由（正确的用代数式说明，错误的举反例）：①任意五个连续奇数之和一定是5的倍数；②任意四个连续奇数之和一定是8的倍数。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①对，设中间的奇数为2n+1，五数为2n−3、2n−1、2n+1、2n+3、2n+5，和为5(2n+1)；②对，设为2n+1、2n+3、2n+5、2n+7，和为8n+16=8(n+2)。",
+          "criteria": [
+            {
+              "label": "①用代数式表示五个连续奇数",
+              "max": 1
+            },
+            {
+              "label": "①说明和为5(2n+1)",
+              "max": 1
+            },
+            {
+              "label": "②说明和为8(n+2)",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03b",
+          "dimensionV2": "D8",
+          "side": "B",
+          "focus": "连续奇数之和的猜想与论证",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "连续奇数之和的猜想与论证（选做，不计入课内达标）",
+          "manualOnly": true,
+          "comparison": "transfer"
         },
         {
           "id": "M7-ALG-04a-D2-A",
@@ -19140,17 +19280,21 @@
         {
           "id": "M7-ALG-04b-D6-A",
           "point": "M7-ALG-04",
-          "prompt": "若A+B=5x−2，B=2x+3，求A及A−B。",
+          "prompt": "已知代数式 (2x²+ax−y+6)−(2bx²−3x+5y−1) 的值与字母 x 的取值无关，求 a、b 的值。",
           "type": "rubric",
-          "max": 2,
-          "sample": "A=3x−5；A−B=x−8。",
+          "max": 3,
+          "sample": "去括号合并得(2−2b)x²+(a+3)x−6y+7；与x无关则x²项、x项系数为0，b=1，a=−3。",
           "criteria": [
             {
-              "label": "A=3x−5",
+              "label": "去括号并合并正确",
               "max": 1
             },
             {
-              "label": "A−B=x−8。",
+              "label": "说明与x无关即含x各项系数为0",
+              "max": 1
+            },
+            {
+              "label": "a=−3，b=1",
               "max": 1
             }
           ],
@@ -19167,17 +19311,21 @@
         {
           "id": "M7-ALG-04b-D6-B",
           "point": "M7-ALG-04",
-          "prompt": "若P+Q=7y+1，Q=3y−2，求P及P−Q。",
+          "prompt": "已知 (3x²+mx−2y+1)−(nx²−4x+y−5) 的值与 x 的取值无关，求 m、n，并写出此时化简的结果。",
           "type": "rubric",
-          "max": 2,
-          "sample": "P=4y+3；P−Q=y+5。",
+          "max": 3,
+          "sample": "去括号合并得(3−n)x²+(m+4)x−3y+6；令含x各项系数为0，n=3，m=−4；结果为−3y+6。",
           "criteria": [
             {
-              "label": "P=4y+3",
+              "label": "去括号并合并正确",
               "max": 1
             },
             {
-              "label": "P−Q=y+5。",
+              "label": "令含x各项系数为0得m=−4、n=3",
+              "max": 1
+            },
+            {
+              "label": "化简结果−3y+6",
               "max": 1
             }
           ],
@@ -19194,21 +19342,21 @@
         {
           "id": "M7-ALG-04b-D7-A",
           "point": "M7-ALG-04",
-          "prompt": "把A−B误算成A+B得4x+3，B=x−2，求正确结果并说明两结果的关系。",
+          "prompt": "有一道题：“当 x=2025，y=−1 时，求 (2x³−3x²y−2xy²)−(x³−2xy²+y³)+(−x³+3x²y−y³) 的值。”小明把 x=2025 错抄成 x=−2025，结果仍然正确。①化简原式；②说明抄错 x 为什么不影响结果；③求正确结果。",
           "type": "rubric",
           "max": 3,
-          "sample": "A=3x+5；正确2x+7；错误减正确=2B。",
+          "sample": "①原式=−2y³；②化简后不含x，结果与x的取值无关；③y=−1时，结果为2。",
           "criteria": [
             {
-              "label": "A=3x+5",
+              "label": "化简得−2y³",
               "max": 1
             },
             {
-              "label": "正确2x+7",
+              "label": "说明化简后不含x",
               "max": 1
             },
             {
-              "label": "错误减正确=2B。",
+              "label": "结果为2",
               "max": 1
             }
           ],
@@ -19225,21 +19373,21 @@
         {
           "id": "M7-ALG-04b-D7-B",
           "point": "M7-ALG-04",
-          "prompt": "把P−Q误算成P+Q得6y−1，Q=2y+3，求正确结果及两结果关系。",
+          "prompt": "求 3(x²y−xy²+1)−(3x²y−2xy²)+(xy²+2) 的值，其中 x=−2026，y=5。小红说这道题不需要 x、y 的值也能算出结果。①化简原式；②判断小红说得对不对，并说明理由；③写出结果。",
           "type": "rubric",
           "max": 3,
-          "sample": "P=4y−4；正确2y−7；错误减正确=2Q。",
+          "sample": "①原式=5；②对，化简后含x、y的项全部抵消，结果与x、y无关；③结果为5。",
           "criteria": [
             {
-              "label": "P=4y−4",
+              "label": "化简得5",
               "max": 1
             },
             {
-              "label": "正确2y−7",
+              "label": "说明含字母的项全部抵消",
               "max": 1
             },
             {
-              "label": "错误减正确=2Q。",
+              "label": "结果为5",
               "max": 1
             }
           ],
@@ -19722,14 +19870,14 @@
           "prompt": "已知p−q=−2，q−r=5，求(p−r)²−2(p−r)+1。",
           "type": "rubric",
           "max": 2,
-          "sample": "p−r=3；结果4。",
+          "sample": "p−r=(p−q)+(q−r)=3；结果为3²−2×3+1=4。",
           "criteria": [
             {
-              "label": "p−r=3",
+              "label": "消去中间量得p−r=3",
               "max": 1
             },
             {
-              "label": "结果4。",
+              "label": "整体代入及计算正确，结果4",
               "max": 1
             }
           ],
@@ -20017,7 +20165,7 @@
       "quickChallenge": {
         "M7-ALG-01": "M7-ALG-01b-D7",
         "M7-ALG-02": "M7-ALG-02b-D7",
-        "M7-ALG-03": "M7-ALG-03b-D7",
+        "M7-ALG-03": "M7-ALG-03b-D8",
         "M7-ALG-04": "M7-ALG-04b-D7",
         "M7-ALG-05": "M7-ALG-05b-D7"
       },
@@ -20058,12 +20206,6 @@
           "title": "倒序撤销与代回检验",
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
-        "03b-D7": {
-          "type": "逻辑推理",
-          "stage": "L5",
-          "title": "分类讨论：列全情况再用条件筛选",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
-        },
         "04b-D6": {
           "type": "逆向思维",
           "stage": "L1",
@@ -20071,10 +20213,10 @@
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "04b-D7": {
-          "type": "逆向思维",
-          "stage": "L1",
-          "title": "倒序撤销与代回检验",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+          "type": "整体与分解",
+          "stage": "L5",
+          "title": "策略优化：配对与分组",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/04-整体与分解.md#l5-综合与创新策略优化"
         },
         "05b-D4": {
           "type": "逻辑推理",
@@ -20093,6 +20235,18 @@
           "stage": "L5",
           "title": "分类讨论：分别求范围，再筛选共同条件",
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+        },
+        "01a-D8": {
+          "type": "抽象思维",
+          "stage": "L3",
+          "title": "独立发现一般规律",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/01-抽象思维.md#l3-独立应用独立发现一般规律"
+        },
+        "03b-D8": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         }
       },
       "comprehensiveSets": {
