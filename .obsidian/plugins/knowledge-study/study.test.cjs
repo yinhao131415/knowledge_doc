@@ -498,8 +498,16 @@ test("real number diagnostics have independent pairs, complete core dimensions a
 
 test("real-number matrix and rubric answers match the bank", () => {
   const topic=topics.real;
-  const matrix=fs.readFileSync(path.join(__dirname,"../../..","七年级/数学/08-实数-评测矩阵.md"),"utf8");
+  const matrix=fs.readFileSync(path.join(__dirname,"../../..","七年级/数学/实数/实数-评测矩阵.md"),"utf8");
   const answers=fs.readFileSync(path.join(__dirname,"../../..","七年级/答案/数学/实数-多维评测答案.md"),"utf8");
   for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.id));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
   for(const group of core.diagnosticGroups(topic))for(const side of ["A","B"]){const spec=core.makeSession(topic,"diagnostic",{unit:"quick",group:group.point,side});assert.equal(spec.questions.length,group.units.length*2+2);assert.equal(new Set(spec.questions.map(q=>q.id)).size,spec.questions.length);}
+});
+
+
+test("real-number documents follow the rational-number chapter layout", () => {
+  const topic=topics.real, root=path.join(__dirname,"../../..");
+  assert.equal(topic.lesson,"七年级/数学/实数/实数.md");
+  assert.equal(topic.paper,"七年级/数学/实数/实数-专项测评.md");
+  for(const name of ["实数.md","实数-评测矩阵.md","实数-专项测评.md","实数-分层训练.md"]) assert.ok(fs.existsSync(path.join(root,"七年级/数学/实数",name)));
 });
