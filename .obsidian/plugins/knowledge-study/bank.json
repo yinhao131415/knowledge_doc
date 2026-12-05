@@ -9642,8 +9642,8 @@
         {
           "id": "M7-RAT-01a-D1-B",
           "point": "M7-RAT-01",
-          "prompt": "0是不是正数？",
-          "max": 1,
+          "prompt": "填空：0既不是（ ）数，也不是（ ）数；“非负数”指（ ）和（ ）；“非正数”指（ ）和（ ）。",
+          "max": 3,
           "diagnostic": true,
           "unit": "01a",
           "dimensionV2": "D1",
@@ -9652,13 +9652,21 @@
           "level": "L1",
           "difficulty": "基础",
           "estimatedMinutes": "1",
-          "sourceRef": "S-A1 的零是否为正数小问",
+          "sourceRef": "2026-12-05新编，替换原S-A1小问",
           "explanation": "识别零的分类；不计相对量计算",
           "type": "rubric",
-          "sample": "不是正数。",
+          "sample": "正、负；正数、0；负数、0。0是正数与负数的分界，既不是正数也不是负数，因此非负数=正数和0，非正数=负数和0。",
           "criteria": [
             {
-              "label": "正确判断",
+              "label": "0既不是正数也不是负数",
+              "max": 1
+            },
+            {
+              "label": "非负数：正数和0",
+              "max": 1
+            },
+            {
+              "label": "非正数：负数和0",
               "max": 1
             }
           ],
