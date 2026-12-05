@@ -15216,7 +15216,7 @@
         {
           "id": "M7-REAL-04a-D5-A",
           "point": "M7-REAL-04",
-          "prompt": "从 √(−4)²（指 (√(−4))²）、√((−4)²)、∛(−8)、√5 中筛出存在且为有理数的表达式。",
+          "prompt": "从 (√(−4))²、√((−4)²)、∛(−8)、√5 中筛出存在且为有理数的表达式。",
           "type": "rubric",
           "max": 2,
           "sample": "第二、第三项；分别4和−2。",
@@ -16586,10 +16586,10 @@
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "01b-D7": {
-          "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "02a-D4": {
           "type": "逻辑推理",
@@ -16611,9 +16611,9 @@
         },
         "02b-D7": {
           "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "stage": "L5",
+          "title": "分类讨论：列全情况再用条件筛选",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "03a-D4": {
           "type": "逻辑推理",
@@ -16628,10 +16628,10 @@
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "03a-D7": {
-          "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
         },
         "04a-D4": {
           "type": "逻辑推理",
@@ -16646,10 +16646,10 @@
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
         },
         "04b-D7": {
-          "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "type": "数形结合",
+          "stage": "L3",
+          "title": "独立使用线段图",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/03-数形结合.md#l3-独立应用独立使用线段图"
         },
         "05a-D4": {
           "type": "逻辑推理",
@@ -16671,9 +16671,9 @@
         },
         "05b-D7": {
           "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "stage": "L5",
+          "title": "分类讨论：分别求范围，再筛选共同条件",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         },
         "06a-D4": {
           "type": "逻辑推理",
@@ -16683,9 +16683,9 @@
         },
         "06a-D7": {
           "type": "逻辑推理",
-          "stage": "L4",
-          "title": "用反例检验陌生说法",
-          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+          "stage": "L5",
+          "title": "分类讨论：分别求范围，再筛选共同条件",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         }
       },
       "comprehensiveSets": {
