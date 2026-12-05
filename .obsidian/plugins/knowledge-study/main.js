@@ -44,8 +44,10 @@ function validateBank(bank) {
     for (const id of Object.keys(topic.points)) {
       if (!topic.practice.some(question => question.point === id)) throw new Error("知识点缺少练习 " + id);
     }
-    for (const [group, slot] of Object.entries(topic.quickHeight || {})) {
-      if (!topic.points[group] || !topic.questions[slot + "-A"] || !topic.questions[slot + "-B"]) throw new Error("快速诊断高度题无效 " + slot);
+    for (const map of [topic.quickHeight, topic.quickChallenge]) {
+      for (const [group, slot] of Object.entries(map || {})) {
+        if (!topic.points[group] || !topic.questions[slot + "-A"] || !topic.questions[slot + "-B"]) throw new Error("快速诊断指定题位无效 " + slot);
+      }
     }
   }
   return bank.topics;
@@ -271,8 +273,9 @@ const V2_LABELS = ["概念识记", "原理理解", "基础应用", "边界辨析
 
 const QUICK = "quick";
 // 快速诊断分三层：广度＝每个小知识点一道基础应用（缺则变式应用）；
-// 深度＝每个小知识点一道逆向推理（缺则边界辨析）；高度＝每个主题一道非同构变式应用（题库 quickHeight 指定）。
-const QUICK_LAYERS = {breadth: "广度", depth: "深度", height: "高度"};
+// 深度＝每个小知识点一道逆向推理（缺则边界辨析）；高度＝每个主题一道非同构变式应用（题库 quickHeight 指定）；
+// 挑战＝每个主题一道选做的综合迁移或探索论证题（题库 quickChallenge 指定），单列显示，不计入小知识点判断。
+const QUICK_LAYERS = {breadth: "广度", depth: "深度", height: "高度", challenge: "挑战（选做）"};
 
 function diagnosticSlot(topic, unit, side, dimensions) {
   for (const dimension of dimensions) {
@@ -289,6 +292,8 @@ function quickPlan(topic, group, side) {
   for (const item of units) plan.push({question: diagnosticSlot(topic, item.id, side, ["D6", "D4"]), layer: "depth"});
   const height = topic.quickHeight?.[group];
   if (height) plan.push({question: topic.questions[height + "-" + side], layer: "height"});
+  const challenge = topic.quickChallenge?.[group];
+  if (challenge) plan.push({question: topic.questions[challenge + "-" + side], layer: "challenge"});
   const seen = new Set();
   return plan.filter(entry => entry.question && !seen.has(entry.question.id) && seen.add(entry.question.id));
 }
@@ -317,9 +322,9 @@ function quickLayers(record) {
 }
 
 function quickSummary(record, topic) {
-  const order = [...new Set(record.items.map(item => item.unit))];
+  const order = [...new Set(record.items.filter(item => item.layer !== "challenge").map(item => item.unit))];
   return order.map(unit => {
-    const status = evidenceStatus(record, record.items.filter(item => item.unit === unit));
+    const status = evidenceStatus(record, record.items.filter(item => item.unit === unit && item.layer !== "challenge"));
     return {unit, name: topic.diagnosticUnits?.[unit] || unit, status, followUp: status !== "本次通过" && status !== "待核对"};
   });
 }
@@ -1013,7 +1018,7 @@ class KnowledgeStudy extends Plugin {
     const topic = this.topics.rat;
     const area = parent.createDiv({cls:"ks-card"});
     area.createEl("h3",{text:"有理数 · 多维诊断（试用）"});
-    area.createEl("p",{text:"先选主题，再选小知识点和维度；未测不等于不会。已覆盖现有80组A/B题位；主观题需按细则人工核对。",cls:"ks-muted"});
+    area.createEl("p",{text:"先选主题，再选小知识点和维度；未测不等于不会。挑战题选做，不会做不算课内不达标；主观题需按细则人工核对。",cls:"ks-muted"});
     const groups = diagnosticGroups(topic);
     const choice = this.diagnosticChoice ??= {};
     const row=area.createDiv({cls:"ks-actions"});
@@ -1025,7 +1030,7 @@ class KnowledgeStudy extends Plugin {
     const dim=row.createEl("select",{attr:{"aria-label":"评测维度"}});
     const labels=["概念识记","原理理解","基础应用","边界辨析","变式应用","逆向推理","综合迁移（选做）","探索论证（选做）"];
     const fillUnits=()=>{unit.empty();const g=groups.find(x=>x.point===group.value)||groups[0];unit.createEl("option",{value:QUICK,text:"整个主题（快速诊断）"});for(const u of g.units)unit.createEl("option",{value:u.id,text:u.name});};
-    const fillDims=()=>{dim.empty();if(unit.value===QUICK){dim.createEl("option",{value:QUICK,text:"广度＋深度＋高度"});dim.disabled=true;return;}dim.disabled=false;dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
+    const fillDims=()=>{dim.empty();if(unit.value===QUICK){dim.createEl("option",{value:QUICK,text:"广度＋深度＋高度＋选做挑战"});dim.disabled=true;return;}dim.disabled=false;dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
     const remember=()=>Object.assign(choice,{group:group.value,unit:unit.value,side:side.value,dim:dim.value});
     if(groups.some(g=>g.point===choice.group))group.value=choice.group;
     fillUnits();

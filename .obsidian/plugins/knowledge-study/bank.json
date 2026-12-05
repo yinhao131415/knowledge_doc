@@ -10357,7 +10357,7 @@
         {
           "id": "M7-RAT-03b-D7-A",
           "point": "M7-RAT-03",
-          "prompt": "数轴上点P到-3和2的距离之和等于5，P在哪里？若和为7呢？说明为何没有其他解。",
+          "prompt": "【选做挑战】数轴上点P到-3和2的距离之和等于5，P在哪里？若和为7呢？说明为何没有其他解。",
           "max": 3,
           "diagnostic": true,
           "unit": "03b",
@@ -10390,7 +10390,7 @@
         {
           "id": "M7-RAT-03b-D7-B",
           "point": "M7-RAT-03",
-          "prompt": "直线上的三个站点位于-4、1、6；选择服务站位置使到三站距离和最小，并说明理由。",
+          "prompt": "【选做挑战】直线上的三个站点位于-4、1、6；选择服务站位置使到三站距离和最小，并说明理由。",
           "max": 3,
           "diagnostic": true,
           "unit": "03b",
@@ -11259,6 +11259,331 @@
             }
           ],
           "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01a-D7-A",
+          "point": "M7-RAT-01",
+          "prompt": "【选做挑战】知识竞赛共10题，答对一题记+10分，答错记−5分，不答记0分。小明得60分。他答对、答错、不答各可能是几题？写出所有可能，并说明为什么没有其他情况。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "正负数意义与分类枚举",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "6–8",
+          "explanation": "正负数意义与分类枚举（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "两种：答对6、答错0、不答4；答对7、答错2、不答1。答对至少6题（全对6题才60分）；每多答对1题多10分，要多答错2题扣回，答对8题就需答错4题，共12题超过10题。",
+          "criteria": [
+            {
+              "label": "找出两种情况",
+              "max": 1
+            },
+            {
+              "label": "说明正负分如何抵消",
+              "max": 1
+            },
+            {
+              "label": "说明没有其他情况",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-01a-D7-B",
+          "point": "M7-RAT-01",
+          "prompt": "【选做挑战】知识竞赛共10题，答对一题记+6分，答错记−3分，不答记0分。小红得27分。她答对、答错、不答各可能是几题？写出所有可能，并说明为什么没有其他情况。",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "正负数意义与分类枚举",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "6–8",
+          "explanation": "正负数意义与分类枚举（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "两种：答对5、答错1、不答4；答对6、答错3、不答1。答对至少5题；每多答对1题多6分，要多答错2题扣回，答对7题就需答错5题，共12题超过10题。",
+          "criteria": [
+            {
+              "label": "找出两种情况",
+              "max": 1
+            },
+            {
+              "label": "说明正负分如何抵消",
+              "max": 1
+            },
+            {
+              "label": "说明没有其他情况",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02a-D7-A",
+          "point": "M7-RAT-02",
+          "prompt": "【选做挑战】数轴上点A表示−3，点B表示5。点P从A出发每秒向右运动3个单位，同时点Q从B出发每秒向左运动1个单位。几秒后P、Q相遇？相遇点表示什么数？几秒后两点相距2个单位？为什么有两个答案？",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "数轴动点与距离",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "6–8",
+          "explanation": "数轴动点与距离（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "2秒后在3相遇（两点每秒靠近4个单位，起初相距8）。相距2：相遇前靠近6个单位用1.5秒，相遇后拉开到2用2.5秒；相遇前后各一次，所以有两个答案。",
+          "criteria": [
+            {
+              "label": "相遇时间与位置",
+              "max": 1
+            },
+            {
+              "label": "相距2的两个时刻",
+              "max": 1
+            },
+            {
+              "label": "说明相遇前后两种情况",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-02a-D7-B",
+          "point": "M7-RAT-02",
+          "prompt": "【选做挑战】数轴上点A表示−4，点B表示6。点P从A出发每秒向右运动2个单位，同时点Q从B出发每秒向左运动3个单位。几秒后P、Q相遇？相遇点表示什么数？几秒后两点相距2个单位？为什么有两个答案？",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "数轴动点与距离",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "6–8",
+          "explanation": "数轴动点与距离（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "2秒后在0相遇（每秒靠近5个单位，起初相距10）。相距2：相遇前靠近8个单位用1.6秒，相遇后拉开到2用2.4秒；相遇前后各一次。",
+          "criteria": [
+            {
+              "label": "相遇时间与位置",
+              "max": 1
+            },
+            {
+              "label": "相距2的两个时刻",
+              "max": 1
+            },
+            {
+              "label": "说明相遇前后两种情况",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-04c-D7-A",
+          "point": "M7-RAT-04",
+          "prompt": "【选做挑战】三天的账户变动中，第一天和第三天的变动互为相反数，三天净变化为−6元。①第二天变动是多少？②若第一天为+8元，第三天是多少？③若不限定第一天，而已知三天变动的绝对值之和为22元，第一天可能是多少？",
+          "max": 4,
+          "diagnostic": true,
+          "unit": "04c",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "净变化与累计变化的逆向",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "6–8",
+          "explanation": "净变化与累计变化的逆向（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "①−6元（第一、三天抵消）；②−8元；③设第一天为a，则|a|+6+|a|=22，|a|=8，a=8或−8。",
+          "criteria": [
+            {
+              "label": "第二天−6元",
+              "max": 1
+            },
+            {
+              "label": "第三天−8元",
+              "max": 1
+            },
+            {
+              "label": "列出绝对值关系",
+              "max": 1
+            },
+            {
+              "label": "两解±8",
+              "max": 1
+            }
+          ],
+          "manualOnly": true,
+          "sourceRef": "T5"
+        },
+        {
+          "id": "M7-RAT-04c-D7-B",
+          "point": "M7-RAT-04",
+          "prompt": "【选做挑战】某地连续三天的气温变化中，第一天和第三天的变化互为相反数，三天净变化为+4℃。①第二天变化是多少？②若第一天为−3℃，第三天是多少？③若不限定第一天，而已知三天变化的绝对值之和为14℃，第一天可能是多少？",
+          "max": 4,
+          "diagnostic": true,
+          "unit": "04c",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "净变化与累计变化的逆向",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "6–8",
+          "explanation": "净变化与累计变化的逆向（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "①+4℃；②+3℃；③|a|+4+|a|=14，|a|=5，a=5或−5。",
+          "criteria": [
+            {
+              "label": "第二天+4℃",
+              "max": 1
+            },
+            {
+              "label": "第三天+3℃",
+              "max": 1
+            },
+            {
+              "label": "列出绝对值关系",
+              "max": 1
+            },
+            {
+              "label": "两解±5",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-05c-D8-A",
+          "point": "M7-RAT-05",
+          "prompt": "【选做挑战】不逐项计算，求(−1)¹+(−1)²+(−1)³+…+(−1)²⁰²⁵的值，并说明理由。如果最后一项改为(−1)²⁰²⁶，结果是多少？",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "05c",
+          "dimensionV2": "D8",
+          "side": "A",
+          "focus": "乘方符号规律与归纳",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "乘方符号规律与归纳（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "−1。奇次幂为−1、偶次幂为1，相邻两项和为0；2025项可配成1012对还剩第一项−1。到2026项正好1013对，结果为0。",
+          "criteria": [
+            {
+              "label": "−1",
+              "max": 1
+            },
+            {
+              "label": "配对或奇偶规律的理由",
+              "max": 1
+            },
+            {
+              "label": "改为2026项时为0",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-05c-D8-B",
+          "point": "M7-RAT-05",
+          "prompt": "【选做挑战】不逐项计算，判断(−1)¹×(−1)²×(−1)³×…×(−1)¹⁰的值，并说明理由。",
+          "max": 2,
+          "diagnostic": true,
+          "unit": "05c",
+          "dimensionV2": "D8",
+          "side": "B",
+          "focus": "乘方符号规律与归纳",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "乘方符号规律与归纳（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "−1。积等于(−1)的(1+2+…+10)=55次方；也可数负因数：奇数次幂共5个为−1，负因数个数为奇数，所以积为−1。",
+          "criteria": [
+            {
+              "label": "结果−1",
+              "max": 1
+            },
+            {
+              "label": "说明指数和55或负因数个数为奇数",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06b-D8-A",
+          "point": "M7-RAT-06",
+          "prompt": "【选做挑战】计算1−2+3−4+…+99−100，写出分组方法和依据的运算律。如果算到+101为止呢？",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "06b",
+          "dimensionV2": "D8",
+          "side": "A",
+          "focus": "运算律与整体分组",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "运算律与整体分组（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "−50。每两项一组(1−2)+(3−4)+…+(99−100)，共50组，每组−1，依据加法结合律。到101：−50+101=51。",
+          "criteria": [
+            {
+              "label": "−50",
+              "max": 1
+            },
+            {
+              "label": "分组方法与运算律",
+              "max": 1
+            },
+            {
+              "label": "到101时为51",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-06b-D8-B",
+          "point": "M7-RAT-06",
+          "prompt": "【选做挑战】计算2−4+6−8+…+98−100，写出分组方法和依据的运算律。如果算到+102为止呢？",
+          "max": 3,
+          "diagnostic": true,
+          "unit": "06b",
+          "dimensionV2": "D8",
+          "side": "B",
+          "focus": "运算律与整体分组",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "运算律与整体分组（选做，不计入课内达标）",
+          "type": "rubric",
+          "sample": "−50。每两项一组，共25组，每组−2，依据加法结合律。到102：−50+102=52。",
+          "criteria": [
+            {
+              "label": "−50",
+              "max": 1
+            },
+            {
+              "label": "分组方法与运算律",
+              "max": 1
+            },
+            {
+              "label": "到102时为52",
+              "max": 1
+            }
+          ],
+          "manualOnly": true
         }
       ],
       "reviews": [
@@ -11509,6 +11834,14 @@
         "M7-RAT-04": "M7-RAT-04c-D5",
         "M7-RAT-05": "M7-RAT-05c-D5",
         "M7-RAT-06": "M7-RAT-06b-D5"
+      },
+      "quickChallenge": {
+        "M7-RAT-01": "M7-RAT-01a-D7",
+        "M7-RAT-02": "M7-RAT-02a-D7",
+        "M7-RAT-03": "M7-RAT-03b-D7",
+        "M7-RAT-04": "M7-RAT-04c-D7",
+        "M7-RAT-05": "M7-RAT-05c-D8",
+        "M7-RAT-06": "M7-RAT-06b-D8"
       }
     },
     "ps": {

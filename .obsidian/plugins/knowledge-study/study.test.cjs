@@ -190,8 +190,8 @@ test("V2 diagnostic bank pairs every cell with one A diagnosis and one unseen B 
   const units = topics.rat.diagnosticUnits;
   assert.equal(Object.keys(units).length, 15);
   const map = cells();
-  assert.equal(map.size, 80);
-  assert.equal(diagnostic.length, 160);
+  assert.equal(map.size, 85, "78个必要格＋7个进阶（选做）格");
+  assert.equal(diagnostic.length, 170);
   for (const [key, cell] of map) {
     assert.ok(cell.A && cell.B, "题位缺少 A 或 B：" + key);
     assert.notEqual(cell.A.prompt, cell.B.prompt, "复测与诊断题面相同：" + key);
@@ -218,7 +218,7 @@ test("diagnostic reference answers never reveal the other side", () => {
   }
 });
 
-test("rational matrix section 6 and the plugin bank describe the same 80 cells", () => {
+test("rational matrix section 6 and the plugin bank describe the same cells", () => {
   const matrix = fs.readFileSync(path.join(ROOT, "七年级/数学/有理数/有理数-评测矩阵.md"), "utf8");
   const section = matrix.slice(matrix.indexOf("## 6."), matrix.indexOf("## 7."));
   const documented = new Set();
@@ -326,7 +326,7 @@ test("quick diagnosis covers breadth, depth and height of every topic", () => {
     for (const side of ["A", "B"]) {
       const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: group.point, side});
       const layer = question => spec.layers[question.id];
-      assert.equal(spec.questions.length, group.units.length * 2 + 1, group.name + " 题数应为小知识点×2＋1");
+      assert.equal(spec.questions.length, group.units.length * 2 + 2, group.name + " 题数应为小知识点×2＋高度1＋挑战1");
       for (const unit of group.units) {
         const mine = spec.questions.filter(question => question.unit === unit.id);
         assert.ok(mine.some(question => layer(question) === "breadth" && ["D3", "D5"].includes(question.dimensionV2)), unit.name + " 缺少广度题");
@@ -335,10 +335,14 @@ test("quick diagnosis covers breadth, depth and height of every topic", () => {
       const height = spec.questions.filter(question => layer(question) === "height");
       assert.equal(height.length, 1, group.name + " 应有1道高度题");
       assert.equal(height[0].dimensionV2, "D5", "高度题是非同构变式应用");
+      const challenge = spec.questions.filter(question => layer(question) === "challenge");
+      assert.equal(challenge.length, 1, group.name + " 应有1道选做挑战题");
+      assert.ok(["D7", "D8"].includes(challenge[0].dimensionV2), "挑战题是综合迁移或探索论证");
+      assert.match(challenge[0].prompt, /^【选做挑战】/, "挑战题要标明选做");
       assert.ok(spec.questions.every(question => question.side === side));
       assert.equal(new Set(spec.questions.map(question => question.id)).size, spec.questions.length, "题目不能重复");
-      const minutes = spec.questions.reduce((sum, question) => sum + Number(String(question.estimatedMinutes).split(/[–-]/).pop()), 0);
-      assert.ok(minutes <= 25, group.name + " 快速诊断预计 " + minutes + " 分钟，超过25分钟");
+      const minutes = spec.questions.filter(question => layer(question) !== "challenge").reduce((sum, question) => sum + Number(String(question.estimatedMinutes).split(/[–-]/).pop()), 0);
+      assert.ok(minutes <= 25, group.name + " 快速诊断必做部分预计 " + minutes + " 分钟，超过25分钟");
     }
   }
   const absolute = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
@@ -355,7 +359,12 @@ test("quick result reports breadth, depth and height separately", () => {
   const attempt = core.makeAttempt(spec, Object.fromEntries(spec.questions.map(question => [question.id, "作答"])));
   for (const question of spec.questions) attempt.marks[question.id] = {score: spec.layers[question.id] === "breadth" ? question.max : 0, source: "manual"};
   assert.deepEqual(plain(core.quickLayers(attempt)).map(entry => [entry.name, entry.status]),
-    [["广度", "本次通过"], ["深度", "需补学"], ["高度", "需补学"]]);
+    [["广度", "本次通过"], ["深度", "需补学"], ["高度", "需补学"], ["挑战（选做）", "需补学"]]);
+  // 挑战题留空或做错，都不影响小知识点的判断。
+  const easy = core.makeAttempt(spec, Object.fromEntries(spec.questions.filter(q => spec.layers[q.id] !== "challenge").map(q => [q.id, "作答"])));
+  for (const question of spec.questions) if (spec.layers[question.id] !== "challenge") easy.marks[question.id] = {score: question.max, source: "manual"};
+  assert.ok(core.quickSummary(easy, topics.rat).every(entry => entry.status === "本次通过" && !entry.followUp));
+  assert.equal(plain(core.quickLayers(easy)).at(-1).status, "未作答");
 });
 
 test("quick result points only the failed sub-points to a full diagnosis without repeating questions", () => {
