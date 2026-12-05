@@ -250,6 +250,13 @@ function makeSession(topic, kind, options = {}) {
   return {topic, kind, key: topic.key + "/" + kind, questions: topic[kind]};
 }
 
+// 诊断入口先按专题主题（与专项练习相同的知识点）分组，再选小知识点；评测单元本身不合并。
+function diagnosticGroups(topic) {
+  return Object.entries(topic.points).map(([point, name]) => ({point, name,
+    units: Object.entries(topic.diagnosticUnits || {}).filter(([id]) => point.endsWith("-" + id.slice(0, 2)))
+      .map(([id, label]) => ({id, name: label}))})).filter(group => group.units.length);
+}
+
 const V2_LABELS = ["概念识记", "原理理解", "基础应用", "边界辨析", "变式应用", "逆向推理", "综合迁移", "探索论证"];
 
 // 八维证据只描述本次作答，不推断掌握等级（M3/M4 需人工确认独立性与未见题条件）。
@@ -943,17 +950,31 @@ class KnowledgeStudy extends Plugin {
     const topic = this.topics.rat;
     const area = parent.createDiv({cls:"ks-card"});
     area.createEl("h3",{text:"有理数 · 多维诊断（试用）"});
-    area.createEl("p",{text:"请选择知识点与维度，未测不等于不会。已覆盖现有80组A/B题位；主观题需按细则人工核对。",cls:"ks-muted"});
+    area.createEl("p",{text:"先选主题，再选小知识点和维度；未测不等于不会。已覆盖现有80组A/B题位；主观题需按细则人工核对。",cls:"ks-muted"});
+    const groups = diagnosticGroups(topic);
+    const choice = this.diagnosticChoice ??= {};
     const row=area.createDiv({cls:"ks-actions"});
-    const unit=row.createEl("select",{attr:{"aria-label":"知识点"}});
-    for(const [id,name] of Object.entries(topic.diagnosticUnits||{})) unit.createEl("option",{value:id,text:name});
+    const group=row.createEl("select",{attr:{"aria-label":"主题"}});
+    for(const g of groups) group.createEl("option",{value:g.point,text:g.name});
+    const unit=row.createEl("select",{attr:{"aria-label":"小知识点"}});
     const side=row.createEl("select",{attr:{"aria-label":"评测类型"}});
     for(const [id,name] of [["A","首次诊断"],["B","独立复测"]]) side.createEl("option",{value:id,text:name});
     const dim=row.createEl("select",{attr:{"aria-label":"评测维度"}});
     const labels=["概念识记","原理理解","基础应用","边界辨析","变式应用","逆向推理","综合迁移（选做）","探索论证（选做）"];
-    const update=()=>{dim.empty();dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
-    unit.addEventListener("change",update);side.addEventListener("change",update);update();
-    action(row,"开始答题",()=>{const spec=makeSession(topic,"diagnostic",{unit:unit.value,side:side.value,dim:dim.value});if(!spec.questions.length)throw new Error("该题位尚未接入，请选择其他维度");return this.openSession(spec);},true);
+    const fillUnits=()=>{unit.empty();const g=groups.find(x=>x.point===group.value)||groups[0];for(const u of g.units)unit.createEl("option",{value:u.id,text:u.name});};
+    const fillDims=()=>{dim.empty();dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
+    const remember=()=>Object.assign(choice,{group:group.value,unit:unit.value,side:side.value,dim:dim.value});
+    if(groups.some(g=>g.point===choice.group))group.value=choice.group;
+    fillUnits();
+    if([...unit.options].some(o=>o.value===choice.unit))unit.value=choice.unit;
+    if(choice.side)side.value=choice.side;
+    fillDims();
+    if([...dim.options].some(o=>o.value===choice.dim))dim.value=choice.dim;
+    group.addEventListener("change",()=>{fillUnits();fillDims();remember();});
+    unit.addEventListener("change",()=>{fillDims();remember();});
+    side.addEventListener("change",()=>{fillDims();remember();});
+    dim.addEventListener("change",remember);
+    action(row,"开始答题",()=>{remember();const spec=makeSession(topic,"diagnostic",{unit:unit.value,side:side.value,dim:dim.value});if(!spec.questions.length)throw new Error("该题位尚未接入，请选择其他维度");return this.openSession(spec);},true);
     action(row,"查看评测记录",()=>new StudyHistory(this,topic).open());
   }
 

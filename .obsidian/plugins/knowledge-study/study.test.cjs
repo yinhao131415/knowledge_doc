@@ -12,7 +12,7 @@ function loadStudy(requestUrl) {
   const obsidian = {MarkdownRenderChild: class {}, Modal: class {}, Plugin: class {}, PluginSettingTab: class {}, Platform: {}, requestUrl};
   const context = {require: () => obsidian, module: {}, setTimeout, clearTimeout, crypto: {randomUUID}};
   return vm.runInNewContext(pluginSource +
-    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence})", context);
+    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups})", context);
 }
 const core = loadStudy();
 const topics = core.validateBank(JSON.parse(fs.readFileSync(path.join(__dirname, "bank.json"), "utf8")));
@@ -309,4 +309,14 @@ test("absolute-value rubrics score the result and the reason separately", () => 
   const criteria = question.criteria.map(c => (c.label.includes("判断") ? c.max : 0));
   attempt.marks[question.id] = {score: criteria.reduce((sum, value) => sum + value, 0), criteria, source: "manual"};
   assert.equal(evidence(attempt).D4, "部分证据");
+});
+
+test("diagnostic picker groups the 15 units under the 6 rational topics", () => {
+  const groups = plain(core.diagnosticGroups(topics.rat));
+  assert.deepEqual(groups.map(group => group.name), Object.values(topics.rat.points));
+  assert.ok(groups.every(group => group.units.length >= 1 && group.units.length <= 3), "每个主题下最多3个小知识点");
+  const listed = groups.flatMap(group => group.units.map(unit => unit.id));
+  assert.deepEqual(listed.slice().sort(), Object.keys(topics.rat.diagnosticUnits).sort(), "分组后不能丢失或重复评测单元");
+  const absolute = groups.find(group => group.point === "M7-RAT-03");
+  assert.deepEqual(absolute.units.map(unit => unit.name), ["相反数", "绝对值", "逆向距离"]);
 });
