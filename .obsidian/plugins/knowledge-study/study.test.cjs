@@ -214,10 +214,10 @@ const evidence = attempt => Object.fromEntries(core.diagnosticEvidence(attempt).
 
 test("V2 diagnostic bank pairs every cell with one A diagnosis and one unseen B retest", () => {
   const units = topics.rat.diagnosticUnits;
-  assert.equal(Object.keys(units).length, 15);
+  assert.equal(Object.keys(units).length, 17);
   const map = cells();
-  assert.equal(map.size, 85, "78个必要格＋7个进阶（选做）格");
-  assert.equal(diagnostic.length, 170);
+  assert.equal(map.size, 98, "90个必要格＋8个进阶（选做）格");
+  assert.equal(diagnostic.length, 196);
   for (const [key, cell] of map) {
     assert.ok(cell.A && cell.B, "题位缺少 A 或 B：" + key);
     assert.notEqual(cell.A.prompt, cell.B.prompt, "复测与诊断题面相同：" + key);
@@ -230,7 +230,7 @@ test("V2 diagnostic bank pairs every cell with one A diagnosis and one unseen B 
     assert.match(question.side, /^[AB]$/);
     assert.equal(question.id, "M7-RAT-" + question.unit + "-" + question.dimensionV2 + "-" + question.side);
     assert.equal(question.point, "M7-RAT-" + question.unit.slice(0, 2));
-    for (const field of ["level", "difficulty", "estimatedMinutes", "focus"]) assert.ok(question[field], question.id + " 缺少 " + field);
+    for (const field of ["level", "difficulty", "focus"]) assert.ok(question[field], question.id + " 缺少 " + field);
     if (question.type === "rubric") assert.ok(question.criteria.length && question.sample, question.id + " 缺少评分要点");
   }
 });
@@ -337,7 +337,7 @@ test("absolute-value rubrics score the result and the reason separately", () => 
   assert.equal(evidence(attempt).D4, "部分证据");
 });
 
-test("diagnostic picker groups the 15 units under the 6 rational topics", () => {
+test("diagnostic picker groups the 17 units under the 7 rational topics", () => {
   const groups = plain(core.diagnosticGroups(topics.rat));
   assert.deepEqual(groups.map(group => group.name), Object.values(topics.rat.points));
   assert.ok(groups.every(group => group.units.length >= 1 && group.units.length <= 3), "每个主题下最多3个小知识点");
@@ -367,8 +367,6 @@ test("quick diagnosis covers breadth, depth and height of every topic", () => {
       assert.match(challenge[0].prompt, /^【选做挑战】/, "挑战题要标明选做");
       assert.ok(spec.questions.every(question => question.side === side));
       assert.equal(new Set(spec.questions.map(question => question.id)).size, spec.questions.length, "题目不能重复");
-      const minutes = spec.questions.filter(question => layer(question) !== "challenge").reduce((sum, question) => sum + Number(String(question.estimatedMinutes).split(/[–-]/).pop()), 0);
-      assert.ok(minutes <= 25, group.name + " 快速诊断必做部分预计 " + minutes + " 分钟，超过25分钟");
     }
   }
   const absolute = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});

@@ -5037,7 +5037,8 @@
         "M7-RAT-03": "相反数与绝对值",
         "M7-RAT-04": "有理数加减法",
         "M7-RAT-05": "乘除与乘方",
-        "M7-RAT-06": "混合运算与简便计算"
+        "M7-RAT-06": "混合运算与简便计算",
+        "M7-RAT-07": "科学记数法与近似数"
       },
       "practice": [
         {
@@ -10941,6 +10942,612 @@
             }
           ],
           "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D1-A",
+          "point": "M7-RAT-07",
+          "prompt": "写出用科学记数法表示大于10的正数时，a×10ⁿ中a和n的要求。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "1≤a<10，n为正整数。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：格式与系数边界；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D1",
+          "side": "A",
+          "focus": "格式与系数边界",
+          "level": "L1",
+          "difficulty": "基础",
+          "explanation": "考查：格式与系数边界。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D1-B",
+          "point": "M7-RAT-07",
+          "prompt": "判断12×10³是否为规范科学记数法，说明理由。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "不规范；系数12不满足1≤a<10。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：格式与系数边界；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D1",
+          "side": "B",
+          "focus": "格式与系数边界",
+          "level": "L1",
+          "difficulty": "基础",
+          "explanation": "考查：格式与系数边界。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D2-A",
+          "point": "M7-RAT-07",
+          "prompt": "解释为什么450000=4.5×10⁵，而不是4.5×10⁴。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "4.5乘100000，小数点右移五位，得到450000。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：指数与位值；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "指数与位值",
+          "level": "L2",
+          "difficulty": "中等",
+          "explanation": "考查：指数与位值。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D2-B",
+          "point": "M7-RAT-07",
+          "prompt": "解释为什么8.06×10⁶表示8060000。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "8.06乘1000000，小数点右移六位，得到8060000。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：指数与位值；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "指数与位值",
+          "level": "L2",
+          "difficulty": "中等",
+          "explanation": "考查：指数与位值。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D3-A",
+          "point": "M7-RAT-07",
+          "prompt": "把7200000写成科学记数法。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "7.2×10⁶。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：规范表示；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "规范表示",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "explanation": "考查：规范表示。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D3-B",
+          "point": "M7-RAT-07",
+          "prompt": "把305000写成科学记数法。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "3.05×10⁵。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：规范表示；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "规范表示",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "explanation": "考查：规范表示。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D4-A",
+          "point": "M7-RAT-07",
+          "prompt": "小明把58000写成58×10³，数值正确吗？格式正确吗？如何改正？",
+          "type": "rubric",
+          "max": 1,
+          "sample": "数值正确，格式不规范，改为5.8×10⁴。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：等值不等于规范；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "等值不等于规范",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "explanation": "考查：等值不等于规范。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D4-B",
+          "point": "M7-RAT-07",
+          "prompt": "小华把910000写成0.91×10⁶，判断数值和格式并改正。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "数值正确，格式不规范，改为9.1×10⁵。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：等值不等于规范；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "等值不等于规范",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "explanation": "考查：等值不等于规范。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D5-A",
+          "point": "M7-RAT-07",
+          "prompt": "两个仓库分别储存2.8×10⁵件和9.6×10⁴件物品。不全部展开，判断哪个更多，并解释。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "第一个更多；第一个至少10⁵，第二个小于10⁵。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：跨数量级或同量级比较；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "跨数量级或同量级比较",
+          "level": "L3–L4",
+          "difficulty": "中等",
+          "explanation": "考查：跨数量级或同量级比较。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D5-B",
+          "point": "M7-RAT-07",
+          "prompt": "某城市人口约7.2×10⁵，另一城市约7.9×10⁵，不展开比较并说明依据。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "第二个更多；指数相同，7.9>7.2。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：跨数量级或同量级比较；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "跨数量级或同量级比较",
+          "level": "L3–L4",
+          "difficulty": "中等",
+          "explanation": "考查：跨数量级或同量级比较。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D6-A",
+          "point": "M7-RAT-07",
+          "prompt": "一个正整数用规范科学记数法表示时指数为4，它可能有几位？给出一个例子。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "五位；例如12345=1.2345×10⁴。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：位数与指数逆向；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "位数与指数逆向",
+          "level": "L3–L4",
+          "difficulty": "中等",
+          "explanation": "考查：位数与指数逆向。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07a-D6-B",
+          "point": "M7-RAT-07",
+          "prompt": "一个六位正整数用规范科学记数法表示，指数必是多少？说明理由。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "5；六位正整数介于10⁵与10⁶之间。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：位数与指数逆向；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07a",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "位数与指数逆向",
+          "level": "L3–L4",
+          "difficulty": "中等",
+          "explanation": "考查：位数与指数逆向。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D1-A",
+          "point": "M7-RAT-07",
+          "prompt": "分别判断：班级实到42人；测量课桌长约1.2米。哪个是准确数，哪个是近似数？",
+          "type": "rubric",
+          "max": 1,
+          "sample": "42为准确数；约1.2米为近似数。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：准确数与近似数；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D1",
+          "side": "A",
+          "focus": "准确数与近似数",
+          "level": "L1",
+          "difficulty": "基础",
+          "explanation": "考查：准确数与近似数。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D1-B",
+          "point": "M7-RAT-07",
+          "prompt": "说明‘实际清点有18本书’与‘估计约200人’两条记录的准确或近似性质。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "18本是准确数；约200人是近似数。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：准确数与近似数；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D1",
+          "side": "B",
+          "focus": "准确数与近似数",
+          "level": "L1",
+          "difficulty": "基础",
+          "explanation": "考查：准确数与近似数。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D2-A",
+          "point": "M7-RAT-07",
+          "prompt": "2.50与2.5数值相等，作为测量近似数时精确程度有什么不同？",
+          "type": "rubric",
+          "max": 1,
+          "sample": "2.50精确到百分位，2.5精确到十分位；末尾0表示精确程度。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：末位与精确度；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "末位与精确度",
+          "level": "L2",
+          "difficulty": "中等",
+          "explanation": "考查：末位与精确度。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D2-B",
+          "point": "M7-RAT-07",
+          "prompt": "说明3.0与3.00作为测量近似数的末位及精确程度。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "3.0精确到十分位，3.00精确到百分位。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：末位与精确度；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "末位与精确度",
+          "level": "L2",
+          "difficulty": "中等",
+          "explanation": "考查：末位与精确度。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D3-A",
+          "point": "M7-RAT-07",
+          "prompt": "将8.746四舍五入到百分位。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "8.75。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：四舍五入及进位；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "四舍五入及进位",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "explanation": "考查：四舍五入及进位。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D3-B",
+          "point": "M7-RAT-07",
+          "prompt": "将5.963四舍五入到十分位。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "6.0。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：四舍五入及进位；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "四舍五入及进位",
+          "level": "L1–L3",
+          "difficulty": "基础",
+          "explanation": "考查：四舍五入及进位。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D4-A",
+          "point": "M7-RAT-07",
+          "prompt": "将1.996精确到百分位，有人写2，是否合适？说明理由并改正。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "不合适；应写2.00，保留百分位。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：进位与末尾零；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "进位与末尾零",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "explanation": "考查：进位与末尾零。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D4-B",
+          "point": "M7-RAT-07",
+          "prompt": "将9.97精确到十分位，有人写10，是否合适？说明理由并改正。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "不合适；应写10.0，保留十分位。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：进位与末尾零；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "进位与末尾零",
+          "level": "L2–L4",
+          "difficulty": "中等",
+          "explanation": "考查：进位与末尾零。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D5-A",
+          "point": "M7-RAT-07",
+          "prompt": "某地人口约3.6万，这个近似数精确到哪一位？说明理由。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "千位；0.1万=1000，6在千位。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：单位与科学记数法的精确度；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "单位与科学记数法的精确度",
+          "level": "L3–L4",
+          "difficulty": "提高",
+          "explanation": "考查：单位与科学记数法的精确度。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D5-B",
+          "point": "M7-RAT-07",
+          "prompt": "某工程长度约2.75×10⁴米，这个近似数精确到哪一位？说明理由。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "百位；0.01×10⁴=100，5在百位。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：单位与科学记数法的精确度；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "单位与科学记数法的精确度",
+          "level": "L3–L4",
+          "difficulty": "提高",
+          "explanation": "考查：单位与科学记数法的精确度。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D6-A",
+          "point": "M7-RAT-07",
+          "prompt": "一个正整数四舍五入到十位为120，原数最小和最大分别是多少？",
+          "type": "rubric",
+          "max": 1,
+          "sample": "最小115，最大124；115进到120，125进到130。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：从近似值反推范围；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "从近似值反推范围",
+          "level": "L3–L4",
+          "difficulty": "提高",
+          "explanation": "考查：从近似值反推范围。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D6-B",
+          "point": "M7-RAT-07",
+          "prompt": "一个正整数四舍五入到百位为500，原数最小和最大分别是多少？",
+          "type": "rubric",
+          "max": 1,
+          "sample": "最小450，最大549；550进到600。",
+          "criteria": [
+            {
+              "label": "正确完成题目要求：从近似值反推范围；有说理要求时须给出有效理由。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "从近似值反推范围",
+          "level": "L3–L4",
+          "difficulty": "提高",
+          "explanation": "考查：从近似值反推范围。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D7-A",
+          "point": "M7-RAT-07",
+          "prompt": "【选做挑战】某校活动人数实际为整数，甲报道约300人（精确到百位），乙报道约280人（精确到十位）。两种报道能同时正确吗？列出可能人数范围并解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "可以；甲允许250至349，乙允许275至284，交集275至284。",
+          "criteria": [
+            {
+              "label": "分别正确求出两个报道的可能整数范围",
+              "max": 1
+            },
+            {
+              "label": "正确求交集并说明能否同时成立",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "近似数逆向范围与条件交集",
+          "level": "L5",
+          "difficulty": "挑战",
+          "explanation": "考查范围交集与条件综合。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-RAT-07b-D7-B",
+          "point": "M7-RAT-07",
+          "prompt": "【选做挑战】某地树木数量为整数，甲称约1000棵（精确到百位），乙称约950棵（精确到十位）。两种报道能同时正确吗？列出可能数量范围并解释。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "可以；甲允许950至1049，乙允许945至954，交集950至954。",
+          "criteria": [
+            {
+              "label": "分别正确求出两个报道的可能整数范围",
+              "max": 1
+            },
+            {
+              "label": "正确求交集并说明能否同时成立",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "07b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "近似数逆向范围与条件交集",
+          "level": "L5",
+          "difficulty": "挑战",
+          "explanation": "考查范围交集与条件综合。",
+          "manualOnly": true
         }
       ],
       "diagnosticUnits": {
@@ -10958,7 +11565,9 @@
         "05b": "有理数除法",
         "05c": "有理数乘方",
         "06a": "混合运算",
-        "06b": "运算律"
+        "06b": "运算律",
+        "07a": "科学记数法",
+        "07b": "近似数与精确度"
       },
       "quickHeight": {
         "M7-RAT-01": "M7-RAT-01b-D5",
@@ -10966,7 +11575,8 @@
         "M7-RAT-03": "M7-RAT-03b-D5",
         "M7-RAT-04": "M7-RAT-04c-D5",
         "M7-RAT-05": "M7-RAT-05c-D5",
-        "M7-RAT-06": "M7-RAT-06b-D5"
+        "M7-RAT-06": "M7-RAT-06b-D5",
+        "M7-RAT-07": "M7-RAT-07b-D5"
       },
       "quickChallenge": {
         "M7-RAT-01": "M7-RAT-01a-D7",
@@ -10974,7 +11584,8 @@
         "M7-RAT-03": "M7-RAT-03b-D7",
         "M7-RAT-04": "M7-RAT-04c-D7",
         "M7-RAT-05": "M7-RAT-05c-D8",
-        "M7-RAT-06": "M7-RAT-06b-D8"
+        "M7-RAT-06": "M7-RAT-06b-D8",
+        "M7-RAT-07": "M7-RAT-07b-D7"
       },
       "thinking": {
         "01b-D4": {
