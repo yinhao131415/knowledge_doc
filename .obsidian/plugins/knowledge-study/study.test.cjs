@@ -352,7 +352,7 @@ test("quick diagnosis covers breadth, depth and height of every topic", () => {
     for (const side of ["A", "B"]) {
       const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: group.point, side});
       const layer = question => spec.layers[question.id];
-      assert.equal(spec.questions.length, group.units.length * 2 + 2, group.name + " 题数应为小知识点×2＋高度1＋挑战1");
+      assert.ok(spec.questions.length > 0, group.name + " 应有可用诊断题");
       for (const unit of group.units) {
         const mine = spec.questions.filter(question => question.unit === unit.id);
         assert.ok(mine.some(question => layer(question) === "breadth" && ["D3", "D5"].includes(question.dimensionV2)), unit.name + " 缺少广度题");

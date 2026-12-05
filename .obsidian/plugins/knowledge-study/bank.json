@@ -6364,11 +6364,15 @@
           "point": "M7-RAT-01",
           "prompt": "以校门为基准，东为正。甲在-6米，乙在+6米，解释为何距离相同但位置不同。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "甲、乙到校门的距离都是6米，所以距离相同；符号相反表示一个在校门东、一个在校门西，所以位置不同。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "同距6米",
+              "max": 1
+            },
+            {
+              "label": "方向相反",
               "max": 1
             }
           ],
@@ -6381,7 +6385,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：基准与方向。错因追问：基准与方向",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01a-D2-B",
@@ -6416,11 +6421,15 @@
           "point": "M7-RAT-01",
           "prompt": "甲海拔20米、乙海拔-5米。以甲为0，乙为多少？若改以乙为0，甲为多少？",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "以甲为0：乙比甲低25米，记为-25米；以乙为0：甲比乙高25米，记为+25米。参考点改变，表示随之改变，两地实际高度差不变。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "乙相对甲-25米",
+              "max": 1
+            },
+            {
+              "label": "甲相对乙+25米",
               "max": 1
             }
           ],
@@ -6433,18 +6442,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：换参考点。错因追问：换参考点",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01a-D5-B",
           "point": "M7-RAT-01",
           "prompt": "以楼层B为0，A在其上4层；改以A为0，B怎样表示？若C在B下2层，则C相对A如何表示？",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "以A为0：B在A下4层，记为-4层；C在B下2层，即在A下6层，记为-6层。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "B相对A-4层",
+              "max": 1
+            },
+            {
+              "label": "C相对A-6层",
               "max": 1
             }
           ],
@@ -6457,18 +6471,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：换参考点。错因追问：换参考点",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01b-D2-A",
           "point": "M7-RAT-01",
           "prompt": "为何-2.0与-2属于同一类数？说明整数与有理数关系。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "-2.0与-2数值相等，是同一个数，都是负整数；任何整数n都能写成n/1，所以整数都是有理数。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "等值且是负整数",
+              "max": 1
+            },
+            {
+              "label": "整数可写为分母1的分数",
               "max": 1
             }
           ],
@@ -6481,18 +6500,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：表示与数值混淆。错因追问：表示与数值混淆",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01b-D2-B",
           "point": "M7-RAT-01",
           "prompt": "为何6/3是整数？任意整数怎样写成分数？",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "6/3=6÷3=2，数值是整数，所以是整数；任何整数n都能写成n/1，如-5=-5/1。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "6/3=2",
+              "max": 1
+            },
+            {
+              "label": "任意整数n可写n/1",
               "max": 1
             }
           ],
@@ -6505,18 +6529,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：表示与数值混淆。错因追问：表示与数值混淆",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01b-D4-B",
           "point": "M7-RAT-01",
           "prompt": "有人认为分数形式的数一定不是整数。举反例并纠正。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "错误。反例：6/3=2是整数。纠正：是不是整数要看数值，不看书写形式。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "有效反例",
+              "max": 1
+            },
+            {
+              "label": "按数值而非形式分类",
               "max": 1
             }
           ],
@@ -6529,18 +6558,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：形式不决定数的类别。错因追问：形式不决定数的类别",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01b-D5-A",
           "point": "M7-RAT-01",
           "prompt": "写出一个正的非整数有理数、一个负整数，并各用两种不同形式表示。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "例如正的非整数1/2=0.5，负整数-3=-6/2。类型正确且两种形式等值即可。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "正非整数类型与等价表示",
+              "max": 1
+            },
+            {
+              "label": "负整数类型与等价表示",
               "max": 1
             }
           ],
@@ -6553,18 +6587,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：分类与等价表示。错因追问：分类与等价表示",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01b-D5-B",
           "point": "M7-RAT-01",
           "prompt": "写出一个负的非整数有理数、一个非负整数，分别用分数与小数形式表示。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "-1/4=-0.25、0=0/1=0.0。满足类型及等值即可。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "负非整数类型与等价表示",
+              "max": 1
+            },
+            {
+              "label": "非负整数类型与等价表示",
               "max": 1
             }
           ],
@@ -6577,7 +6616,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：分类与等价表示。错因追问：分类与等价表示",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-02a-D1-B",
@@ -7644,11 +7684,23 @@
           "point": "M7-RAT-04",
           "prompt": "复述同号、异号、与零相加的规则。",
           "type": "rubric",
-          "max": 1,
+          "max": 4,
           "sample": "同号两数相加，取相同的符号，绝对值相加；异号两数相加，取绝对值较大的数的符号，用较大的绝对值减较小的绝对值；互为相反数的两数相加得0；一个数加0仍得这个数。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "同号规则",
+              "max": 1
+            },
+            {
+              "label": "异号不等绝对值规则",
+              "max": 1
+            },
+            {
+              "label": "相反数和为零",
+              "max": 1
+            },
+            {
+              "label": "加零规则",
               "max": 1
             }
           ],
@@ -7661,7 +7713,8 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：符号规则及零的边界。错因追问：符号规则及零的边界",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04a-D1-B",
@@ -7697,11 +7750,15 @@
           "point": "M7-RAT-04",
           "prompt": "画数轴解释-4+7为何为3。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "从-4出发，加7表示向右移动7个单位：先移4个单位到0，再移3个单位到3，所以-4+7=3。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "从-4向右移动7单位",
+              "max": 1
+            },
+            {
+              "label": "正确终点3",
               "max": 1
             }
           ],
@@ -7714,7 +7771,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：方向模型。错因追问：方向模型",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04a-D2-B",
@@ -7749,11 +7807,19 @@
           "point": "M7-RAT-04",
           "prompt": "判断：两个异号数相加，结果一定为负。分别举和为正、零的反例。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "错误。和为正：-2+5=3；和为零：-2+2=0。异号相加取绝对值较大的数的符号，绝对值相等时和为0。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "正确判断",
+              "max": 1
+            },
+            {
+              "label": "正和反例",
+              "max": 1
+            },
+            {
+              "label": "零和反例",
               "max": 1
             }
           ],
@@ -7766,18 +7832,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：异号相加的符号与抵消。错因追问：异号相加的符号与抵消",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04a-D5-A",
           "point": "M7-RAT-04",
-          "prompt": "三次带符号位移为-4、+7、-6。能否调整计算顺序使计算更简单？解释终点是否改变。",
+          "prompt": "三次带符号位移为-4、+7、-6。若这些位移可以调整先后顺序，怎样计算总位移更方便？说明总位移是否改变及理由。",
           "type": "rubric",
-          "max": 1,
-          "sample": "能。先算(-4)+(-6)=-10，再加7得-3；按原顺序也得-3。依据加法交换律、结合律，调整顺序后终点不变，都是-3。",
+          "max": 3,
+          "sample": "先算(-4)+(-6)=-10，再加7得-3；加法交换律和结合律保证总位移不变。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "有效重排",
+              "max": 1
+            },
+            {
+              "label": "总位移-3",
+              "max": 1
+            },
+            {
+              "label": "说明依据",
               "max": 1
             }
           ],
@@ -7790,18 +7865,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：表达与运算结构。错因追问：表达与运算结构",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04a-D5-B",
           "point": "M7-RAT-04",
           "prompt": "一笔余额变化+2.5、-3.8、-2.5，选择先抵消的计算顺序并说明依据。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "先把+2.5与-2.5相加得0，再加-3.8，结果为-3.8。依据加法交换律、结合律，先结合互为相反数的两数。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "配对抵消",
+              "max": 1
+            },
+            {
+              "label": "结果-3.8",
+              "max": 1
+            },
+            {
+              "label": "运算律或等价依据",
               "max": 1
             }
           ],
@@ -7814,7 +7898,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：表达与运算结构。错因追问：表达与运算结构",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04b-D1-A",
@@ -7874,11 +7959,15 @@
           "point": "M7-RAT-04",
           "prompt": "用加法逆运算解释3-(-4)=7。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "减法是加法的逆运算：3-(-4)求的是“哪个数加上-4等于3”。因为7+(-4)=3，所以3-(-4)=7。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "解释逆运算含义",
+              "max": 1
+            },
+            {
+              "label": "用7+(-4)=3检验",
               "max": 1
             }
           ],
@@ -7891,7 +7980,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：逆运算。错因追问：逆运算",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04b-D2-B",
@@ -7922,11 +8012,15 @@
           "point": "M7-RAT-04",
           "prompt": "判断：减去负数一定使结果变小；举反例。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "错误。减去负数等于加上它的相反数（正数），结果变大。反例：2-(-3)=5，5>2。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "正确判断",
+              "max": 1
+            },
+            {
+              "label": "有效反例",
               "max": 1
             }
           ],
@@ -7939,18 +8033,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：减负数。错因追问：减负数",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04b-D5-A",
           "point": "M7-RAT-04",
           "prompt": "气温由-2℃变到-7℃，净变化多少？写出减法与相加检验。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "净变化=-7-(-2)=-7+2=-5℃，即下降5℃；检验：-2+(-5)=-7。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "减法列式及结果",
+              "max": 1
+            },
+            {
+              "label": "加法检验",
               "max": 1
             }
           ],
@@ -7963,18 +8062,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：变化量。错因追问：变化量",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04b-D5-B",
           "point": "M7-RAT-04",
           "prompt": "某水位记录的旧基准下起点为-6米、终点为-1米。若新基准比旧基准高2米，求新坐标并分别用新旧坐标计算净变化，解释结果。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "新坐标=旧坐标-2：起点-8米，终点-3米。旧坐标净变化-1-(-6)=+5米，新坐标净变化-3-(-8)=+5米。两个坐标同时减2，差不变，净变化与基准无关。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "新坐标",
+              "max": 1
+            },
+            {
+              "label": "新旧净变化均为+5",
+              "max": 1
+            },
+            {
+              "label": "说明差不变",
               "max": 1
             }
           ],
@@ -7987,7 +8095,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：变化量。错因追问：变化量",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04b-D6-A",
@@ -8050,11 +8159,23 @@
           "point": "M7-RAT-04",
           "prompt": "解释起点、净变化、最终位置、累计移动量四者的区别。用从0向右4再向左3举例。",
           "type": "rubric",
-          "max": 1,
+          "max": 4,
           "sample": "起点0；最终位置0+4-3=1；净变化=终点-起点=+1；累计移动量=4+3=7。净变化只看起止位置，累计移动量看走过的总路程。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "起点及终点",
+              "max": 1
+            },
+            {
+              "label": "净变化+1",
+              "max": 1
+            },
+            {
+              "label": "累计7",
+              "max": 1
+            },
+            {
+              "label": "说明净变化与总路程的区别",
               "max": 1
             }
           ],
@@ -8067,7 +8188,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：混淆净量与累计。错因追问：混淆净量与累计",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04c-D2-B",
@@ -8102,11 +8224,15 @@
           "point": "M7-RAT-04",
           "prompt": "判断：温度从-5升至1再降至-5，累计变化是0。说明。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "错误。从-5升到1上升6℃，再降到-5下降6℃：净变化为0℃，累计变化为6+6=12℃，不是0。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "判断错误及净变化0",
+              "max": 1
+            },
+            {
+              "label": "累计12及依据",
               "max": 1
             }
           ],
@@ -8119,18 +8245,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：净变化与累计。错因追问：净变化与累计",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04c-D4-B",
           "point": "M7-RAT-04",
           "prompt": "账户先收入10再支出10，是否可以说没有发生收支？区分净变化与累计金额。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "不能。净变化(+10)+(-10)=0元，但累计收支金额10+10=20元，确实发生了收支。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "判断不能及净变化0",
+              "max": 1
+            },
+            {
+              "label": "累计20及依据",
               "max": 1
             }
           ],
@@ -8143,18 +8274,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：净变化与累计。错因追问：净变化与累计",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04c-D5-A",
           "point": "M7-RAT-04",
           "prompt": "一台电梯起于-2层，记录依次为上3层、下4层、上2层。用表格写每段结束位置，再用一个算式求总变化。假定有0层。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "上3层后在1层，下4层后在-3层，上2层后在-1层；总变化(+3)+(-4)+(+2)=+1层，也可用-1-(-2)=+1层检验。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "每段位置",
+              "max": 1
+            },
+            {
+              "label": "总变化算式与结果",
               "max": 1
             }
           ],
@@ -8167,18 +8303,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：表格与算式互换、参考点变化。错因追问：表格与算式互换、参考点变化",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04c-D5-B",
           "point": "M7-RAT-04",
           "prompt": "水位记录表：起点-3米，第一次结束1米，第二次结束-2米。由位置反推两次带符号变化，写出净变化及累计变化。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "第一次变化1-(-3)=+4米，第二次变化-2-1=-3米；净变化(+4)+(-3)=+1米，可用-2-(-3)=+1检验；累计变化4+3=7米。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "两次带符号变化",
+              "max": 1
+            },
+            {
+              "label": "净变化",
+              "max": 1
+            },
+            {
+              "label": "累计变化",
               "max": 1
             }
           ],
@@ -8191,18 +8336,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：表格与算式互换、参考点变化。错因追问：表格与算式互换、参考点变化",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04c-D6-A",
           "point": "M7-RAT-04",
-          "prompt": "账户经过+6、-9两次变化后余额为-2，求初始余额（允许负数）。",
+          "prompt": "账户经过+6、-9两次变化后余额为-2，求初始余额（允许负数），写出倒推过程。",
           "type": "rubric",
-          "max": 1,
-          "sample": "设初始余额为x元，x+6+(-9)=-2，x=-2-6+9=1，初始余额1元；检验1+6-9=-2。",
+          "max": 2,
+          "sample": "从-2倒推：-2+9-6=1元；或列式x+6-9=-2，得x=1。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "倒推或列式",
+              "max": 1
+            },
+            {
+              "label": "结果1",
               "max": 1
             }
           ],
@@ -8215,18 +8365,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：逆向建模。错因追问：逆向建模",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-04c-D6-B",
           "point": "M7-RAT-04",
-          "prompt": "水位先降4再升7，最后-1，求起点。",
+          "prompt": "水位先降4再升7，最后-1，求起点并写出倒推过程。",
           "type": "rubric",
-          "max": 1,
-          "sample": "设起点为x米，x-4+7=-1，x=-1-7+4=-4，起点-4米；检验-4-4+7=-1。",
+          "max": 2,
+          "sample": "-1-7+4=-4；或列式x-4+7=-1，得x=-4。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "倒推或列式",
+              "max": 1
+            },
+            {
+              "label": "结果-4",
               "max": 1
             }
           ],
@@ -8239,18 +8394,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：逆向建模。错因追问：逆向建模",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05a-D1-A",
           "point": "M7-RAT-05",
           "prompt": "复述两数相乘的符号及绝对值规则。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "两数相乘，同号得正，异号得负，并把绝对值相乘；任何数与0相乘都得0。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "同号异号符号",
+              "max": 1
+            },
+            {
+              "label": "绝对值相乘",
+              "max": 1
+            },
+            {
+              "label": "乘零规则",
               "max": 1
             }
           ],
@@ -8263,7 +8427,8 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：两因数规则与零。错因追问：两因数规则与零",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05a-D1-B",
@@ -8299,11 +8464,19 @@
           "point": "M7-RAT-05",
           "prompt": "用分配律解释(-3)×(-2)=6：已知(-3)×2=-6。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "(-3)×[2+(-2)]=(-3)×0=0；用分配律展开得(-3)×2+(-3)×(-2)=0，即-6+(-3)×(-2)=0，所以(-3)×(-2)=6。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "构造和为零",
+              "max": 1
+            },
+            {
+              "label": "分配律展开",
+              "max": 1
+            },
+            {
+              "label": "推出乘积6",
               "max": 1
             }
           ],
@@ -8316,7 +8489,12 @@
           "difficulty": "提高",
           "estimatedMinutes": "3–4",
           "explanation": "考查：负负得正。错因追问：负负得正",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3",
+          "prerequisites": [
+            "乘法分配律",
+            "相反数之和为零"
+          ]
         },
         {
           "id": "M7-RAT-05a-D2-B",
@@ -8344,18 +8522,26 @@
           "difficulty": "提高",
           "estimatedMinutes": "3–4",
           "explanation": "考查：负负得正。错因追问：负负得正",
-          "manualOnly": true
+          "manualOnly": true,
+          "prerequisites": [
+            "乘法分配律",
+            "相反数之和为零"
+          ]
         },
         {
           "id": "M7-RAT-05a-D4-A",
           "point": "M7-RAT-05",
           "prompt": "判断：三个数相乘，只要有负数积就一定为负；给反例。",
           "type": "rubric",
-          "max": 1,
-          "sample": "错误。反例：(-1)×(-2)×3=6，积为正（含0时积为0）。积的符号由负因数个数决定：奇数个为负，偶数个为正。",
+          "max": 2,
+          "sample": "错误。例如(-1)×(-2)×3=6；若有零因数，积为0。各因数均非零时，负因数奇数个积为负、偶数个积为正。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "判断错误",
+              "max": 1
+            },
+            {
+              "label": "有效反例",
               "max": 1
             }
           ],
@@ -8368,18 +8554,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：负因数奇偶及零。错因追问：负因数奇偶及零",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05a-D4-B",
           "point": "M7-RAT-05",
           "prompt": "判断：四个数中三个负数，积必为负。若缺少非零条件，举反例。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "错误（缺少非零条件时）。反例：(-1)×(-2)×(-3)×0=0，不是负数。四个数都不为0时，三个负因数的积才一定为负。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "判断缺条件",
+              "max": 1
+            },
+            {
+              "label": "零因数反例",
               "max": 1
             }
           ],
@@ -8392,18 +8583,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：负因数奇偶及零。错因追问：负因数奇偶及零",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05a-D5-B",
           "point": "M7-RAT-05",
           "prompt": "机器人每次逆向移动1.5米，连续4次。以向前为正写乘法式；若改以逆向为正，净变化怎样表示？实际移动是否改变？",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "以向前为正：4×(-1.5)=-6米；改以逆向为正：4×(+1.5)=+6米。符号随规定的正方向改变，机器人实际运动（逆向共6米）不变。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "原方向列式与结果",
+              "max": 1
+            },
+            {
+              "label": "新方向表示",
+              "max": 1
+            },
+            {
+              "label": "实际运动不变",
               "max": 1
             }
           ],
@@ -8416,18 +8616,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：有向重复运动和参考方向改变。错因追问：有向重复运动和参考方向改变",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05b-D1-A",
           "point": "M7-RAT-05",
           "prompt": "复述有理数除法转乘法的规则，说明何时能取倒数。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "除以一个不为0的数，等于乘这个数的倒数：a÷b=a×(1/b)，b≠0。0没有倒数，所以除数不能为0。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "非零除数转乘倒数",
+              "max": 1
+            },
+            {
+              "label": "零无倒数",
               "max": 1
             }
           ],
@@ -8440,7 +8645,8 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：除法转化规则及非零条件。错因追问：除法转化规则及非零条件",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05b-D1-B",
@@ -8476,11 +8682,15 @@
           "point": "M7-RAT-05",
           "prompt": "解释(-12)÷(-3)=4，并用乘法检验。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "除法是乘法的逆运算：(-12)÷(-3)求“哪个数乘-3得-12”；因为4×(-3)=-12，所以商为4。也可按同号得正、12÷3=4。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "逆运算含义",
+              "max": 1
+            },
+            {
+              "label": "乘法检验",
               "max": 1
             }
           ],
@@ -8493,7 +8703,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：除法逆运算。错因追问：除法逆运算",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05b-D2-B",
@@ -8522,13 +8733,13 @@
         {
           "id": "M7-RAT-05b-D3-B",
           "point": "M7-RAT-05",
-          "prompt": "计算(-3/8)÷(9/16)并写出转化步骤。",
+          "prompt": "计算(-3/8)÷(9/16)。",
           "type": "rubric",
           "max": 1,
-          "sample": "(-3/8)÷(9/16)=(-3/8)×(16/9)=-(3×16)/(8×9)=-2/3。",
+          "sample": "-2/3。可乘倒数16/9。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "结果正确",
               "max": 1
             }
           ],
@@ -8541,7 +8752,8 @@
           "difficulty": "基础",
           "estimatedMinutes": "1–3",
           "explanation": "考查：倒数方向及分数。错因追问：倒数方向及分数",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05b-D4-B",
@@ -8577,11 +8789,19 @@
           "point": "M7-RAT-05",
           "prompt": "某地气温4小时净下降6℃，每小时变化相同。列除法式，解释商的符号，并用乘法检验。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "(-6)÷4=-1.5℃/小时；异号相除得负，负表示每小时下降1.5℃；检验4×(-1.5)=-6。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "列式与结果",
+              "max": 1
+            },
+            {
+              "label": "符号解释",
+              "max": 1
+            },
+            {
+              "label": "乘法检验",
               "max": 1
             }
           ],
@@ -8594,18 +8814,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：实际量与有理数除法；由平均变化转向求持续时间。错因追问：实际量与有理数除法；由平均变化转向求持续时间",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05b-D5-B",
           "point": "M7-RAT-05",
           "prompt": "一段水位净变化-7.5米，每小时净变化-1.5米，持续多少小时？为什么商为正？",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "(-7.5)÷(-1.5)=5小时。两个负数相除，同号得正；总变化和每小时变化都是下降方向，所以经过的时间为正。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "列式与结果",
+              "max": 1
+            },
+            {
+              "label": "符号解释",
               "max": 1
             }
           ],
@@ -8618,18 +8843,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：实际量与有理数除法；由平均变化转向求持续时间。错因追问：实际量与有理数除法；由平均变化转向求持续时间",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05c-D1-A",
           "point": "M7-RAT-05",
           "prompt": "说出(-2)³的底数、指数和乘方意义。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "底数-2，指数3；(-2)³表示3个-2相乘：(-2)×(-2)×(-2)。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "底数",
+              "max": 1
+            },
+            {
+              "label": "指数",
+              "max": 1
+            },
+            {
+              "label": "乘积表达",
               "max": 1
             }
           ],
@@ -8642,18 +8876,27 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：底数和指数。错因追问：底数和指数",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05c-D1-B",
           "point": "M7-RAT-05",
           "prompt": "说出(-5)²的底数、指数并写成乘积。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "-5、2，(-5)(-5)。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "底数",
+              "max": 1
+            },
+            {
+              "label": "指数",
+              "max": 1
+            },
+            {
+              "label": "乘积表达",
               "max": 1
             }
           ],
@@ -8666,18 +8909,23 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：底数和指数。错因追问：底数和指数",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05c-D2-A",
           "point": "M7-RAT-05",
           "prompt": "解释负数偶次幂为正、奇次幂为负（指数为正整数）。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "负数的n次幂是n个负因数相乘。负因数个数为偶数时，两两相乘为正，积为正；为奇数时，还剩一个负因数，积为负。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "偶数个负因数配对",
+              "max": 1
+            },
+            {
+              "label": "奇数个剩一负因数",
               "max": 1
             }
           ],
@@ -8690,18 +8938,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：符号原理。错因追问：符号原理",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05c-D2-B",
           "point": "M7-RAT-05",
           "prompt": "为何(-3)⁴与(-3)⁵符号不同？用因数个数解释。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "(-3)⁴有4个负因数，偶数个，积为正；(-3)⁵有5个负因数，奇数个，积为负。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "四次幂正及理由",
+              "max": 1
+            },
+            {
+              "label": "五次幂负及理由",
               "max": 1
             }
           ],
@@ -8714,18 +8967,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：符号原理。错因追问：符号原理",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05c-D5-A",
           "point": "M7-RAT-05",
           "prompt": "不求具体大数，判断(-2)¹⁰⁰与-2¹⁰⁰谁大，解释依据。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "(-2)¹⁰⁰大。(-2)¹⁰⁰是100个-2相乘，偶数个负因数，为正；-2¹⁰⁰是2¹⁰⁰的相反数，为负；正数大于负数。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "大小判断",
+              "max": 1
+            },
+            {
+              "label": "括号和奇偶依据",
               "max": 1
             }
           ],
@@ -8738,18 +8996,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：结构判断而非大数计算。错因追问：结构判断而非大数计算",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05c-D5-B",
           "point": "M7-RAT-05",
           "prompt": "不计算具体幂值，将(-3)⁷、(-3)⁸、-3⁸分成正、负两组，再说明为什么后两式符号不同。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "正：(-3)⁸；负：(-3)⁷、-3⁸。(-3)⁸的底数是-3，8个负因数，积为正；-3⁸的底数是3，先算3⁸再取相反数，为负。括号决定负号是否属于底数。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "分类正确",
+              "max": 1
+            },
+            {
+              "label": "括号及底数解释",
               "max": 1
             }
           ],
@@ -8762,18 +9025,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：结构判断而非大数计算。错因追问：结构判断而非大数计算",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05c-D6-A",
           "point": "M7-RAT-05",
           "prompt": "若一个有理数平方为9，写出所有可能值；若立方为-27呢？",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "平方为9：3或-3，因为3²=(-3)²=9；立方为-27：只有-3，因为正数的立方为正、0的立方为0。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "平方两解",
+              "max": 1
+            },
+            {
+              "label": "立方唯一解",
               "max": 1
             }
           ],
@@ -8786,22 +9054,23 @@
           "difficulty": "提高",
           "estimatedMinutes": "3–4",
           "explanation": "考查：逆向解的完整性。错因追问：逆向解的完整性",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-05c-D6-B",
           "point": "M7-RAT-05",
-          "prompt": "若平方为25且立方为正，求这个数；若立方为-8，求该数。",
+          "prompt": "若平方为25，写出所有可能值；若立方为-8，求该数。",
           "type": "rubric",
           "max": 2,
-          "sample": "5；-2。平方25的候选为±5，立方为正排除-5。",
+          "sample": "平方为25的数是5、-5；立方为-8的数是-2。",
           "criteria": [
             {
-              "label": "第一问正确",
+              "label": "平方两解完整",
               "max": 1
             },
             {
-              "label": "第二问正确",
+              "label": "立方正确",
               "max": 1
             }
           ],
@@ -8814,18 +9083,27 @@
           "difficulty": "提高",
           "estimatedMinutes": "3–4",
           "explanation": "考查：逆向解的完整性。错因追问：逆向解的完整性",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-06a-D1-A",
           "point": "M7-RAT-06",
           "prompt": "复述括号、乘方、乘除、加减的优先级及同级顺序。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "括号优先、乘方、乘除、加减；同级从左到右",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "括号与乘方顺序",
+              "max": 1
+            },
+            {
+              "label": "乘除优先于加减",
+              "max": 1
+            },
+            {
+              "label": "同级从左到右",
               "max": 1
             }
           ],
@@ -8838,18 +9116,23 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：顺序。错因追问：顺序",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-06a-D1-B",
           "point": "M7-RAT-06",
           "prompt": "说明8-3+2与12÷3×2应先做哪一步及依据。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "8-3+2先算8-3，加减同级从左往右；12÷3×2先算12÷3，乘除同级从左往右。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "加减顺序及依据",
+              "max": 1
+            },
+            {
+              "label": "乘除顺序及依据",
               "max": 1
             }
           ],
@@ -8862,18 +9145,23 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：顺序。错因追问：顺序",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-06a-D2-B",
           "point": "M7-RAT-06",
           "prompt": "解释为何24÷(3×2)与24÷3×2不同，分别计算。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "24÷(3×2)=24÷6=4，先算括号；24÷3×2=8×2=16，乘除同级从左往右。括号改变了运算顺序，所以结果不同。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "两个结果",
+              "max": 1
+            },
+            {
+              "label": "顺序差异解释",
               "max": 1
             }
           ],
@@ -8886,18 +9174,23 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：括号与层级。错因追问：括号与层级",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-06a-D4-B",
           "point": "M7-RAT-06",
           "prompt": "判断：20-6+2=20-(6+2)，纠正并说明。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "错误。20-6+2=14+2=16，加减同级从左往右；20-(6+2)=12。若要加括号，应写成20-(6-2)=16。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "判断并纠正",
+              "max": 1
+            },
+            {
+              "label": "运算顺序依据",
               "max": 1
             }
           ],
@@ -8910,18 +9203,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：同级顺序。错因追问：同级顺序",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-06a-D5-B",
           "point": "M7-RAT-06",
           "prompt": "账户余额-12元，连续3天每天收入5元并支出4元。有人列式-12+3×5-4，判断是否符合题意，写出正确综合算式及结果。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "原式只计一次支出，不符合每天支出4元；正确为-12+3×(5-4)=-9元。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "指出遗漏两天支出",
+              "max": 1
+            },
+            {
+              "label": "正确综合式",
+              "max": 1
+            },
+            {
+              "label": "结果-9",
               "max": 1
             }
           ],
@@ -8934,18 +9236,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：文字转算式。错因追问：文字转算式",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-06b-D1-A",
           "point": "M7-RAT-06",
           "prompt": "分别写出加法交换、结合律及乘法分配律的字母表达式。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "a+b=b+a；(a+b)+c=a+(b+c)；a(b+c)=ab+ac",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "加法交换律",
+              "max": 1
+            },
+            {
+              "label": "加法结合律",
+              "max": 1
+            },
+            {
+              "label": "分配律",
               "max": 1
             }
           ],
@@ -8958,18 +9269,27 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：法则识记。错因追问：法则识记",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-06b-D1-B",
           "point": "M7-RAT-06",
-          "prompt": "写出乘法交换、结合律及乘法对减法的分配律。",
+          "prompt": "写出加法交换律、加法结合律及乘法对减法的分配律的字母表达式。",
           "type": "rubric",
-          "max": 1,
-          "sample": "ab=ba；(ab)c=a(bc)；a(b-c)=ab-ac。",
+          "max": 3,
+          "sample": "x+y=y+x；(x+y)+z=x+(y+z)；x(y-z)=xy-xz。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "加法交换律",
+              "max": 1
+            },
+            {
+              "label": "加法结合律",
+              "max": 1
+            },
+            {
+              "label": "分配律",
               "max": 1
             }
           ],
@@ -8982,7 +9302,8 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：法则识记。错因追问：法则识记",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-06b-D2-B",
@@ -9021,11 +9342,19 @@
           "point": "M7-RAT-06",
           "prompt": "不逐项乘出结果，计算48×(-25)+52×(-25)，说明如何发现共同结构并选择运算律。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "两项都含因数-25，逆用乘法分配律：48×(-25)+52×(-25)=(48+52)×(-25)=100×(-25)=-2500。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "识别公共因数",
+              "max": 1
+            },
+            {
+              "label": "逆用分配律",
+              "max": 1
+            },
+            {
+              "label": "结果-2500",
               "max": 1
             }
           ],
@@ -9038,7 +9367,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：由拆分因数转为提取共同因数。错因追问：由拆分因数转为提取共同因数",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01a-D1-A",
@@ -9175,7 +9505,7 @@
         {
           "id": "M7-RAT-01a-D4-B",
           "point": "M7-RAT-01",
-          "prompt": "举一个0不是没有实际意义的生活例子，并解释。",
+          "prompt": "判断：0一定表示什么都没有。举生活中的反例，并解释零的意义。",
           "max": 2,
           "diagnostic": true,
           "unit": "01a",
@@ -9188,18 +9518,19 @@
           "sourceRef": "M7-RAT-01-P16（举例并解释零作为基准）",
           "explanation": "辨析正负号的意义与零的边界",
           "type": "rubric",
-          "sample": "如0℃是温度基准，不表示没有温度。",
+          "sample": "错误。例如0℃是温标的一个基准，不表示没有温度。",
           "criteria": [
             {
-              "label": "合理例子",
+              "label": "判断",
               "max": 1
             },
             {
-              "label": "解释零的意义",
+              "label": "有效反例及解释",
               "max": 1
             }
           ],
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc3"
         },
         {
           "id": "M7-RAT-01b-D1-A",
@@ -10936,7 +11267,8 @@
               "max": 1
             }
           ],
-          "manualOnly": true
+          "manualOnly": true,
+          "comparison": "transfer"
         },
         {
           "id": "M7-RAT-05c-D8-B",
@@ -10964,7 +11296,8 @@
               "max": 1
             }
           ],
-          "manualOnly": true
+          "manualOnly": true,
+          "comparison": "transfer"
         },
         {
           "id": "M7-RAT-06b-D8-A",
