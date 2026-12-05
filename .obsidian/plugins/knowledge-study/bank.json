@@ -12097,6 +12097,12 @@
           "stage": "L5",
           "title": "策略优化：配对与分组",
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/04-整体与分解.md#l5-综合与创新策略优化"
+        },
+        "07b-D7": {
+          "type": "逻辑推理",
+          "stage": "L5",
+          "title": "分类讨论：分别求范围，再筛选共同条件",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
         }
       }
     },

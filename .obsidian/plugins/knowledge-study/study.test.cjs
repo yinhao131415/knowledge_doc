@@ -383,7 +383,7 @@ test("quick result reports breadth, depth and height separately", () => {
   const attempt = core.makeAttempt(spec, Object.fromEntries(spec.questions.map(question => [question.id, "作答"])));
   for (const question of spec.questions) attempt.marks[question.id] = {score: spec.layers[question.id] === "breadth" ? question.max : 0, source: "manual"};
   assert.deepEqual(plain(core.quickLayers(attempt)).map(entry => [entry.name, entry.status]),
-    [["广度", "本次通过"], ["深度", "需补学"], ["高度", "需补学"], ["挑战（选做）", "需补学"]]);
+    [["广度", "本次通过"], ["深度", "需补学"], ["变式提高", "需补学"], ["高度（选做挑战）", "需补学"]]);
   // 挑战题留空或做错，都不影响小知识点的判断。
   const easy = core.makeAttempt(spec, Object.fromEntries(spec.questions.filter(q => spec.layers[q.id] !== "challenge").map(q => [q.id, "作答"])));
   for (const question of spec.questions) if (spec.layers[question.id] !== "challenge") easy.marks[question.id] = {score: question.max, source: "manual"};
@@ -444,4 +444,21 @@ test("result suggests DeepMind only for reviewed questions that were missed", ()
   assert.deepEqual(links.map(link => [link.type, link.stage, link.units]), [["逻辑推理", "L5", ["绝对值"]]]);
   const blank = core.makeAttempt(spec, {});
   assert.equal(core.thinkingSuggestions(blank, topics.rat).length, 0, "留空的题不提示");
+});
+
+
+test("diagnostic records preserve the question and scoring snapshot", () => {
+  const spec = core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "A", dim: "D4"});
+  const record = core.makeAttempt(spec, {[spec.questions[0].id]: "作答"});
+  const item = record.items[0];
+  assert.ok(item.questionSnapshot);
+  assert.equal(item.questionSnapshot.prompt, spec.questions[0].prompt);
+  assert.equal(item.questionSnapshot.max, item.max);
+  assert.notEqual(item.questionSnapshot, spec.questions[0]);
+});
+
+test("unanswered quick diagnosis is not mistaken for a knowledge gap", () => {
+  const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
+  const record = core.makeAttempt(spec, {});
+  assert.ok(core.quickSummary(record, topics.rat).every(entry => entry.status === "未作答" && !entry.followUp));
 });

@@ -236,7 +236,7 @@ function studyPlan(topic, attempts, day = today()) {
 
 function diagnosticPlan(topic, attempts) {
   const records = attempts.filter(record => record.topic === topic.key && record.kind === "diagnostic");
-  const pending = records.findLast(record => grade(record).pending);
+  const pending = records.findLast(record => grade(record).pending && record.items.some(item => item.questionSnapshot && item.answer && !record.marks[item.id]));
   if (pending) return {kind: "result", record: pending, detail: "上次诊断还有主观题等待核对，核对后就能看到证据。"};
   if (!records.length) return {kind: "start", detail: "先选一个主题做快速诊断，看看哪些小知识点需要补学。"};
   return {kind: "continue", detail: "按上次诊断补学没过的小知识点，隔几天再用复测题独立检验。"};
@@ -294,7 +294,7 @@ const QUICK = "quick";
 // 快速诊断分三层：广度＝每个小知识点一道基础应用（缺则变式应用）；
 // 深度＝每个小知识点一道逆向推理（缺则边界辨析）；高度＝每个主题一道非同构变式应用（题库 quickHeight 指定）；
 // 挑战＝每个主题一道选做的综合迁移或探索论证题（题库 quickChallenge 指定），单列显示，不计入小知识点判断。
-const QUICK_LAYERS = {breadth: "广度", depth: "深度", height: "高度", challenge: "挑战（选做）"};
+const QUICK_LAYERS = {breadth: "广度", depth: "深度", height: "变式提高", challenge: "高度（选做挑战）"};
 
 function diagnosticSlot(topic, unit, side, dimensions) {
   for (const dimension of dimensions) {
@@ -359,7 +359,7 @@ function quickSummary(record, topic) {
   const order = [...new Set(record.items.filter(item => item.layer !== "challenge").map(item => item.unit))];
   return order.map(unit => {
     const status = evidenceStatus(record, record.items.filter(item => item.unit === unit && item.layer !== "challenge"));
-    return {unit, name: topic.diagnosticUnits?.[unit] || unit, status, followUp: status !== "本次通过" && status !== "待核对"};
+    return {unit, name: topic.diagnosticUnits?.[unit] || unit, status, followUp: status === "部分证据" || status === "需补学"};
   });
 }
 
@@ -367,7 +367,7 @@ function makeAttempt(spec, answers) {
   const items = spec.questions.map(question => {
     const {id, point, dimension, dimensionV2, unit, max} = question;
     const layer = spec.layers?.[id];
-    return {id, point, dimension, dimensionV2, unit, max, ...(layer ? {layer} : {}), answer: answers[id]?.trim() || ""};
+    return {id, point, dimension, dimensionV2, unit, max, ...(layer ? {layer} : {}), ...(spec.kind === "diagnostic" ? {questionSnapshot: JSON.parse(JSON.stringify(question))} : {}), answer: answers[id]?.trim() || ""};
   });
   const marks = {};
   for (const item of items) {
@@ -727,11 +727,11 @@ class StudySession extends Modal {
       for(const entry of rows) list.createEl("li",{text:entry.name+"："+entry.status});
       const next = rows.filter(entry => entry.followUp);
       if (next.length) {
-        summary.createEl("p",{text:"下面的小知识点建议继续做完整诊断（不重复刚做过的题）：",cls:"ks-muted"});
+        summary.createEl("p",{text:"以下知识点可按需要补学或继续诊断（不重复刚做过的题）：",cls:"ks-muted"});
         const buttons = summary.createDiv({cls:"ks-actions"});
         for (const entry of next) action(buttons, "继续诊断：" + entry.name, () => plugin.openSession(makeSession(topic, "diagnostic", {unit: entry.unit, side: record.side, dim: "core", exclude: record.items.map(item => item.id)})));
-      } else if (!result.pending) {
-        summary.createEl("p",{text:"各小知识点本次都通过，约一周后可做一次快速复测。",cls:"ks-muted"});
+      } else if (!result.pending && rows.every(entry => entry.status === "本次通过")) {
+        summary.createEl("p",{text:"本次所测内容通过。之后可用未见题或学校独立作答按需复查。",cls:"ks-muted"});
       }
     } else if (record.kind === "diagnostic") {
       const list=summary.createEl("ul",{cls:"ks-dimensions",attr:{"aria-label":"八维作答证据"}});
@@ -768,7 +768,7 @@ class StudySession extends Modal {
     contentEl.createEl("h3", {text: "逐题反馈"});
     const review = contentEl.createDiv({cls: "ks-questions"});
     record.items.forEach((item, index) => {
-      const question = topic.questions[item.id];
+      const question = item.questionSnapshot || topic.questions[item.id];
       const mark = record.marks[item.id];
       const label = {ai: " · AI 初评", manual: " · 已按细则核对", blank: " · 留空"}[mark?.source] || "";
       const detail = review.createEl("details", {cls: "ks-question ks-answer"});
@@ -784,7 +784,9 @@ class StudySession extends Modal {
       body.createEl("blockquote", {text: reference(question)});
       if (question.explanation) body.createEl("p", {text: question.explanation});
       if (mark?.feedback) body.createEl("p", {text: mark.feedback});
-      if (question.type === "rubric" && item.answer) this.renderReview(body, record, question, mark);
+      if (record.kind === "diagnostic" && !item.questionSnapshot) {
+        body.createEl("p", {text: "历史记录未保存原题快照；当前题库可能已修订。保留原分数，不使用新细则重判。", cls: "ks-muted"});
+      } else if (question.type === "rubric" && item.answer) this.renderReview(body, record, question, mark);
     });
     const buttons = contentEl.createDiv({cls: "ks-actions"});
     action(buttons, "返回学习空间", () => this.close(), true);
@@ -1083,7 +1085,7 @@ class KnowledgeStudy extends Plugin {
   renderDiagnostic(parent, topic = this.topics.rat, wrap = true) {
     const area = parent.createDiv({cls: wrap ? "ks-card" : "ks-diagnostic"});
     area.createEl("h3",{text:wrap ? topic.title + " · 多维诊断" : "多维诊断"});
-    area.createEl("p",{text:"先选主题，再选小知识点和维度；未测不等于不会。挑战题选做，不会做不算课内不达标；主观题需按细则人工核对。",cls:"ks-muted"});
+    area.createEl("p",{text:"先选主题，再按需选知识点和维度。不限时，可暂停；未测不等于不会，挑战题选做。主观题需按细则人工核对。",cls:"ks-muted"});
     const groups = diagnosticGroups(topic);
     const choice = this.diagnosticChoice ??= {};
     const row=area.createDiv({cls:"ks-actions"});
@@ -1095,7 +1097,7 @@ class KnowledgeStudy extends Plugin {
     const dim=row.createEl("select",{attr:{"aria-label":"评测维度"}});
     const labels=["概念识记","原理理解","基础应用","边界辨析","变式应用","逆向推理","综合迁移（选做）","探索论证（选做）"];
     const fillUnits=()=>{unit.empty();const g=groups.find(x=>x.point===group.value)||groups[0];unit.createEl("option",{value:QUICK,text:"整个主题（快速诊断）"});for(const u of g.units)unit.createEl("option",{value:u.id,text:u.name});};
-    const fillDims=()=>{dim.empty();if(unit.value===QUICK){dim.createEl("option",{value:QUICK,text:"广度＋深度＋高度＋选做挑战"});dim.disabled=true;return;}dim.disabled=false;dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
+    const fillDims=()=>{dim.empty();if(unit.value===QUICK){dim.createEl("option",{value:QUICK,text:"广度＋深度＋变式提高＋选做挑战"});dim.disabled=true;return;}dim.disabled=false;dim.createEl("option",{value:"core",text:"已接入核心题（按需）"});for(let i=1;i<=8;i++){const d="D"+i;if(topic.practice.some(q=>q.diagnostic&&q.unit===unit.value&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:labels[i-1]});}};
     const remember=()=>Object.assign(choice,{group:group.value,unit:unit.value,side:side.value,dim:dim.value});
     if(groups.some(g=>g.point===choice.group))group.value=choice.group;
     fillUnits();
@@ -1115,13 +1117,14 @@ class KnowledgeStudy extends Plugin {
     if (!topic) { parent.createEl("p", {text: "有理数题库未加载。"}); return; }
     const area = parent.createDiv({cls: wrap ? "ks-card" : "ks-diagnostic"});
     if (wrap) area.createEl("h3", {text: "选择知识点与训练层次"});
-    area.createEl("p", {text: "每组4题，按需要选择；题号由系统管理，答题时只显示自然序号。", cls: "ks-muted"});
+    area.createEl("p", {text: "按需要选择训练，不要求做完；未设独立训练的主题可直接使用专项诊断。", cls: "ks-muted"});
     const row = area.createDiv({cls: "ks-actions"});
     const point = row.createEl("select", {attr: {"aria-label": "选择有理数知识点"}});
-    for (const [id, name] of Object.entries(topic.points)) point.createEl("option", {value: id, text: name});
+    for (const [id, name] of Object.entries(topic.points)) if (topic.practice.some(q => q.training && q.point === id)) point.createEl("option", {value: id, text: name});
     const stage = row.createEl("select", {attr: {"aria-label": "选择训练层次"}});
-    for (const [id, name] of [["1","基础巩固"],["2","理解与应用"],["3","综合与纠错"],["4","生活迁移与挑战"],["all","全部16题（按需）"]]) stage.createEl("option", {value: id, text: name});
+    for (const [id, name] of [["1","基础巩固"],["2","理解与应用"],["3","综合与纠错"],["4","生活迁移与挑战"],["all","全部训练（按需）"]]) stage.createEl("option", {value: id, text: name});
     action(row, "开始答题", () => { const spec = makeSession(topic, "practice", {point: point.value, stage: stage.value}); if (!spec.questions.length) throw new Error("暂无对应题目"); return this.openSession(spec); }, true);
+    if (topic.points["M7-RAT-07"]) action(row, "科学记数法与近似数：按需诊断", () => { this.diagnosticChoice = {...this.diagnosticChoice, group: "M7-RAT-07", unit: "quick"}; return this.openSession(makeSession(topic, "diagnostic", {unit: QUICK, group: "M7-RAT-07", side: "A"})); });
     action(row, "查看评测记录", () => new StudyHistory(this, topic).open());
   }
 
