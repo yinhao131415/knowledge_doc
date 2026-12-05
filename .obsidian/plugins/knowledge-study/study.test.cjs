@@ -388,7 +388,7 @@ test("quick result points only the failed sub-points to a full diagnosis without
   assert.notEqual(followUp.key, core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "A"}).key);
 });
 
-test("DeepThink links point to real thinking-course stages", () => {
+test("DeepMind links point to real thinking-course stages", () => {
   const links = topics.rat.thinking;
   assert.ok(Object.keys(links).length >= 10);
   const thinking = ["抽象思维", "逻辑推理", "数形结合", "整体与分解", "逆向思维", "变化与函数", "数据与概率", "数学建模"];
@@ -397,21 +397,21 @@ test("DeepThink links point to real thinking-course stages", () => {
     assert.match(link.stage, /^L[1-6]$/);
   }
   // 每道选做挑战都要有思维关联
-  for (const slot of Object.values(topics.rat.quickChallenge)) assert.ok(links[slot.replace("M7-RAT-", "")], slot + " 缺少 DeepThink 关联");
-  // 本机有 DeepThink 仓库时，核对锚点确实存在
-  const deepthink = path.join(ROOT, "../../deepthink_doc/02-数学思维");
-  if (!fs.existsSync(deepthink)) return;
+  for (const slot of Object.values(topics.rat.quickChallenge)) assert.ok(links[slot.replace("M7-RAT-", "")], slot + " 缺少 DeepMind 关联");
+  // 本机有 DeepMind 仓库时，核对锚点确实存在
+  const deepmind = path.join(ROOT, "../../deepmind_doc/02-数学思维");
+  if (!fs.existsSync(deepmind)) return;
   const slug = heading => heading.trim().toLowerCase().replace(/[^\p{L}\p{N}\- ]/gu, "").replace(/ /g, "-");
   for (const [cell, link] of Object.entries(links)) {
     const [file, anchor] = decodeURIComponent(link.url.split("/02-数学思维/")[1]).split("#");
-    const text = fs.readFileSync(path.join(deepthink, file), "utf8");
+    const text = fs.readFileSync(path.join(deepmind, file), "utf8");
     const anchors = text.split("\n").filter(line => line.startsWith("## ")).map(line => slug(line.slice(3)));
     assert.ok(anchors.includes(anchor), cell + " 的锚点不存在：" + anchor);
     assert.ok(text.includes("## " + link.stage + " "), cell + " 阶段不符");
   }
 });
 
-test("result suggests DeepThink only for reviewed questions that were missed", () => {
+test("result suggests DeepMind only for reviewed questions that were missed", () => {
   const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
   const attempt = core.makeAttempt(spec, Object.fromEntries(spec.questions.map(q => [q.id, "作答"])));
   assert.equal(core.thinkingSuggestions(attempt, topics.rat).length, 0, "未核对时不提示");

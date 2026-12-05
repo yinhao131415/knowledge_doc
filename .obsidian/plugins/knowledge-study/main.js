@@ -47,7 +47,7 @@ function validateBank(bank) {
     for (const [cell, link] of Object.entries(topic.thinking || {})) {
       const [unit, dimension] = cell.split("-");
       if (!topic.practice.some(q => q.diagnostic && q.unit === unit && q.dimensionV2 === dimension) || !link.type || !link.stage ||
-          !/^https:\/\/github\.com\/yinhao131415\/deepthink_doc\//.test(link.url)) throw new Error("DeepThink 关联无效 " + cell);
+          !/^https:\/\/github\.com\/yinhao131415\/deepmind_doc\//.test(link.url)) throw new Error("DeepMind 关联无效 " + cell);
     }
     for (const map of [topic.quickHeight, topic.quickChallenge]) {
       for (const [group, slot] of Object.entries(map || {})) {
@@ -322,7 +322,7 @@ function diagnosticEvidence(record) {
 }
 
 // 快速诊断按小知识点汇总；没有“本次通过”的小知识点，再进入该点的完整诊断。
-// 没通过的题若关联了 DeepThink 思维方法，提示去哪一课看思路；未核对、留空或已通过的不提示。
+// 没通过的题若关联了 DeepMind 思维方法，提示去哪一课看思路；未核对、留空或已通过的不提示。
 function thinkingSuggestions(record, topic) {
   const found = new Map();
   for (const item of record.items) {
@@ -725,8 +725,8 @@ class StudySession extends Modal {
     if (record.kind === "diagnostic") {
       const links = thinkingSuggestions(record, topic);
       if (links.length) {
-        summary.createEl("p", {text: "知识点会了但方法没用上时，可以看 DeepThink 里讲同一种思路的课：", cls: "ks-muted"});
-        const list = summary.createEl("ul", {cls: "ks-dimensions", attr: {"aria-label": "DeepThink 思维方法"}});
+        summary.createEl("p", {text: "知识点会了但方法没用上时，可以看 DeepMind 里讲同一种思路的课：", cls: "ks-muted"});
+        const list = summary.createEl("ul", {cls: "ks-dimensions", attr: {"aria-label": "DeepMind 思维方法"}});
         for (const link of links) {
           const li = list.createEl("li");
           li.createEl("a", {text: link.type + " " + link.stage + "：" + link.title, href: link.url});
