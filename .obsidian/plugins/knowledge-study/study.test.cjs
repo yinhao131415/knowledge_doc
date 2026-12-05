@@ -186,7 +186,7 @@ test("rational topic uses only the multidimensional diagnostic, without old pape
   assert.equal(core.diagnosticPlan(topic, [open]).kind, "result");
   open.marks["M7-RAT-03b-D6-A"] = {score: 2, source: "manual"};
   assert.equal(core.diagnosticPlan(topic, [open]).kind, "continue");
-  assert.match(pluginSource, /renderDiagnosticTopic\(cards, topic\)/);
+  assert.match(pluginSource, /renderDiagnosticSection\(block, other, otherPlan\)/, "有理数应放在数学卡片内");
 });
 
 // ---------- V2 多维诊断 ----------

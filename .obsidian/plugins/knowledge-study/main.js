@@ -1051,8 +1051,7 @@ class KnowledgeStudy extends Plugin {
     }
     const cards = root.createDiv({cls: "ks-cards"});
     if (key === "home") {
-      for (const [main, ...others] of groupBySubject(topics.filter(topic => topic.mode !== "diagnostic"))) this.renderTopic(cards, main, others);
-      for (const topic of topics.filter(topic => topic.mode === "diagnostic")) this.renderDiagnosticTopic(cards, topic);
+      for (const [main, ...others] of groupBySubject(topics)) this.renderTopic(cards, main, others);
     } else {
       for (const topic of topics) this.renderTopic(cards, topic);
     }
@@ -1063,16 +1062,20 @@ class KnowledgeStudy extends Plugin {
   }
 
   renderDiagnosticTopic(parent, topic) {
-    const plan = diagnosticPlan(topic, this.state.attempts);
     const card = parent.createDiv({cls: "ks-card", attr: {"data-subject": topic.key}});
     card.createEl("p", {text: topic.subject, cls: "ks-subject"});
     card.createEl("h2", {text: topic.title});
-    card.createEl("p", {text: plan.detail, cls: "ks-plan"});
-    const actions = card.createDiv({cls: "ks-actions"});
+    this.renderDiagnosticSection(card, topic);
+  }
+
+  // A diagnostic-mode topic: its plan, lesson, diagnostic entry and layered training. Used as a card of its own or inside its subject's card.
+  renderDiagnosticSection(container, topic, plan = diagnosticPlan(topic, this.state.attempts)) {
+    container.createEl("p", {text: plan.detail, cls: "ks-plan"});
+    const actions = container.createDiv({cls: "ks-actions"});
     if (plan.kind === "result") action(actions, "查看待核对结果", () => this.openResult(plan.record), true);
     action(actions, "打开图文课", () => this.openLesson(topic));
-    this.renderDiagnostic(card, topic, false);
-    const more = card.createEl("details", {cls: "ks-more"});
+    this.renderDiagnostic(container, topic, false);
+    const more = container.createEl("details", {cls: "ks-more"});
     more.createEl("summary", {text: "分层训练（按需练习）"});
     this.renderTraining(more, topic, false);
   }
@@ -1129,7 +1132,7 @@ class KnowledgeStudy extends Plugin {
     card.createEl("p", {text: topic.subject, cls: "ks-subject"});
     card.createEl("h2", {text: topic.title});
     card.createEl("p", {text: plan.detail, cls: "ks-plan"});
-    const otherPlans = others.map(other => [other, studyPlan(other, this.state.attempts)]);
+    const otherPlans = others.map(other => [other, (other.mode === "diagnostic" ? diagnosticPlan : studyPlan)(other, this.state.attempts)]);
     for (const [other, otherPlan] of otherPlans) {
       if (["review", "result"].includes(otherPlan.kind)) {
         card.createEl("p", {text: other.title + "：" + otherPlan.detail, cls: "ks-plan ks-plan-extra"});
@@ -1149,6 +1152,12 @@ class KnowledgeStudy extends Plugin {
       this.sessionButton(actions, makeSession(topic, plan.kind, plan), true);
     }
 
+    for (const [other, otherPlan] of otherPlans.filter(([other]) => other.mode === "diagnostic")) {
+      const block = card.createDiv({cls: "ks-other"});
+      block.createEl("h3", {text: "专题 · " + other.title});
+      this.renderDiagnosticSection(block, other, otherPlan);
+    }
+
     const more = card.createEl("details", {cls: "ks-more"});
     more.createEl("summary", {text: "选择其他练习"});
     const extra = more.createDiv({cls: "ks-actions"});
@@ -1164,7 +1173,7 @@ class KnowledgeStudy extends Plugin {
     if (plan.point) select.value = plan.point;
     action(practice, "开始专项练习", () => this.openSession(makeSession(topic, "practice", {point: select.value})));
 
-    for (const [other, otherPlan] of otherPlans) {
+    for (const [other, otherPlan] of otherPlans.filter(([other]) => other.mode !== "diagnostic")) {
       const block = more.createDiv({cls: "ks-other"});
       block.createEl("p", {text: "专题 · " + other.title, cls: "ks-subject"});
       block.createEl("p", {text: otherPlan.detail, cls: "ks-plan"});
