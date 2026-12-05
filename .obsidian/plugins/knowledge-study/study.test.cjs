@@ -530,3 +530,13 @@ test("equation chapter has unified diagnosis and both lesson links",()=>{
  const root=path.join(__dirname,"../../..");for(const point of Object.keys(topic.points)){const [file,heading]=core.lessonLink(topic,point).split("#");assert.ok(fs.readFileSync(path.join(root,file),"utf8").includes("## "+heading));}
  const matrix=fs.readFileSync(path.join(root,"七年级/数学/一元一次方程/一元一次方程-评测矩阵.md"),"utf8"),answers=fs.readFileSync(path.join(root,"七年级/答案/数学/一元一次方程-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
 });
+
+
+test("geometry chapter has independent diagnostic pairs and comprehensive entry",()=>{
+ const topic=topics.geo;assert.equal(Object.keys(topic.diagnosticUnits).length,14);
+ for(const unit of Object.keys(topic.diagnosticUnits))for(const dim of ["D2","D3","D4","D5"])for(const side of ["A","B"])assert.equal(core.makeSession(topic,"diagnostic",{unit,dim,side}).questions.length,1);
+ for(const group of core.diagnosticGroups(topic))for(const side of ["A","B"]){const spec=core.makeSession(topic,"diagnostic",{unit:"quick",group:group.point,side});assert.equal(spec.questions.length,group.units.length*2+2);assert.ok(spec.questions.every(q=>q.side===side));}
+ assert.equal(core.makeSession(topic,"comprehensive",{group:"chapter"}).questions.length,6);
+ const root=path.join(__dirname,"../../..");const lesson=fs.readFileSync(path.join(root,topic.lesson),"utf8");for(const point of Object.keys(topic.points))assert.ok(lesson.includes("## "+topic.points[point]));
+ const matrix=fs.readFileSync(path.join(root,"七年级/数学/图形的初步知识/图形的初步知识-评测矩阵.md"),"utf8"),answers=fs.readFileSync(path.join(root,"七年级/答案/数学/图形的初步知识-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
+});

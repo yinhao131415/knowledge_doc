@@ -1063,6 +1063,8 @@ class KnowledgeStudy extends Plugin {
     if (key === "alg-comprehensive") { this.renderComprehensive(root, this.topics.alg); return; }
     if (key === "eq-diagnostic") { this.renderDiagnostic(root, this.topics.eq); return; }
     if (key === "eq-comprehensive") { this.renderComprehensive(root, this.topics.eq); return; }
+    if (key === "geo-diagnostic") { this.renderDiagnostic(root, this.topics.geo); return; }
+    if (key === "geo-comprehensive") { this.renderComprehensive(root, this.topics.geo); return; }
     const topics = key === "home" ? Object.values(this.topics) : [this.topics[key]].filter(Boolean);
     if (!topics.length) {
       root.createEl("p", {text: "这个学习入口没有关联题库。"});
