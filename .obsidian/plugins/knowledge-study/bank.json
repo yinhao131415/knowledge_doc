@@ -20531,6 +20531,68 @@
           "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
         },
         {
+          "id": "M7-EQ-01a-D6-A",
+          "point": "M7-EQ-01",
+          "prompt": "已知 (m−2)x^(|m|−1)+3=0 是关于 x 的一元一次方程，求 m 的值，并解这个方程。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "一元一次方程要求次数为1且系数不为0：|m|−1=1得m=±2，又m−2≠0，所以m=−2；方程为−4x+3=0，x=3/4。",
+          "criteria": [
+            {
+              "label": "由次数为1得m=±2",
+              "max": 1
+            },
+            {
+              "label": "用系数不为0排除m=2",
+              "max": 1
+            },
+            {
+              "label": "方程−4x+3=0，x=3/4",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "由一元一次方程定义反推参数",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：由一元一次方程定义反推参数；回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-EQ-01a-D6-B",
+          "point": "M7-EQ-01",
+          "prompt": "已知 (k+3)x^(|k|−2)−5=0 是关于 x 的一元一次方程，求 k 的值，并解这个方程。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "由|k|−2=1得k=±3，又k+3≠0，所以k=3；方程为6x−5=0，x=5/6。",
+          "criteria": [
+            {
+              "label": "由次数为1得k=±3",
+              "max": 1
+            },
+            {
+              "label": "用系数不为0排除k=−3",
+              "max": 1
+            },
+            {
+              "label": "方程6x−5=0，x=5/6",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "由一元一次方程定义反推参数",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：由一元一次方程定义反推参数；回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
           "id": "M7-EQ-01b-D2-A",
           "point": "M7-EQ-01",
           "prompt": "为什么检验方程的解必须计算原方程两边？",
@@ -20753,6 +20815,68 @@
           "difficulty": "灵活",
           "manualOnly": true,
           "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+        },
+        {
+          "id": "M7-EQ-01b-D6-A",
+          "point": "M7-EQ-01",
+          "prompt": "关于 x 的方程 ax+3=4x+1 的解是正整数，求所有满足条件的整数 a。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "整理得(4−a)x=2，x=2/(4−a)；x为正整数，4−a只能是1或2，a=3（x=2）或a=2（x=1）。",
+          "criteria": [
+            {
+              "label": "整理成x=2/(4−a)",
+              "max": 1
+            },
+            {
+              "label": "说明4−a须为2的正因数",
+              "max": 1
+            },
+            {
+              "label": "a=3或a=2",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "由解的条件反推参数",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：由解的条件反推参数；回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-EQ-01b-D6-B",
+          "point": "M7-EQ-01",
+          "prompt": "关于 x 的方程 kx−1=2x+5 的解是正整数，求所有满足条件的整数 k。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "整理得(k−2)x=6，x=6/(k−2)；k−2只能是1、2、3、6，k=3、4、5、8（对应x=6、3、2、1）。",
+          "criteria": [
+            {
+              "label": "整理成x=6/(k−2)",
+              "max": 1
+            },
+            {
+              "label": "说明k−2须为6的正因数",
+              "max": 1
+            },
+            {
+              "label": "列全k=3、4、5、8",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "由解的条件反推参数",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：由解的条件反推参数；回对应讲义，按需复测。",
+          "manualOnly": true
         },
         {
           "id": "M7-EQ-01b-D7-A",
@@ -21301,6 +21425,72 @@
           "difficulty": "综合",
           "manualOnly": true,
           "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+        },
+        {
+          "id": "M7-EQ-02b-D8-A",
+          "point": "M7-EQ-02",
+          "prompt": "【选做挑战】设 0.333…（3循环）=x，则10x=3.333…=3+x，解得x=1/3。①用同样方法把0.777…（7循环）化成分数；②0.272727…（27循环）应先乘几？化成分数；③说明为什么这样做能消去无限的循环部分。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①10x=7+x，x=7/9；②乘100，100x=27+x，x=27/99=3/11；③乘10的若干次方后小数点右边的循环部分与原数完全相同，相减后抵消。",
+          "criteria": [
+            {
+              "label": "0.777…=7/9",
+              "max": 1
+            },
+            {
+              "label": "乘100得3/11",
+              "max": 1
+            },
+            {
+              "label": "说明循环部分相同、相减抵消",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D8",
+          "side": "A",
+          "focus": "用方程把循环小数化为分数",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "用方程把循环小数化为分数（选做，不计入课内达标）",
+          "comparison": "transfer",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-EQ-02b-D8-B",
+          "point": "M7-EQ-02",
+          "prompt": "【选做挑战】设 0.555…（5循环）=x，则10x=5+x。①求x；②0.181818…（18循环）应先乘几？化成分数；③0.999…（9循环）用同样方法会得到什么？你怎样理解这个结果？",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①x=5/9；②乘100，100x=18+x，x=18/99=2/11；③10x=9+x，x=1，说明0.999…与1表示同一个数。",
+          "criteria": [
+            {
+              "label": "0.555…=5/9",
+              "max": 1
+            },
+            {
+              "label": "乘100得2/11",
+              "max": 1
+            },
+            {
+              "label": "得出0.999…=1并作合理解释",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D8",
+          "side": "B",
+          "focus": "用方程把循环小数化为分数",
+          "level": "L5",
+          "difficulty": "挑战",
+          "estimatedMinutes": "4–6",
+          "explanation": "用方程把循环小数化为分数（选做，不计入课内达标）",
+          "comparison": "transfer",
+          "manualOnly": true
         },
         {
           "id": "M7-EQ-03a-D2-A",
@@ -23785,17 +23975,21 @@
         {
           "id": "M7-EQ-07b-D7-A",
           "point": "M7-EQ-07",
-          "prompt": "甲乙原有同样多的书，甲给乙12本后乙是甲3倍，求原量。",
+          "prompt": "甲车间有45人，乙车间有30人。从乙车间调若干人到甲车间。①调多少人后，甲车间人数是乙车间的2倍？②能否调人使甲车间人数恰好是乙车间的3倍？说明理由。",
           "type": "rubric",
-          "max": 2,
-          "sample": "x+12=3(x−12)；各24本。",
+          "max": 3,
+          "sample": "①45+x=2(30−x)，x=5；②45+x=3(30−x)，x=11.25，人数不是整数，不能。",
           "criteria": [
             {
-              "label": "x+12=3(x−12)",
+              "label": "45+x=2(30−x)，x=5",
               "max": 1
             },
             {
-              "label": "各24本。",
+              "label": "列出45+x=3(30−x)并解得11.25",
+              "max": 1
+            },
+            {
+              "label": "用人数须为整数判断不能",
               "max": 1
             }
           ],
@@ -23812,17 +24006,21 @@
         {
           "id": "M7-EQ-07b-D7-B",
           "point": "M7-EQ-07",
-          "prompt": "甲乙原有同样多的物品，甲给乙15件后乙是甲4倍，求原量。",
+          "prompt": "甲车间有40人，乙车间有26人。从乙车间调若干人到甲车间。①调多少人后，甲车间人数是乙车间的2倍？②能否调人使甲车间人数恰好是乙车间的3倍？说明理由。",
           "type": "rubric",
-          "max": 2,
-          "sample": "x+15=4(x−15)；各25件。",
+          "max": 3,
+          "sample": "①40+x=2(26−x)，x=4；②40+x=3(26−x)，x=9.5，人数不是整数，不能。",
           "criteria": [
             {
-              "label": "x+15=4(x−15)",
+              "label": "40+x=2(26−x)，x=4",
               "max": 1
             },
             {
-              "label": "各25件。",
+              "label": "列出40+x=3(26−x)并解得9.5",
+              "max": 1
+            },
+            {
+              "label": "用人数须为整数判断不能",
               "max": 1
             }
           ],
@@ -25808,6 +26006,24 @@
           "stage": "L5",
           "title": "分类讨论：列全情况再用条件筛选",
           "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+        },
+        "01a-D6": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "01b-D6": {
+          "type": "逻辑推理",
+          "stage": "L5",
+          "title": "分类讨论：列全情况再用条件筛选",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l5-综合与创新比较直接证明和逆向论证"
+        },
+        "02b-D8": {
+          "type": "抽象思维",
+          "stage": "L3",
+          "title": "独立发现一般规律",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/01-抽象思维.md#l3-独立应用独立发现一般规律"
         }
       }
     }
