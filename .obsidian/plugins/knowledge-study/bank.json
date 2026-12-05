@@ -13626,6 +13626,3129 @@
           ]
         ]
       ]
+    },
+    "real": {
+      "title": "实数",
+      "subject": "数学",
+      "lesson": "七年级/数学/08-实数与平方根.md",
+      "lessonHeadings": "title",
+      "paper": "七年级/数学/08-实数-专项测评.md",
+      "mode": "diagnostic",
+      "points": {
+        "M7-REAL-01": "平方根",
+        "M7-REAL-02": "算术平方根与非负性",
+        "M7-REAL-03": "立方根",
+        "M7-REAL-04": "实数分类与数轴",
+        "M7-REAL-05": "估算与大小比较",
+        "M7-REAL-06": "实数的简单运算"
+      },
+      "practice": [
+        {
+          "id": "M7-REAL-01a-D2-A",
+          "point": "M7-REAL-01",
+          "prompt": "为什么正数 36 有两个平方根而 0 只有一个？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "6 与 −6 平方均为36；只有0的平方为0。",
+          "criteria": [
+            {
+              "label": "6 与 −6 平方均为36",
+              "max": 1
+            },
+            {
+              "label": "只有0的平方为0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "平方根定义与个数·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根定义与个数；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01a-D2-B",
+          "point": "M7-REAL-01",
+          "prompt": "为什么 −16 没有实数平方根，而 16 有两个？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "实数平方非负；4和−4平方均为16。",
+          "criteria": [
+            {
+              "label": "实数平方非负",
+              "max": 1
+            },
+            {
+              "label": "4和−4平方均为16。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "平方根定义与个数·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根定义与个数；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01a-D3-A",
+          "point": "M7-REAL-01",
+          "prompt": "写出 49、0、−9 的实数平方根。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "±7；0；不存在。",
+          "criteria": [
+            {
+              "label": "±7",
+              "max": 1
+            },
+            {
+              "label": "0",
+              "max": 1
+            },
+            {
+              "label": "不存在。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "平方根定义与个数·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根定义与个数；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01a-D3-B",
+          "point": "M7-REAL-01",
+          "prompt": "写出 0.25、81、−1 的实数平方根。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "±0.5；±9；不存在。",
+          "criteria": [
+            {
+              "label": "±0.5",
+              "max": 1
+            },
+            {
+              "label": "±9",
+              "max": 1
+            },
+            {
+              "label": "不存在。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "平方根定义与个数·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根定义与个数；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01a-D4-A",
+          "point": "M7-REAL-01",
+          "prompt": "小明说 64 的平方根只有 8，判断并纠正。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "错；还有−8，因为(−8)²=64。",
+          "criteria": [
+            {
+              "label": "错",
+              "max": 1
+            },
+            {
+              "label": "还有−8，因为(−8)²=64。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "平方根定义与个数·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根定义与个数；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01a-D4-B",
+          "point": "M7-REAL-01",
+          "prompt": "小红说 −25 的平方根是 −5，判断并纠正。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "错；(−5)²=25，负数没有实数平方根。",
+          "criteria": [
+            {
+              "label": "错",
+              "max": 1
+            },
+            {
+              "label": "(−5)²=25，负数没有实数平方根。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "平方根定义与个数·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根定义与个数；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01a-D5-A",
+          "point": "M7-REAL-01",
+          "prompt": "某数的一个平方根为 −0.7，写出另一个平方根及原数。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "0.7；0.49。",
+          "criteria": [
+            {
+              "label": "0.7",
+              "max": 1
+            },
+            {
+              "label": "0.49。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "平方根定义与个数·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方根定义与个数；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01a-D5-B",
+          "point": "M7-REAL-01",
+          "prompt": "一正数的两个平方根相距 12，求该正数。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "两根为±6，原数36。",
+          "criteria": [
+            {
+              "label": "两根为±6，原数36。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "平方根定义与个数·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方根定义与个数；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D2-A",
+          "point": "M7-REAL-01",
+          "prompt": "为什么面积为 25 的正方形边长不是 ±5？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "长度非负且5²=25；纯数学平方根才为±5。",
+          "criteria": [
+            {
+              "label": "长度非负且5²=25",
+              "max": 1
+            },
+            {
+              "label": "纯数学平方根才为±5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "平方与开平方的逆向关系·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方与开平方的逆向关系；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D2-B",
+          "point": "M7-REAL-01",
+          "prompt": "边长为 0.4 的正方形与方程 x²=0.16 有什么不同？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "边长取0.4；方程还允许−0.4。",
+          "criteria": [
+            {
+              "label": "边长取0.4",
+              "max": 1
+            },
+            {
+              "label": "方程还允许−0.4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "平方与开平方的逆向关系·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方与开平方的逆向关系；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D3-A",
+          "point": "M7-REAL-01",
+          "prompt": "不借助方程变形，列出所有满足 x²=121 的实数 x。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "±11。",
+          "criteria": [
+            {
+              "label": "±11。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "平方与开平方的逆向关系·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方与开平方的逆向关系；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D3-B",
+          "point": "M7-REAL-01",
+          "prompt": "列出所有满足 x²=9/16 的实数 x。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "±3/4。",
+          "criteria": [
+            {
+              "label": "±3/4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "平方与开平方的逆向关系·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方与开平方的逆向关系；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D4-A",
+          "point": "M7-REAL-01",
+          "prompt": "已知 a²=b²，能否推出 a=b？举反例。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不能；如a=2,b=−2。",
+          "criteria": [
+            {
+              "label": "不能",
+              "max": 1
+            },
+            {
+              "label": "如a=2,b=−2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "平方与开平方的逆向关系·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方与开平方的逆向关系；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D4-B",
+          "point": "M7-REAL-01",
+          "prompt": "已知 x²=0，能否有非零解？说明理由。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不能；非零实数平方为正。",
+          "criteria": [
+            {
+              "label": "不能",
+              "max": 1
+            },
+            {
+              "label": "非零实数平方为正。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "平方与开平方的逆向关系·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方与开平方的逆向关系；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D5-A",
+          "point": "M7-REAL-01",
+          "prompt": "正方形甲面积为 4，乙面积是甲的 9 倍，求乙边长及两边长之比。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "乙面积36，边长6；乙:甲=3:1。",
+          "criteria": [
+            {
+              "label": "乙面积36，边长6",
+              "max": 1
+            },
+            {
+              "label": "乙:甲=3:1。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "平方与开平方的逆向关系·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方与开平方的逆向关系；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D5-B",
+          "point": "M7-REAL-01",
+          "prompt": "正方形边长扩大到原来的 4 倍，面积扩大几倍？若新面积64，原边长多少？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "16倍；原面积4，原边长2。",
+          "criteria": [
+            {
+              "label": "16倍",
+              "max": 1
+            },
+            {
+              "label": "原面积4，原边长2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "平方与开平方的逆向关系·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方与开平方的逆向关系；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D6-A",
+          "point": "M7-REAL-01",
+          "prompt": "两数互为相反数，平方均为 100，较小数是多少？说明依据。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−10；两数是±10。",
+          "criteria": [
+            {
+              "label": "−10",
+              "max": 1
+            },
+            {
+              "label": "两数是±10。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "平方与开平方的逆向关系·完整反推",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方与开平方的逆向关系；完整反推。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D6-B",
+          "point": "M7-REAL-01",
+          "prompt": "两个不同的数平方相等，较大数为 3/5，求较小数及平方。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−3/5；9/25。",
+          "criteria": [
+            {
+              "label": "−3/5",
+              "max": 1
+            },
+            {
+              "label": "9/25。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "平方与开平方的逆向关系·完整反推",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方与开平方的逆向关系；完整反推。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D7-A",
+          "point": "M7-REAL-01",
+          "prompt": "两块正方形地砖面积分别为 36 和 64，沿一边拼放成长条（两边平行），求总长度，并说明能否无缝拼成一个长方形。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "长度6+8=14；宽分别6、8，不能无缝拼成长方形。",
+          "criteria": [
+            {
+              "label": "长度6+8=14",
+              "max": 1
+            },
+            {
+              "label": "宽分别6、8，不能无缝拼成长方形。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "平方与开平方的逆向关系·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：平方与开平方的逆向关系；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01b-D7-B",
+          "point": "M7-REAL-01",
+          "prompt": "两个正方形面积为 9 和 16，把它们的边长之和作为新正方形边长，新面积是否等于原面积之和？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "新边长7，面积49；原面积和25，不相等。",
+          "criteria": [
+            {
+              "label": "新边长7，面积49",
+              "max": 1
+            },
+            {
+              "label": "原面积和25，不相等。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "01b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "平方与开平方的逆向关系·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：平方与开平方的逆向关系；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02a-D2-A",
+          "point": "M7-REAL-02",
+          "prompt": "为什么 √49 只能表示 7，而不能表示 ±7？",
+          "type": "rubric",
+          "max": 1,
+          "sample": "√表示非负平方根，一个式子表示确定值。",
+          "criteria": [
+            {
+              "label": "√表示非负平方根，一个式子表示确定值。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "算术平方根与符号·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：算术平方根与符号；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02a-D2-B",
+          "point": "M7-REAL-02",
+          "prompt": "解释 −√36 与 √36 分别表示什么。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−√36=−6，是非负根的相反数；√36=6。",
+          "criteria": [
+            {
+              "label": "−√36=−6，是非负根的相反数",
+              "max": 1
+            },
+            {
+              "label": "√36=6。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "算术平方根与符号·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：算术平方根与符号；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02a-D3-A",
+          "point": "M7-REAL-02",
+          "prompt": "求 √64、−√0.16、√(9/25)。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "8；−0.4；3/5。",
+          "criteria": [
+            {
+              "label": "8",
+              "max": 1
+            },
+            {
+              "label": "−0.4",
+              "max": 1
+            },
+            {
+              "label": "3/5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "算术平方根与符号·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：算术平方根与符号；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02a-D3-B",
+          "point": "M7-REAL-02",
+          "prompt": "求 √121、−√0.04、√(16/49)。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "11；−0.2；4/7。",
+          "criteria": [
+            {
+              "label": "11",
+              "max": 1
+            },
+            {
+              "label": "−0.2",
+              "max": 1
+            },
+            {
+              "label": "4/7。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "算术平方根与符号·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：算术平方根与符号；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02a-D4-A",
+          "point": "M7-REAL-02",
+          "prompt": "判断 √(−9) 与 −√9 是否都存在。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "前者无实数意义；后者为−3。",
+          "criteria": [
+            {
+              "label": "前者无实数意义",
+              "max": 1
+            },
+            {
+              "label": "后者为−3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "算术平方根与符号·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：算术平方根与符号；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02a-D4-B",
+          "point": "M7-REAL-02",
+          "prompt": "判断 √0 是否为正数，说明理由。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不是正数；√0=0，非负不等于正。",
+          "criteria": [
+            {
+              "label": "不是正数",
+              "max": 1
+            },
+            {
+              "label": "√0=0，非负不等于正。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "算术平方根与符号·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：算术平方根与符号；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02a-D5-A",
+          "point": "M7-REAL-02",
+          "prompt": "求 √81 的平方根，以及 81 的算术平方根。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "±3；9。",
+          "criteria": [
+            {
+              "label": "±3",
+              "max": 1
+            },
+            {
+              "label": "9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "算术平方根与符号·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：算术平方根与符号；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02a-D5-B",
+          "point": "M7-REAL-02",
+          "prompt": "先求 256 的算术平方根，再求所得数的平方根。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "16；±4。",
+          "criteria": [
+            {
+              "label": "16",
+              "max": 1
+            },
+            {
+              "label": "±4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "算术平方根与符号·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：算术平方根与符号；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D2-A",
+          "point": "M7-REAL-02",
+          "prompt": "为什么 √(a²)=|a| 而不是恒等于 a？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "平方后开方取非负值；a负时取−a。",
+          "criteria": [
+            {
+              "label": "平方后开方取非负值",
+              "max": 1
+            },
+            {
+              "label": "a负时取−a。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "平方根与绝对值、非负性·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根与绝对值、非负性；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D2-B",
+          "point": "M7-REAL-02",
+          "prompt": "比较 √(a²) 与 (√a)² 的适用范围。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "前者任意实数，后者a≥0；前者|a|，后者a。",
+          "criteria": [
+            {
+              "label": "前者任意实数，后者a≥0",
+              "max": 1
+            },
+            {
+              "label": "前者|a|，后者a。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "平方根与绝对值、非负性·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根与绝对值、非负性；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D3-A",
+          "point": "M7-REAL-02",
+          "prompt": "求 √((−12)²)、√(0²)、√((3/4)²)。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "12；0；3/4。",
+          "criteria": [
+            {
+              "label": "12",
+              "max": 1
+            },
+            {
+              "label": "0",
+              "max": 1
+            },
+            {
+              "label": "3/4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "平方根与绝对值、非负性·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根与绝对值、非负性；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D3-B",
+          "point": "M7-REAL-02",
+          "prompt": "求 √((−0.6)²)、√((−7/8)²)、√(5²)。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "0.6；7/8；5。",
+          "criteria": [
+            {
+              "label": "0.6",
+              "max": 1
+            },
+            {
+              "label": "7/8",
+              "max": 1
+            },
+            {
+              "label": "5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "平方根与绝对值、非负性·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根与绝对值、非负性；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D4-A",
+          "point": "M7-REAL-02",
+          "prompt": "若 a<0，√(a²)=a 对吗？给出理由。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "错；等于−a>0。",
+          "criteria": [
+            {
+              "label": "错",
+              "max": 1
+            },
+            {
+              "label": "等于−a>0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "平方根与绝对值、非负性·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根与绝对值、非负性；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D4-B",
+          "point": "M7-REAL-02",
+          "prompt": "若 √a=−2，是否有实数 a 满足？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "没有；算术平方根非负。",
+          "criteria": [
+            {
+              "label": "没有",
+              "max": 1
+            },
+            {
+              "label": "算术平方根非负。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "平方根与绝对值、非负性·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方根与绝对值、非负性；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D5-A",
+          "point": "M7-REAL-02",
+          "prompt": "已知 x 在数轴上位于 −3 和 −2 之间，比较 √(x²) 与 x。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "√(x²)=−x>0>x。",
+          "criteria": [
+            {
+              "label": "√(x²)=−x>0>x。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "平方根与绝对值、非负性·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方根与绝对值、非负性；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D5-B",
+          "point": "M7-REAL-02",
+          "prompt": "已知 a 是 −√5，求 √(a²)，并比较它与 a 的大小。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "√5；√5>−√5。",
+          "criteria": [
+            {
+              "label": "√5",
+              "max": 1
+            },
+            {
+              "label": "√5>−√5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "平方根与绝对值、非负性·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方根与绝对值、非负性；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D6-A",
+          "point": "M7-REAL-02",
+          "prompt": "若 |a|+√b=0，求 a、b。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "两项非负且和为0，各自为0；a=b=0。",
+          "criteria": [
+            {
+              "label": "两项非负且和为0，各自为0",
+              "max": 1
+            },
+            {
+              "label": "a=b=0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "平方根与绝对值、非负性·完整反推",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方根与绝对值、非负性；完整反推。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D6-B",
+          "point": "M7-REAL-02",
+          "prompt": "若 √a+ b²=0，求 a、b。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "两项非负，各自为0；a=b=0。",
+          "criteria": [
+            {
+              "label": "两项非负，各自为0",
+              "max": 1
+            },
+            {
+              "label": "a=b=0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "平方根与绝对值、非负性·完整反推",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方根与绝对值、非负性；完整反推。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D7-A",
+          "point": "M7-REAL-02",
+          "prompt": "两个数 u、v 满足 √((u−2)²)+|v+1|=0。求 u、v，并写出 u+v 的平方根（需要会简单等式）。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "u=2,v=−1；和为1，平方根±1。",
+          "criteria": [
+            {
+              "label": "u=2,v=−1",
+              "max": 1
+            },
+            {
+              "label": "和为1，平方根±1。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "平方根与绝对值、非负性·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：平方根与绝对值、非负性；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-02b-D7-B",
+          "point": "M7-REAL-02",
+          "prompt": "已知 |u−3|+√((v−1)²)=0，求 u、v 及 u+v 的算术平方根。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "u=3,v=1；√4=2。",
+          "criteria": [
+            {
+              "label": "u=3,v=1",
+              "max": 1
+            },
+            {
+              "label": "√4=2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "02b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "平方根与绝对值、非负性·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：平方根与绝对值、非负性；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D2-A",
+          "point": "M7-REAL-03",
+          "prompt": "为什么 −27 有立方根而没有实数平方根？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "(−3)³=−27；实数平方非负。",
+          "criteria": [
+            {
+              "label": "(−3)³=−27",
+              "max": 1
+            },
+            {
+              "label": "实数平方非负。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "立方根的定义、符号与唯一性·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D2-B",
+          "point": "M7-REAL-03",
+          "prompt": "说明 8 的立方根为什么不能写 ±2。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "2³=8，(−2)³=−8；立方根唯一。",
+          "criteria": [
+            {
+              "label": "2³=8，(−2)³=−8",
+              "max": 1
+            },
+            {
+              "label": "立方根唯一。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "立方根的定义、符号与唯一性·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D3-A",
+          "point": "M7-REAL-03",
+          "prompt": "求 ∛(−64)、∛0、∛(1/8)。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "−4；0；1/2。",
+          "criteria": [
+            {
+              "label": "−4",
+              "max": 1
+            },
+            {
+              "label": "0",
+              "max": 1
+            },
+            {
+              "label": "1/2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "立方根的定义、符号与唯一性·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D3-B",
+          "point": "M7-REAL-03",
+          "prompt": "求 ∛125、∛(−0.001)、∛(−8/27)。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "5；−0.1；−2/3。",
+          "criteria": [
+            {
+              "label": "5",
+              "max": 1
+            },
+            {
+              "label": "−0.1",
+              "max": 1
+            },
+            {
+              "label": "−2/3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "立方根的定义、符号与唯一性·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D4-A",
+          "point": "M7-REAL-03",
+          "prompt": "判断 ∛(−125)=5 是否正确，说明理由。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "错；(−5)³=−125。",
+          "criteria": [
+            {
+              "label": "错",
+              "max": 1
+            },
+            {
+              "label": "(−5)³=−125。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "立方根的定义、符号与唯一性·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D4-B",
+          "point": "M7-REAL-03",
+          "prompt": "判断 ∛27=±3 是否正确，说明理由。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "错；只有3，−3的立方为−27。",
+          "criteria": [
+            {
+              "label": "错",
+              "max": 1
+            },
+            {
+              "label": "只有3，−3的立方为−27。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "立方根的定义、符号与唯一性·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D5-A",
+          "point": "M7-REAL-03",
+          "prompt": "一正方体体积为 0.008 m³，棱长是多少？",
+          "type": "rubric",
+          "max": 1,
+          "sample": "0.2 m，0.2³=0.008。",
+          "criteria": [
+            {
+              "label": "0.2 m，0.2³=0.008。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "立方根的定义、符号与唯一性·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D5-B",
+          "point": "M7-REAL-03",
+          "prompt": "棱长 0.3 m 的正方体体积是多少？再用立方根检验。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "0.027 m³；∛0.027=0.3 m。",
+          "criteria": [
+            {
+              "label": "0.027 m³",
+              "max": 1
+            },
+            {
+              "label": "∛0.027=0.3 m。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "立方根的定义、符号与唯一性·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D6-A",
+          "point": "M7-REAL-03",
+          "prompt": "若 ∛a=−0.4，求 a 并检验。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "a=−0.064；∛(−0.064)=−0.4。",
+          "criteria": [
+            {
+              "label": "a=−0.064",
+              "max": 1
+            },
+            {
+              "label": "∛(−0.064)=−0.4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "立方根的定义、符号与唯一性·完整反推",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；完整反推。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D6-B",
+          "point": "M7-REAL-03",
+          "prompt": "若 ∛b=2/3，求 b 并检验。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "b=8/27；∛(8/27)=2/3。",
+          "criteria": [
+            {
+              "label": "b=8/27",
+              "max": 1
+            },
+            {
+              "label": "∛(8/27)=2/3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "立方根的定义、符号与唯一性·完整反推",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；完整反推。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D7-A",
+          "point": "M7-REAL-03",
+          "prompt": "一个正方体体积为 27，若体积扩大到 64 倍，棱长扩大几倍？说明理由。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "原棱长3，新棱长12，扩大4倍，因为4³=64。",
+          "criteria": [
+            {
+              "label": "原棱长3，新棱长12，扩大4倍，因为4³=64。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "立方根的定义、符号与唯一性·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-03a-D7-B",
+          "point": "M7-REAL-03",
+          "prompt": "两个正方体棱长比为 2:3，体积比是多少？若小体积为 8，大体积是多少？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "8:27；27。",
+          "criteria": [
+            {
+              "label": "8:27",
+              "max": 1
+            },
+            {
+              "label": "27。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "03a",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "立方根的定义、符号与唯一性·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：立方根的定义、符号与唯一性；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04a-D2-A",
+          "point": "M7-REAL-04",
+          "prompt": "为什么 0.333…（3循环）与 √2 分属不同类别？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "0.333…=1/3；√2是无限不循环小数。",
+          "criteria": [
+            {
+              "label": "0.333…=1/3",
+              "max": 1
+            },
+            {
+              "label": "√2是无限不循环小数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "有理数与无理数分类·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：有理数与无理数分类；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04a-D2-B",
+          "point": "M7-REAL-04",
+          "prompt": "解释 22/7 与 π 为什么不是同一类别。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "22/7为整数之比，有理；π无限不循环，无理。",
+          "criteria": [
+            {
+              "label": "22/7为整数之比，有理",
+              "max": 1
+            },
+            {
+              "label": "π无限不循环，无理。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "有理数与无理数分类·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：有理数与无理数分类；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04a-D3-A",
+          "point": "M7-REAL-04",
+          "prompt": "分类 −√25、0.6、π、∛27、√3。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "有理：−√25、0.6、∛27；无理：π、√3。",
+          "criteria": [
+            {
+              "label": "有理：−√25、0.6、∛27",
+              "max": 1
+            },
+            {
+              "label": "无理：π、√3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "有理数与无理数分类·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：有理数与无理数分类；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04a-D3-B",
+          "point": "M7-REAL-04",
+          "prompt": "分类 √81、−π、0、0.2727…（27循环）、∛2。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "有理：√81、0、循环小数；无理：−π、∛2。",
+          "criteria": [
+            {
+              "label": "有理：√81、0、循环小数",
+              "max": 1
+            },
+            {
+              "label": "无理：−π、∛2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "有理数与无理数分类·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：有理数与无理数分类；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04a-D4-A",
+          "point": "M7-REAL-04",
+          "prompt": "判断带根号的数一定无理，举反例。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "错；√16=4。",
+          "criteria": [
+            {
+              "label": "错",
+              "max": 1
+            },
+            {
+              "label": "√16=4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "有理数与无理数分类·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：有理数与无理数分类；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04a-D4-B",
+          "point": "M7-REAL-04",
+          "prompt": "判断无限小数一定无理，举反例。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "错；0.111…=1/9。",
+          "criteria": [
+            {
+              "label": "错",
+              "max": 1
+            },
+            {
+              "label": "0.111…=1/9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "有理数与无理数分类·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：有理数与无理数分类；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04a-D5-A",
+          "point": "M7-REAL-04",
+          "prompt": "从 √(−4)²（指 (√(−4))²）、√((−4)²)、∛(−8)、√5 中筛出存在且为有理数的表达式。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "第二、第三项；分别4和−2。",
+          "criteria": [
+            {
+              "label": "第二、第三项",
+              "max": 1
+            },
+            {
+              "label": "分别4和−2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "有理数与无理数分类·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：有理数与无理数分类；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04a-D5-B",
+          "point": "M7-REAL-04",
+          "prompt": "从 √(−1)、−√36、π/2、∛0 中筛出存在且为有理数的表达式。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−√36、∛0；分别−6、0。",
+          "criteria": [
+            {
+              "label": "−√36、∛0",
+              "max": 1
+            },
+            {
+              "label": "分别−6、0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "有理数与无理数分类·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：有理数与无理数分类；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D2-A",
+          "point": "M7-REAL-04",
+          "prompt": "数轴上的 √2 与 1.41 表示同一个点吗？说明理由。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不是；1.41为有理数，√2无理，近似不等于相等。",
+          "criteria": [
+            {
+              "label": "不是",
+              "max": 1
+            },
+            {
+              "label": "1.41为有理数，√2无理，近似不等于相等。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "实数与数轴、相反数及绝对值·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D2-B",
+          "point": "M7-REAL-04",
+          "prompt": "数轴上的每个点都能用有理数表示吗？说明理由。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不能；例如√2点为无理数。",
+          "criteria": [
+            {
+              "label": "不能",
+              "max": 1
+            },
+            {
+              "label": "例如√2点为无理数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "实数与数轴、相反数及绝对值·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D3-A",
+          "point": "M7-REAL-04",
+          "prompt": "写出 −√7 的相反数与绝对值。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "√7；√7。",
+          "criteria": [
+            {
+              "label": "√7",
+              "max": 1
+            },
+            {
+              "label": "√7。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "实数与数轴、相反数及绝对值·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D3-B",
+          "point": "M7-REAL-04",
+          "prompt": "写出 √11 的相反数与绝对值。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−√11；√11。",
+          "criteria": [
+            {
+              "label": "−√11",
+              "max": 1
+            },
+            {
+              "label": "√11。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "实数与数轴、相反数及绝对值·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D4-A",
+          "point": "M7-REAL-04",
+          "prompt": "0 是否属于实数、无理数、正实数？逐项判断。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "属于实数；不是无理数；不是正实数。",
+          "criteria": [
+            {
+              "label": "属于实数",
+              "max": 1
+            },
+            {
+              "label": "不是无理数",
+              "max": 1
+            },
+            {
+              "label": "不是正实数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "实数与数轴、相反数及绝对值·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D4-B",
+          "point": "M7-REAL-04",
+          "prompt": "−π 是否属于实数、有理数、负实数？逐项判断。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "是实数；不是有理数；是负实数。",
+          "criteria": [
+            {
+              "label": "是实数",
+              "max": 1
+            },
+            {
+              "label": "不是有理数",
+              "max": 1
+            },
+            {
+              "label": "是负实数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "实数与数轴、相反数及绝对值·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D5-A",
+          "point": "M7-REAL-04",
+          "prompt": "数轴上 A 表示 √3，B 是 A 关于原点对称的点，写出 B 的坐标和 AB 距离。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "−√3；2√3。",
+          "criteria": [
+            {
+              "label": "−√3",
+              "max": 1
+            },
+            {
+              "label": "2√3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "实数与数轴、相反数及绝对值·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D5-B",
+          "point": "M7-REAL-04",
+          "prompt": "数轴上 P 表示 −√5，Q 为其相反数对应点，求坐标及两点到原点的距离和。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "Q=√5；2√5。",
+          "criteria": [
+            {
+              "label": "Q=√5",
+              "max": 1
+            },
+            {
+              "label": "2√5。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "实数与数轴、相反数及绝对值·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D7-A",
+          "point": "M7-REAL-04",
+          "prompt": "在数轴上找出离原点距离大于 1 小于 2 的两个不同无理数，说明满足条件的依据。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "例如±√2，因为1<√2<2且无理。",
+          "criteria": [
+            {
+              "label": "例如±√2，因为1<√2<2且无理。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "实数与数轴、相反数及绝对值·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-04b-D7-B",
+          "point": "M7-REAL-04",
+          "prompt": "找出两个不同的负无理数，均在 −3 与 −2 之间，说明依据。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "例如−√5、−√7；4<5,7<9。",
+          "criteria": [
+            {
+              "label": "例如−√5、−√7",
+              "max": 1
+            },
+            {
+              "label": "4<5,7<9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "04b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "实数与数轴、相反数及绝对值·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：实数与数轴、相反数及绝对值；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05a-D2-A",
+          "point": "M7-REAL-05",
+          "prompt": "为什么 9<13<16 能推出 3<√13<4？",
+          "type": "rubric",
+          "max": 1,
+          "sample": "非负数平方随数值增大而增大。",
+          "criteria": [
+            {
+              "label": "非负数平方随数值增大而增大。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "平方夹逼与近似值·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方夹逼与近似值；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05a-D2-B",
+          "point": "M7-REAL-05",
+          "prompt": "解释用 16 和25 夹逼√19的依据。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "4²=16、5²=25，非负范围平方保序。",
+          "criteria": [
+            {
+              "label": "4²=16、5²=25，非负范围平方保序。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "平方夹逼与近似值·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方夹逼与近似值；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05a-D3-A",
+          "point": "M7-REAL-05",
+          "prompt": "用相邻整数夹住 √45，写出平方依据。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "6<√45<7；36<45<49。",
+          "criteria": [
+            {
+              "label": "6<√45<7",
+              "max": 1
+            },
+            {
+              "label": "36<45<49。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "平方夹逼与近似值·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方夹逼与近似值；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05a-D3-B",
+          "point": "M7-REAL-05",
+          "prompt": "用相邻整数夹住 √70，写出平方依据。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "8<√70<9；64<70<81。",
+          "criteria": [
+            {
+              "label": "8<√70<9",
+              "max": 1
+            },
+            {
+              "label": "64<70<81。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "平方夹逼与近似值·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方夹逼与近似值；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05a-D4-A",
+          "point": "M7-REAL-05",
+          "prompt": "若 4<√20<5，能直接断言 √20 四舍五入到整数为5吗？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不能；4.5²=20.25>20，应为4。",
+          "criteria": [
+            {
+              "label": "不能",
+              "max": 1
+            },
+            {
+              "label": "4.5²=20.25>20，应为4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "平方夹逼与近似值·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方夹逼与近似值；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05a-D4-B",
+          "point": "M7-REAL-05",
+          "prompt": "若 2<√7<3，四舍五入到整数为2吗？说明理由。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不对；2.5²=6.25<7，应为3。",
+          "criteria": [
+            {
+              "label": "不对",
+              "max": 1
+            },
+            {
+              "label": "2.5²=6.25<7，应为3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "平方夹逼与近似值·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：平方夹逼与近似值；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05a-D5-A",
+          "point": "M7-REAL-05",
+          "prompt": "不用计算器，判断 √8 四舍五入到一位小数是多少，写出中点依据。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "2.8²=7.84，2.9²=8.41；2.85²=8.1225>8，故2.8。",
+          "criteria": [
+            {
+              "label": "2.8²=7.84，2.9²=8.41",
+              "max": 1
+            },
+            {
+              "label": "2.85²=8.1225>8，故2.8。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "平方夹逼与近似值·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方夹逼与近似值；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05a-D5-B",
+          "point": "M7-REAL-05",
+          "prompt": "判断 √15 四舍五入到一位小数是多少，写出中点依据。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "3.8²=14.44，3.9²=15.21；3.85²=14.8225<15，故3.9。",
+          "criteria": [
+            {
+              "label": "3.8²=14.44，3.9²=15.21",
+              "max": 1
+            },
+            {
+              "label": "3.85²=14.8225<15，故3.9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "平方夹逼与近似值·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：平方夹逼与近似值；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D2-A",
+          "point": "M7-REAL-05",
+          "prompt": "为什么比较 −√8 与 −3 时，先比正数再反向？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "√8<3；取相反数改变大小方向，故−√8>−3。",
+          "criteria": [
+            {
+              "label": "√8<3",
+              "max": 1
+            },
+            {
+              "label": "取相反数改变大小方向，故−√8>−3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "实数大小比较与符号·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数大小比较与符号；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D2-B",
+          "point": "M7-REAL-05",
+          "prompt": "解释为什么不能直接平方比较 −4 与 3 的大小。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "平方不在全实数范围保序；−4<3但16>9。",
+          "criteria": [
+            {
+              "label": "平方不在全实数范围保序",
+              "max": 1
+            },
+            {
+              "label": "−4<3但16>9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "实数大小比较与符号·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数大小比较与符号；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D3-A",
+          "point": "M7-REAL-05",
+          "prompt": "比较 √17 与 4，及 −√17 与 −4。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "√17>4；−√17<−4。",
+          "criteria": [
+            {
+              "label": "√17>4",
+              "max": 1
+            },
+            {
+              "label": "−√17<−4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "实数大小比较与符号·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数大小比较与符号；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D3-B",
+          "point": "M7-REAL-05",
+          "prompt": "比较 √10 与 3，及 −√10 与 −3。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "√10>3；−√10<−3。",
+          "criteria": [
+            {
+              "label": "√10>3",
+              "max": 1
+            },
+            {
+              "label": "−√10<−3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "实数大小比较与符号·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数大小比较与符号；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D4-A",
+          "point": "M7-REAL-05",
+          "prompt": "有人认为 a²>b² 就必有 a>b，举反例。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "例如a=−4,b=3。",
+          "criteria": [
+            {
+              "label": "例如a=−4,b=3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "实数大小比较与符号·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数大小比较与符号；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D4-B",
+          "point": "M7-REAL-05",
+          "prompt": "有人认为负数绝对值越大数值越大，举反例。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "例如−5<−2但5>2。",
+          "criteria": [
+            {
+              "label": "例如−5<−2但5>2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "实数大小比较与符号·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数大小比较与符号；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D5-A",
+          "point": "M7-REAL-05",
+          "prompt": "写出 −√22 与 √6 之间的全部整数。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "−4、−3、−2、−1、0、1、2。",
+          "criteria": [
+            {
+              "label": "−4、−3、−2、−1、0、1、2。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "实数大小比较与符号·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：实数大小比较与符号；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D5-B",
+          "point": "M7-REAL-05",
+          "prompt": "写出 −√8 与 √19 之间的全部整数。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "−2、−1、0、1、2、3、4。",
+          "criteria": [
+            {
+              "label": "−2、−1、0、1、2、3、4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "实数大小比较与符号·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：实数大小比较与符号；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D6-A",
+          "point": "M7-REAL-05",
+          "prompt": "找出所有正整数 n，使 3<√n<4。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "10至15；9<n<16。",
+          "criteria": [
+            {
+              "label": "10至15",
+              "max": 1
+            },
+            {
+              "label": "9<n<16。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D6",
+          "side": "A",
+          "focus": "实数大小比较与符号·完整反推",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：实数大小比较与符号；完整反推。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D6-B",
+          "point": "M7-REAL-05",
+          "prompt": "找出所有正整数 n，使 −3<−√n<−2。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "5至8；4<n<9。",
+          "criteria": [
+            {
+              "label": "5至8",
+              "max": 1
+            },
+            {
+              "label": "4<n<9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D6",
+          "side": "B",
+          "focus": "实数大小比较与符号·完整反推",
+          "level": "L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：实数大小比较与符号；完整反推。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D7-A",
+          "point": "M7-REAL-05",
+          "prompt": "从面积 17、20、26 的三种正方形板中，选择边长严格介于 4.2 和 4.6 的板，说明依据。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "4.2²=17.64，4.6²=21.16；仅面积20。",
+          "criteria": [
+            {
+              "label": "4.2²=17.64，4.6²=21.16",
+              "max": 1
+            },
+            {
+              "label": "仅面积20。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "实数大小比较与符号·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：实数大小比较与符号；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-05b-D7-B",
+          "point": "M7-REAL-05",
+          "prompt": "从面积 10、12、15 的板中选边长严格介于3.3与3.8的板。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "3.3²=10.89，3.8²=14.44；仅12。",
+          "criteria": [
+            {
+              "label": "3.3²=10.89，3.8²=14.44",
+              "max": 1
+            },
+            {
+              "label": "仅12。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "05b",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "实数大小比较与符号·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：实数大小比较与符号；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D2-A",
+          "point": "M7-REAL-06",
+          "prompt": "为什么 √2+(−√2)=0，但不能据此说所有无理数之和是有理数？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "相反数相消；例如√2+√2=2√2为无理数。",
+          "criteria": [
+            {
+              "label": "相反数相消",
+              "max": 1
+            },
+            {
+              "label": "例如√2+√2=2√2为无理数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D2",
+          "side": "A",
+          "focus": "实数的简单运算与估算·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数的简单运算与估算；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D2-B",
+          "point": "M7-REAL-06",
+          "prompt": "解释用近似值计算时为什么结果通常不是精确值。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "近似输入有误差，运算可传递误差；例如√2≈1.4不等于1.4。",
+          "criteria": [
+            {
+              "label": "近似输入有误差，运算可传递误差",
+              "max": 1
+            },
+            {
+              "label": "例如√2≈1.4不等于1.4。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D2",
+          "side": "B",
+          "focus": "实数的简单运算与估算·原理解释",
+          "level": "L2",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数的简单运算与估算；原理解释。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D3-A",
+          "point": "M7-REAL-06",
+          "prompt": "计算 √16+∛(−8)−|−3|。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "4−2−3=−1。",
+          "criteria": [
+            {
+              "label": "4−2−3=−1。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D3",
+          "side": "A",
+          "focus": "实数的简单运算与估算·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数的简单运算与估算；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D3-B",
+          "point": "M7-REAL-06",
+          "prompt": "计算 ∛27−√49+|−5|。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "3−7+5=1。",
+          "criteria": [
+            {
+              "label": "3−7+5=1。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D3",
+          "side": "B",
+          "focus": "实数的简单运算与估算·计算或分类结果",
+          "level": "L1–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数的简单运算与估算；计算或分类结果。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D4-A",
+          "point": "M7-REAL-06",
+          "prompt": "判断 √9+√16=√25 是否成立，并说明错误规则。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不成立；左7右5，根号不能直接跨加法合并。",
+          "criteria": [
+            {
+              "label": "不成立",
+              "max": 1
+            },
+            {
+              "label": "左7右5，根号不能直接跨加法合并。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D4",
+          "side": "A",
+          "focus": "实数的简单运算与估算·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数的简单运算与估算；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D4-B",
+          "point": "M7-REAL-06",
+          "prompt": "判断 √4+√5=√9 是否成立。",
+          "type": "rubric",
+          "max": 2,
+          "sample": "不成立；左2+√5>4，右3。",
+          "criteria": [
+            {
+              "label": "不成立",
+              "max": 1
+            },
+            {
+              "label": "左2+√5>4，右3。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D4",
+          "side": "B",
+          "focus": "实数的简单运算与估算·判断与依据",
+          "level": "L2–L3",
+          "difficulty": "基础/常规",
+          "explanation": "错因追问：实数的简单运算与估算；判断与依据。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D5-A",
+          "point": "M7-REAL-06",
+          "prompt": "已知 1.4<√2<1.5，不用计算器估计 3−√2 的范围。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "1.5<3−√2<1.6。",
+          "criteria": [
+            {
+              "label": "1.5<3−√2<1.6。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D5",
+          "side": "A",
+          "focus": "实数的简单运算与估算·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：实数的简单运算与估算；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D5-B",
+          "point": "M7-REAL-06",
+          "prompt": "已知 2.2<√5<2.3，估计 √5+0.7 的范围。",
+          "type": "rubric",
+          "max": 1,
+          "sample": "2.9<√5+0.7<3.0。",
+          "criteria": [
+            {
+              "label": "2.9<√5+0.7<3.0。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D5",
+          "side": "B",
+          "focus": "实数的简单运算与估算·变式应用",
+          "level": "L3–L4",
+          "difficulty": "灵活",
+          "explanation": "错因追问：实数的简单运算与估算；变式应用。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D7-A",
+          "point": "M7-REAL-06",
+          "prompt": "两条直线段长度分别是 √2 米与 √3 米，已知 1.41<√2<1.42、1.73<√3<1.74，总长是否超过3.1米？能否确定到一位小数的四舍五入值？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "3.14<总长<3.16；超过3.1，但跨3.15，凭此不能确定一位小数。",
+          "criteria": [
+            {
+              "label": "3.14<总长<3.16",
+              "max": 1
+            },
+            {
+              "label": "超过3.1，但跨3.15，凭此不能确定一位小数。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D7",
+          "side": "A",
+          "focus": "实数的简单运算与估算·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：实数的简单运算与估算；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-06a-D7-B",
+          "point": "M7-REAL-06",
+          "prompt": "已知 2.23<√5<2.24、2.64<√7<2.65，两长度和是否超过4.8？能否确定四舍五入到一位小数？",
+          "type": "rubric",
+          "max": 2,
+          "sample": "4.87<和<4.89；超过4.8，且四舍五入为4.9。",
+          "criteria": [
+            {
+              "label": "4.87<和<4.89",
+              "max": 1
+            },
+            {
+              "label": "超过4.8，且四舍五入为4.9。",
+              "max": 1
+            }
+          ],
+          "diagnostic": true,
+          "unit": "06a",
+          "dimensionV2": "D7",
+          "side": "B",
+          "focus": "实数的简单运算与估算·综合迁移",
+          "level": "L4–L5",
+          "difficulty": "综合",
+          "explanation": "错因追问：实数的简单运算与估算；综合迁移。回对应讲义，按需复测。",
+          "manualOnly": true
+        },
+        {
+          "id": "M7-REAL-01-C01",
+          "point": "M7-REAL-01",
+          "title": "面积与平方根的完整判断",
+          "prompt": "正方形甲面积为 36，乙面积为 81。①求两边长。②写出所有满足 x²=两面积之差的实数 x。③若只允许整数边长，能否找到面积恰为两面积之差的正方形？说明理由。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①6、9；②±√45；③不能，36<45<49。",
+          "criteria": [
+            {
+              "label": "①6、9",
+              "max": 1
+            },
+            {
+              "label": "②±√45",
+              "max": 1
+            },
+            {
+              "label": "③不能，36<45<49。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "01a",
+            "01b"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "逆向思维",
+            "分类讨论"
+          ],
+          "explanation": "考查综合应用与方法选择，允许不同正确解法。"
+        },
+        {
+          "id": "M7-REAL-02-C01",
+          "point": "M7-REAL-02",
+          "title": "非负性与条件反推",
+          "prompt": "已知 √((a−3)²)+|b+2|=0。①求 a、b。②求 a−b 的算术平方根。③判断该根与2的大小。若未学字母等式，本题选做。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①a=3,b=−2；②√5；③√5>2，因为5>4。",
+          "criteria": [
+            {
+              "label": "①a=3,b=−2",
+              "max": 1
+            },
+            {
+              "label": "②√5",
+              "max": 1
+            },
+            {
+              "label": "③√5>2，因为5>4。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "02a",
+            "02b",
+            "05b"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "逻辑推理",
+            "整体与分解"
+          ],
+          "explanation": "考查综合应用与方法选择，允许不同正确解法。"
+        },
+        {
+          "id": "M7-REAL-03-C01",
+          "point": "M7-REAL-03",
+          "title": "立方根与尺度变化",
+          "prompt": "正方体甲体积为64 cm³，乙棱长为甲的1.5倍。①求两棱长；②求乙体积；③比较体积比与棱长比，解释为什么不相等。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①4、6 cm；②216 cm³；③体积比乙:甲=27:8，棱长比3:2，体积随棱长三次方变化。",
+          "criteria": [
+            {
+              "label": "①4、6 cm",
+              "max": 1
+            },
+            {
+              "label": "②216 cm³",
+              "max": 1
+            },
+            {
+              "label": "③体积比乙:甲=27:8，棱长比3:2，体积随棱长三次方变化。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "03a"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "逆向思维",
+            "归纳思维"
+          ],
+          "explanation": "考查综合应用与方法选择，允许不同正确解法。"
+        },
+        {
+          "id": "M7-REAL-04-C01",
+          "point": "M7-REAL-04",
+          "title": "数轴定位与分类",
+          "prompt": "A表示−√5，B与A关于原点对称，C表示∛(−8)，D表示0.333…（3循环）。①写出B、C的数值；②按从小到大排序；③分类四点坐标。",
+          "type": "rubric",
+          "max": 3,
+          "sample": "①B=√5,C=−2；②A<C<D<B；③A、B无理，C、D有理。",
+          "criteria": [
+            {
+              "label": "①B=√5,C=−2",
+              "max": 1
+            },
+            {
+              "label": "②A<C<D<B",
+              "max": 1
+            },
+            {
+              "label": "③A、B无理，C、D有理。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "04a",
+            "04b",
+            "05b"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "数形结合",
+            "分类讨论"
+          ],
+          "explanation": "考查综合应用与方法选择，允许不同正确解法。"
+        },
+        {
+          "id": "M7-REAL-05-C01",
+          "point": "M7-REAL-05",
+          "title": "尺寸筛选与精度",
+          "prompt": "某工件边长必须严格大于 3.4 且小于 3.8。现有面积为11、12、14、15的四块正方形。①列出合格面积。②对合格面积分别将边长四舍五入到一位小数，给出中点依据。③说明能否只用四舍五入结果判断原边长合格。",
+          "type": "rubric",
+          "max": 4,
+          "sample": "①12、14（11.56<面积<14.44）；②√12≈3.5（3.45²=11.9025<12<3.55²）；√14≈3.7（3.65²<14<3.75²）；③不能，舍入可能掩盖边界。",
+          "criteria": [
+            {
+              "label": "①12、14（11.56<面积<14.44）",
+              "max": 1
+            },
+            {
+              "label": "②√12≈3.5（3.45²=11.9025<12<3.55²）",
+              "max": 1
+            },
+            {
+              "label": "√14≈3.7（3.65²<14<3.75²）",
+              "max": 1
+            },
+            {
+              "label": "③不能，舍入可能掩盖边界。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "05a",
+            "05b"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "逻辑推理",
+            "分类讨论"
+          ],
+          "explanation": "考查综合应用与方法选择，允许不同正确解法。"
+        },
+        {
+          "id": "M7-REAL-06-C01",
+          "point": "M7-REAL-06",
+          "title": "精确运算与误差边界",
+          "prompt": "一条路线由 √9、√5、−∛(−8) 米三段组成。①写出精确总长；②用 2.23<√5<2.24 给出总长范围；③若上限为7.2米，判断是否超限；④精确值与7.2的性质是否相同？",
+          "type": "rubric",
+          "max": 4,
+          "sample": "①5+√5；②7.23<总长<7.24；③超限；④精确值无理，7.2有理。",
+          "criteria": [
+            {
+              "label": "①5+√5",
+              "max": 1
+            },
+            {
+              "label": "②7.23<总长<7.24",
+              "max": 1
+            },
+            {
+              "label": "③超限",
+              "max": 1
+            },
+            {
+              "label": "④精确值无理，7.2有理。",
+              "max": 1
+            }
+          ],
+          "comprehensive": true,
+          "manualOnly": true,
+          "relatedUnits": [
+            "06a",
+            "04a",
+            "05a"
+          ],
+          "level": "L4",
+          "difficulty": "综合",
+          "thinkingMethods": [
+            "整体与分解",
+            "逻辑推理"
+          ],
+          "explanation": "考查综合应用与方法选择，允许不同正确解法。"
+        }
+      ],
+      "diagnosticUnits": {
+        "01a": "平方根定义与个数",
+        "01b": "平方与开平方的逆向关系",
+        "02a": "算术平方根与符号",
+        "02b": "平方根与绝对值、非负性",
+        "03a": "立方根的定义、符号与唯一性",
+        "04a": "有理数与无理数分类",
+        "04b": "实数与数轴、相反数及绝对值",
+        "05a": "平方夹逼与近似值",
+        "05b": "实数大小比较与符号",
+        "06a": "实数的简单运算与估算"
+      },
+      "quickHeight": {
+        "M7-REAL-01": "M7-REAL-01b-D5",
+        "M7-REAL-02": "M7-REAL-02b-D5",
+        "M7-REAL-03": "M7-REAL-03a-D5",
+        "M7-REAL-04": "M7-REAL-04b-D5",
+        "M7-REAL-05": "M7-REAL-05b-D5",
+        "M7-REAL-06": "M7-REAL-06a-D5"
+      },
+      "quickChallenge": {
+        "M7-REAL-01": "M7-REAL-01b-D7",
+        "M7-REAL-02": "M7-REAL-02b-D7",
+        "M7-REAL-03": "M7-REAL-03a-D7",
+        "M7-REAL-04": "M7-REAL-04b-D7",
+        "M7-REAL-05": "M7-REAL-05b-D7",
+        "M7-REAL-06": "M7-REAL-06a-D7"
+      },
+      "thinking": {
+        "01a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "01b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "01b-D6": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "01b-D7": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "02a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "02b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "02b-D6": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "02b-D7": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "03a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "03a-D6": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "03a-D7": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "04a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "04b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "04b-D7": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "05a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "05b-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "05b-D6": {
+          "type": "逆向思维",
+          "stage": "L1",
+          "title": "倒序撤销与代回检验",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/05-逆向思维.md#l1-认知与理解认识逆运算"
+        },
+        "05b-D7": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "06a-D4": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        },
+        "06a-D7": {
+          "type": "逻辑推理",
+          "stage": "L4",
+          "title": "用反例检验陌生说法",
+          "url": "https://github.com/yinhao131415/deepmind_doc/blob/main/02-数学思维/02-逻辑推理.md#l4-拓展与迁移用反例检验陌生说法"
+        }
+      },
+      "comprehensiveSets": {
+        "M7-REAL-01": {
+          "title": "平方根 · 综合评测",
+          "ids": [
+            "M7-REAL-01-C01",
+            "M7-REAL-01b-D5-A",
+            "M7-REAL-01b-D7-A"
+          ]
+        },
+        "M7-REAL-02": {
+          "title": "算术平方根与非负性 · 综合评测",
+          "ids": [
+            "M7-REAL-02-C01",
+            "M7-REAL-02b-D5-A",
+            "M7-REAL-02b-D7-A"
+          ]
+        },
+        "M7-REAL-03": {
+          "title": "立方根 · 综合评测",
+          "ids": [
+            "M7-REAL-03-C01",
+            "M7-REAL-03a-D5-A",
+            "M7-REAL-03a-D7-A"
+          ]
+        },
+        "M7-REAL-04": {
+          "title": "实数分类与数轴 · 综合评测",
+          "ids": [
+            "M7-REAL-04-C01",
+            "M7-REAL-04b-D5-A",
+            "M7-REAL-04b-D7-A"
+          ]
+        },
+        "M7-REAL-05": {
+          "title": "估算与大小比较 · 综合评测",
+          "ids": [
+            "M7-REAL-05-C01",
+            "M7-REAL-05b-D5-A",
+            "M7-REAL-05b-D7-A"
+          ]
+        },
+        "M7-REAL-06": {
+          "title": "实数的简单运算 · 综合评测",
+          "ids": [
+            "M7-REAL-06-C01",
+            "M7-REAL-06a-D5-A",
+            "M7-REAL-06a-D7-A"
+          ]
+        },
+        "chapter": {
+          "title": "实数 · 章节综合评测",
+          "ids": [
+            "M7-REAL-01-C01",
+            "M7-REAL-02-C01",
+            "M7-REAL-03-C01",
+            "M7-REAL-04-C01",
+            "M7-REAL-05-C01",
+            "M7-REAL-06-C01"
+          ]
+        }
+      }
     }
   }
 }

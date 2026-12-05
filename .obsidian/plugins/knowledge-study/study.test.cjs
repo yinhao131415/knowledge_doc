@@ -469,3 +469,28 @@ test("rational comprehensive assessments cover all themes and retain separate se
   assert.equal(new Set(chapter.questions.map(q=>q.point)).size,Object.keys(topic.points).length);
   assert.ok(chapter.questions.every(q=>q.comprehensive));
 });
+
+
+test("real number diagnostics have independent pairs, complete core dimensions and comprehensive sessions", () => {
+  const topic = topics.real;
+  assert.equal(Object.keys(topic.diagnosticUnits).length, 10);
+  for (const unit of Object.keys(topic.diagnosticUnits)) {
+    for (const dim of ["D2","D3","D4","D5"]) {
+      const a = core.makeSession(topic,"diagnostic",{unit,side:"A",dim}).questions;
+      const b = core.makeSession(topic,"diagnostic",{unit,side:"B",dim}).questions;
+      assert.equal(a.length,1); assert.equal(b.length,1); assert.notEqual(a[0].prompt,b[0].prompt);
+    }
+  }
+  for (const group of core.diagnosticGroups(topic)) {
+    const s = core.makeSession(topic,"diagnostic",{unit:"quick",group:group.point,side:"A"});
+    assert.ok(s.questions.length >= group.units.length*2+2);
+    assert.ok(s.questions.every(q=>q.side==="A"));
+  }
+  const s = core.makeSession(topic,"comprehensive",{group:"chapter"});
+  assert.equal(s.questions.length,6);
+  assert.ok(s.questions.every(q=>q.comprehensive));
+  const attempt=submit(topic,"comprehensive","2026-12-05",{group:"chapter"},perfectAnswer,false);
+  assert.ok(core.grade(attempt).pending>0);
+  const paper=fs.readFileSync(path.join(__dirname,"../../..",topic.paper),"utf8");
+  assert.match(paper,/real-diagnostic/); assert.match(paper,/real-comprehensive/);
+});

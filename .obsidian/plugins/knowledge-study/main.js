@@ -1057,6 +1057,8 @@ class KnowledgeStudy extends Plugin {
     if (key === "rat-training") { this.renderTraining(root); return; }
     if (key === "rat-diagnostic") { this.renderDiagnostic(root); return; }
     if (key === "rat-comprehensive") { this.renderComprehensive(root, this.topics.rat); return; }
+    if (key === "real-diagnostic") { this.renderDiagnostic(root, this.topics.real); return; }
+    if (key === "real-comprehensive") { this.renderComprehensive(root, this.topics.real); return; }
     const topics = key === "home" ? Object.values(this.topics) : [this.topics[key]].filter(Boolean);
     if (!topics.length) {
       root.createEl("p", {text: "这个学习入口没有关联题库。"});
@@ -1099,7 +1101,7 @@ class KnowledgeStudy extends Plugin {
     area.createEl("h3",{text:wrap ? topic.title + " · 多维诊断" : "多维诊断"});
     area.createEl("p",{text:"先选主题，再按需选知识点和维度。不限时，可暂停；未测不等于不会，挑战题选做。主观题需按细则人工核对。",cls:"ks-muted"});
     const groups = diagnosticGroups(topic);
-    const choice = this.diagnosticChoice ??= {};
+    const choice = (this.diagnosticChoices ??= {})[topic.key] ??= {};
     const row=area.createDiv({cls:"ks-actions"});
     const group=row.createEl("select",{attr:{"aria-label":"主题"}});
     for(const g of groups) group.createEl("option",{value:g.point,text:g.name});
@@ -1143,12 +1145,12 @@ class KnowledgeStudy extends Plugin {
     if (wrap) area.createEl("h3", {text: "选择知识点与训练层次"});
     area.createEl("p", {text: "按需要选择训练，不要求做完；未设独立训练的主题可直接使用专项诊断。", cls: "ks-muted"});
     const row = area.createDiv({cls: "ks-actions"});
-    const point = row.createEl("select", {attr: {"aria-label": "选择有理数知识点"}});
+    const point = row.createEl("select", {attr: {"aria-label": "选择知识点"}});
     for (const [id, name] of Object.entries(topic.points)) if (topic.practice.some(q => q.training && q.point === id)) point.createEl("option", {value: id, text: name});
     const stage = row.createEl("select", {attr: {"aria-label": "选择训练层次"}});
     for (const [id, name] of [["1","基础巩固"],["2","理解与应用"],["3","综合与纠错"],["4","生活迁移与挑战"],["all","全部训练（按需）"]]) stage.createEl("option", {value: id, text: name});
     action(row, "开始答题", () => { const spec = makeSession(topic, "practice", {point: point.value, stage: stage.value}); if (!spec.questions.length) throw new Error("暂无对应题目"); return this.openSession(spec); }, true);
-    if (topic.points["M7-RAT-07"]) action(row, "科学记数法与近似数：按需诊断", () => { this.diagnosticChoice = {...this.diagnosticChoice, group: "M7-RAT-07", unit: "quick"}; return this.openSession(makeSession(topic, "diagnostic", {unit: QUICK, group: "M7-RAT-07", side: "A"})); });
+    if (topic.points["M7-RAT-07"]) action(row, "科学记数法与近似数：按需诊断", () => { (this.diagnosticChoices ??= {})[topic.key] = {...this.diagnosticChoices[topic.key], group: "M7-RAT-07", unit: "quick"}; return this.openSession(makeSession(topic, "diagnostic", {unit: QUICK, group: "M7-RAT-07", side: "A"})); });
     action(row, "查看评测记录", () => new StudyHistory(this, topic).open());
   }
 
