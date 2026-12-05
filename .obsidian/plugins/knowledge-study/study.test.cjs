@@ -12,7 +12,7 @@ function loadStudy(requestUrl) {
   const obsidian = {MarkdownRenderChild: class {}, Modal: class {}, Plugin: class {}, PluginSettingTab: class {}, Platform: {}, requestUrl};
   const context = {require: () => obsidian, module: {}, setTimeout, clearTimeout, crypto: {randomUUID}};
   return vm.runInNewContext(pluginSource +
-    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, quickLayers, sessionLabel, thinkingSuggestions, lessonLink, diagnosticPlan})", context);
+    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, quickLayers, sessionLabel, thinkingSuggestions, lessonLink, diagnosticPlan, mathUnits, targetedMathSession})", context);
 }
 const core = loadStudy();
 const topics = core.validateBank(JSON.parse(fs.readFileSync(path.join(__dirname, "bank.json"), "utf8")));
@@ -539,4 +539,22 @@ test("geometry chapter has independent diagnostic pairs and comprehensive entry"
  assert.equal(core.makeSession(topic,"comprehensive",{group:"chapter"}).questions.length,6);
  const root=path.join(__dirname,"../../..");const lesson=fs.readFileSync(path.join(root,topic.lesson),"utf8");for(const point of Object.keys(topic.points))assert.ok(lesson.includes("## "+topic.points[point]));
  const matrix=fs.readFileSync(path.join(root,"七年级上/数学/图形的初步知识/图形的初步知识-评测矩阵.md"),"utf8"),answers=fs.readFileSync(path.join(root,"七年级上/答案/数学/图形的初步知识-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
+});
+
+test("math locator resolves all 72 units and targets one dimension",()=>{
+ const rows=core.mathUnits(topics);
+ assert.equal(rows.length,72);
+ assert.equal(new Set(rows.map(r=>r.id)).size,72);
+ const row=core.mathUnits(topics,"M7-EQ-03a")[0];
+ assert.equal(row.topic.key,"eq");
+ assert.equal(row.unit,"03a");
+ assert.ok(core.mathUnits(topics,"去括号").some(r=>r.id===row.id));
+ assert.equal(core.mathUnits(topics,"不存在的知识单元").length,0);
+ const result=core.targetedMathSession(row,"D4","B",{attempts:[],drafts:{}});
+ assert.equal(result.spec.questions.length,1);
+ assert.equal(result.spec.questions[0].id,"M7-EQ-03a-D4-B");
+ assert.equal(result.recorded,false);
+ assert.equal(core.targetedMathSession(row,"D4","B",{attempts:[{items:[{id:result.spec.questions[0].id}]}]}).recorded,true);
+ assert.equal(core.targetedMathSession(row,"D4","B",{drafts:{[result.spec.key]:{}}}).draft,true);
+ assert.throws(()=>core.targetedMathSession(row,"D9","B",{}));
 });

@@ -505,6 +505,25 @@ function action(parent, label, callback, primary = false) {
   return button;
 }
 
+// Search the existing public bank; no personal evidence is inferred here.
+function mathUnits(topics, query = "") {
+  const needle = String(query).trim().toLowerCase();
+  return ["rat","real","alg","eq","geo"].flatMap(key => {
+    const topic = topics[key];
+    if (!topic) return [];
+    return diagnosticGroups(topic).flatMap(group => group.units.map(unit => ({
+      topic, point: group.point, unit: unit.id, name: unit.name,
+      id: group.point.slice(0,-2) + unit.id
+    })));
+  }).filter(row => !needle || [row.id,row.name,row.topic.title,row.topic.points[row.point]].some(value => value.toLowerCase().includes(needle)));
+}
+function targetedMathSession(row, dim, side, state) {
+  if (!/^D[1-8]$/.test(dim) || !["A","B"].includes(side)) throw new Error("请选择有效维度与题组");
+  const spec = makeSession(row.topic,"diagnostic",{unit:row.unit,dim,side});
+  if (!spec.questions.length) throw new Error("该维度没有对应题目");
+  const recorded = new Set((state.attempts || []).flatMap(record => (record.items || []).map(item => item.id)));
+  return {spec,recorded:spec.questions.some(q=>recorded.has(q.id)),draft:Boolean(state.drafts?.[spec.key])};
+}
 function lessonLink(topic, point) {
   if (!point) return topic.lesson;
   // lessonHeadings "title": the lesson keeps point ids in HTML comments, headings show the title only.
@@ -1054,6 +1073,7 @@ class KnowledgeStudy extends Plugin {
   render(root, key) {
     root.empty();
     root.addClass("ks-view");
+    if (key === "math-unit-index") { this.renderMathUnitIndex(root); return; }
     if (key === "rat-training") { this.renderTraining(root); return; }
     if (key === "rat-diagnostic") { this.renderDiagnostic(root); return; }
     if (key === "rat-comprehensive") { this.renderComprehensive(root, this.topics.rat); return; }
@@ -1082,6 +1102,45 @@ class KnowledgeStudy extends Plugin {
     }
   }
 
+  renderMathUnitIndex(parent) {
+    const area = parent.createDiv({cls:"ks-card"});
+    area.createEl("h3",{text:"数学错题定位与专项复测"});
+    area.createEl("p",{text:"先看学校证据；输入知识编号或关键词，直接选择所需维度。本机没有交卷记录不代表未见过题目。",cls:"ks-muted"});
+    const controls=area.createDiv({cls:"ks-actions"});
+    const search=controls.createEl("input",{attr:{type:"search",placeholder:"如 去括号、M7-EQ-03a","aria-label":"搜索知识单元"}});
+    const unit=controls.createEl("select",{attr:{"aria-label":"知识单元"}});
+    const dim=controls.createEl("select",{attr:{"aria-label":"评测维度"}});
+    const side=controls.createEl("select",{attr:{"aria-label":"诊断或复测"}});
+    side.createEl("option",{value:"A",text:"A 首次诊断"});
+    side.createEl("option",{value:"B",text:"B 复测"});
+    const status=area.createEl("p",{cls:"ks-muted",attr:{role:"status","aria-live":"polite"}});
+    const check=area.createEl("label");
+    const confirmed=check.createEl("input",{attr:{type:"checkbox"}});
+    check.createSpan({text:" 我已确认未见过这道题及解析（只作人工提醒，不自动认定掌握）"});
+    let rows=[];
+    const selected=()=>rows.find(row=>row.id===unit.value);
+    const describe=()=>{
+      confirmed.checked=false;
+      const row=selected();
+      if(!row||!dim.value){status.textContent="未找到对应知识单元，请调整关键词。";start.disabled=true;learn.disabled=true;return;}
+      const result=targetedMathSession(row,dim.value,side.value,this.state);
+      status.textContent=row.id+" · "+row.name+" · "+(result.recorded?"已有交卷记录，仅作练习":result.draft?"已有草稿，可继续；独立性需人工确认":"本机无交卷记录，仍需确认是否未见");
+      start.disabled=false;learn.disabled=false;confirmed.disabled=result.recorded||result.draft;
+    };
+    const fillDims=()=>{
+      dim.empty();const row=selected();
+      if(row)for(let i=1;i<=8;i++){const d="D"+i;if(row.topic.practice.some(q=>q.diagnostic&&q.unit===row.unit&&q.side===side.value&&q.dimensionV2===d))dim.createEl("option",{value:d,text:d+" "+V2_LABELS[i-1]+(i>=7?"（选做）":"")});}
+      if([...dim.options].some(o=>o.value==="D3"))dim.value="D3";
+      describe();
+    };
+    const fill=()=>{const previous=unit.value;rows=mathUnits(this.topics,search.value);unit.empty();for(const row of rows)unit.createEl("option",{value:row.id,text:row.id+" "+row.name});if(rows.some(row=>row.id===previous))unit.value=previous;fillDims();};
+    const buttons=area.createDiv({cls:"ks-actions"});
+    const learn=action(buttons,"打开对应图文课",()=>{const row=selected();if(row)return this.openLesson(row.topic,row.point);});
+    const start=action(buttons,"开始单维评测／练习",()=>{const row=selected();if(!row)return;const result=targetedMathSession(row,dim.value,side.value,this.state);if(!confirmed.checked||result.recorded||result.draft)new Notice("仅作练习或原作答参考；不能直接认定独立未见证据。");return this.openSession(result.spec);},true);
+    search.addEventListener("input",fill);unit.addEventListener("change",fillDims);side.addEventListener("change",fillDims);dim.addEventListener("change",describe);
+    fill();
+  }
+
   renderDiagnosticTopic(parent, topic) {
     const card = parent.createDiv({cls: "ks-card", attr: {"data-subject": topic.key}});
     card.createEl("p", {text: topic.subject, cls: "ks-subject"});
@@ -1097,9 +1156,11 @@ class KnowledgeStudy extends Plugin {
     action(actions, "打开图文课", () => this.openLesson(topic));
     this.renderDiagnostic(container, topic, false);
     if (topic.comprehensiveSets) this.renderComprehensive(container, topic, false);
-    const more = container.createEl("details", {cls: "ks-more"});
-    more.createEl("summary", {text: "分层训练（按需练习）"});
-    this.renderTraining(more, topic, false);
+    if (topic.practice.some(q => q.training)) {
+      const more = container.createEl("details", {cls: "ks-more"});
+      more.createEl("summary", {text: "分层训练（按需练习）"});
+      this.renderTraining(more, topic, false);
+    }
   }
 
   renderDiagnostic(parent, topic = this.topics.rat, wrap = true) {
