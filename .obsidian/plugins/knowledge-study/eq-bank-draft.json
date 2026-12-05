@@ -1,0 +1,5427 @@
+{
+  "title": "一元一次方程",
+  "subject": "数学",
+  "lesson": "七年级/数学/一元一次方程/一元一次方程.md",
+  "lessonHeadings": "title",
+  "paper": "七年级/数学/一元一次方程/一元一次方程-专项测评.md",
+  "mode": "diagnostic",
+  "points": {
+    "M7-EQ-01": "方程与解",
+    "M7-EQ-02": "等式性质与移项",
+    "M7-EQ-03": "括号与合并",
+    "M7-EQ-04": "去分母与分数方程",
+    "M7-EQ-05": "综合求解与纠错",
+    "M7-EQ-06": "设元、等量关系与实际检验",
+    "M7-EQ-07": "和差倍分与调配",
+    "M7-EQ-08": "行程问题",
+    "M7-EQ-09": "工程与效率",
+    "M7-EQ-10": "售价利润与分段计费"
+  },
+  "practice": [
+    {
+      "id": "M7-EQ-01a-D2-A",
+      "point": "M7-EQ-01",
+      "prompt": "为什么3x+2=8是方程，而3x+2不是？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "前者含未知数且是等式；后者只是代数式。",
+      "criteria": [
+        {
+          "label": "前者含未知数且是等式",
+          "max": 1
+        },
+        {
+          "label": "后者只是代数式。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "方程识别",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01a-D2-B",
+      "point": "M7-EQ-01",
+      "prompt": "为什么2+3=5不是方程，而2+x=5是？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "前者没有未知数；后者含未知数且是等式。",
+      "criteria": [
+        {
+          "label": "前者没有未知数",
+          "max": 1
+        },
+        {
+          "label": "后者含未知数且是等式。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "方程识别",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01a-D3-A",
+      "point": "M7-EQ-01",
+      "prompt": "判断2x=6、x²=4、x+y=3、x+1中哪些是一元一次方程。",
+      "type": "rubric",
+      "max": 1,
+      "sample": "只有2x=6。",
+      "criteria": [
+        {
+          "label": "只有2x=6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "方程识别",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01a-D3-B",
+      "point": "M7-EQ-01",
+      "prompt": "判断y/3=2、y²=9、a+b=5、7y中哪些是一元一次方程。",
+      "type": "rubric",
+      "max": 1,
+      "sample": "只有y/3=2。",
+      "criteria": [
+        {
+          "label": "只有y/3=2。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "方程识别",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01a-D4-A",
+      "point": "M7-EQ-01",
+      "prompt": "1/x=2是否是一元一次方程？为什么？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不是；未知数在分母。",
+      "criteria": [
+        {
+          "label": "不是",
+          "max": 1
+        },
+        {
+          "label": "未知数在分母。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "方程识别",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01a-D4-B",
+      "point": "M7-EQ-01",
+      "prompt": "2/y=3是否是一元一次方程？为什么？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不是；未知数在分母。",
+      "criteria": [
+        {
+          "label": "不是",
+          "max": 1
+        },
+        {
+          "label": "未知数在分母。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "方程识别",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01a-D5-A",
+      "point": "M7-EQ-01",
+      "prompt": "把4x+3=2x+9整理为ax=b并判断是否为一元一次方程。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "2x=6；是，系数非零。",
+      "criteria": [
+        {
+          "label": "2x=6",
+          "max": 1
+        },
+        {
+          "label": "是，系数非零。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "方程识别",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01a-D5-B",
+      "point": "M7-EQ-01",
+      "prompt": "把5y−2=3y+8整理为ay=b并判断。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "2y=10；是，系数非零。",
+      "criteria": [
+        {
+          "label": "2y=10",
+          "max": 1
+        },
+        {
+          "label": "是，系数非零。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "方程识别",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：方程识别；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D2-A",
+      "point": "M7-EQ-01",
+      "prompt": "为什么检验方程的解必须计算原方程两边？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "解须满足原等式；只算一边不能确认。",
+      "criteria": [
+        {
+          "label": "解须满足原等式",
+          "max": 1
+        },
+        {
+          "label": "只算一边不能确认。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "解的含义与检验",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D2-B",
+      "point": "M7-EQ-01",
+      "prompt": "为什么不能只代入变形后的方程检验？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "变形可能有误；须满足原方程。",
+      "criteria": [
+        {
+          "label": "变形可能有误",
+          "max": 1
+        },
+        {
+          "label": "须满足原方程。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "解的含义与检验",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D3-A",
+      "point": "M7-EQ-01",
+      "prompt": "检验x=2是否为3x−1=x+3的解。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "左5右5；是。",
+      "criteria": [
+        {
+          "label": "左5右5",
+          "max": 1
+        },
+        {
+          "label": "是。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "解的含义与检验",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D3-B",
+      "point": "M7-EQ-01",
+      "prompt": "检验y=−2是否为2y+1=y−1的解。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "左−3右−3；是。",
+      "criteria": [
+        {
+          "label": "左−3右−3",
+          "max": 1
+        },
+        {
+          "label": "是。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "解的含义与检验",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D4-A",
+      "point": "M7-EQ-01",
+      "prompt": "x=3是2x+1=7的解，也是2x+1=8的解吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不是；第二式左7右8。",
+      "criteria": [
+        {
+          "label": "不是",
+          "max": 1
+        },
+        {
+          "label": "第二式左7右8。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "解的含义与检验",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D4-B",
+      "point": "M7-EQ-01",
+      "prompt": "y=4使y+2=6成立，也是y+2=7的解吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不是；左6右7。",
+      "criteria": [
+        {
+          "label": "不是",
+          "max": 1
+        },
+        {
+          "label": "左6右7。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "解的含义与检验",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D5-A",
+      "point": "M7-EQ-01",
+      "prompt": "已知x=−2是3x+a=4的解，求a并检验。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "−6+a=4；a=10；代回左4右4。",
+      "criteria": [
+        {
+          "label": "−6+a=4",
+          "max": 1
+        },
+        {
+          "label": "a=10",
+          "max": 1
+        },
+        {
+          "label": "代回左4右4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "解的含义与检验",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D5-B",
+      "point": "M7-EQ-01",
+      "prompt": "已知y=3是2y−b=1的解，求b并检验。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "6−b=1；b=5；代回左1右1。",
+      "criteria": [
+        {
+          "label": "6−b=1",
+          "max": 1
+        },
+        {
+          "label": "b=5",
+          "max": 1
+        },
+        {
+          "label": "代回左1右1。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "解的含义与检验",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D7-A",
+      "point": "M7-EQ-01",
+      "prompt": "构造含括号且两边都有x、唯一解为3的方程，说明唯一性。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "如2(x+1)=x+5；整理x=3，系数非零。",
+      "criteria": [
+        {
+          "label": "如2(x+1)=x+5",
+          "max": 1
+        },
+        {
+          "label": "整理x=3，系数非零。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "解的含义与检验",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01b-D7-B",
+      "point": "M7-EQ-01",
+      "prompt": "构造含括号且两边都有y、唯一解为−2的方程。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "如3(y−1)=y−7；整理2y=−4，系数非零。",
+      "criteria": [
+        {
+          "label": "如3(y−1)=y−7",
+          "max": 1
+        },
+        {
+          "label": "整理2y=−4，系数非零。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "01b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "解的含义与检验",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：解的含义与检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02a-D2-A",
+      "point": "M7-EQ-02",
+      "prompt": "为什么等式两边同除必须要求除数不为0？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "除以0无意义。",
+      "criteria": [
+        {
+          "label": "除以0无意义。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "等式性质及非零条件",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：等式性质及非零条件；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02a-D2-B",
+      "point": "M7-EQ-02",
+      "prompt": "为什么两边同乘0不能保证同解？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "乘0变成0=0，丢失原限制。",
+      "criteria": [
+        {
+          "label": "乘0变成0=0，丢失原限制。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "等式性质及非零条件",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：等式性质及非零条件；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02a-D3-A",
+      "point": "M7-EQ-02",
+      "prompt": "将3x−5=7两边同加5，再同除3。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "3x=12；x=4。",
+      "criteria": [
+        {
+          "label": "3x=12",
+          "max": 1
+        },
+        {
+          "label": "x=4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "等式性质及非零条件",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：等式性质及非零条件；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02a-D3-B",
+      "point": "M7-EQ-02",
+      "prompt": "将4y+3=15两边同减3，再同除4。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "4y=12；y=3。",
+      "criteria": [
+        {
+          "label": "4y=12",
+          "max": 1
+        },
+        {
+          "label": "y=3。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "等式性质及非零条件",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：等式性质及非零条件；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02a-D4-A",
+      "point": "M7-EQ-02",
+      "prompt": "从−2x=6推出x=3，对吗？说明。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "错；同除−2，x=−3。",
+      "criteria": [
+        {
+          "label": "错",
+          "max": 1
+        },
+        {
+          "label": "同除−2，x=−3。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "等式性质及非零条件",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：等式性质及非零条件；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02a-D4-B",
+      "point": "M7-EQ-02",
+      "prompt": "从−3y=12推出y=4，对吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "错；同除−3，y=−4。",
+      "criteria": [
+        {
+          "label": "错",
+          "max": 1
+        },
+        {
+          "label": "同除−3，y=−4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "等式性质及非零条件",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：等式性质及非零条件；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02a-D5-A",
+      "point": "M7-EQ-02",
+      "prompt": "不展开，解5(x−2)=20并说明依据。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "同除5得x−2=4；同加2得x=6。",
+      "criteria": [
+        {
+          "label": "同除5得x−2=4",
+          "max": 1
+        },
+        {
+          "label": "同加2得x=6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "等式性质及非零条件",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：等式性质及非零条件；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02a-D5-B",
+      "point": "M7-EQ-02",
+      "prompt": "不展开，解−3(y+1)=12并说明依据。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "同除−3得y+1=−4；同减1得y=−5。",
+      "criteria": [
+        {
+          "label": "同除−3得y+1=−4",
+          "max": 1
+        },
+        {
+          "label": "同减1得y=−5。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "等式性质及非零条件",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：等式性质及非零条件；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D2-A",
+      "point": "M7-EQ-02",
+      "prompt": "解释5x−4=2x+8为何可变为5x−2x=8+4。",
+      "type": "rubric",
+      "max": 1,
+      "sample": "两边同减2x、同加4。",
+      "criteria": [
+        {
+          "label": "两边同减2x、同加4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "移项与同解变形",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D2-B",
+      "point": "M7-EQ-02",
+      "prompt": "解释4y+3=y−6为何可变为4y−y=−6−3。",
+      "type": "rubric",
+      "max": 1,
+      "sample": "两边同减y、同减3。",
+      "criteria": [
+        {
+          "label": "两边同减y、同减3。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "移项与同解变形",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D3-A",
+      "point": "M7-EQ-02",
+      "prompt": "解7x−5=3x+11。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "4x=16；x=4。",
+      "criteria": [
+        {
+          "label": "4x=16",
+          "max": 1
+        },
+        {
+          "label": "x=4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "移项与同解变形",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D3-B",
+      "point": "M7-EQ-02",
+      "prompt": "解6y+7=2y−9。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "4y=−16；y=−4。",
+      "criteria": [
+        {
+          "label": "4y=−16",
+          "max": 1
+        },
+        {
+          "label": "y=−4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "移项与同解变形",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D4-A",
+      "point": "M7-EQ-02",
+      "prompt": "2x−5=x+3移项写成2x−x=3−5，找错。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "−5移到右边应为+5；右边8。",
+      "criteria": [
+        {
+          "label": "−5移到右边应为+5",
+          "max": 1
+        },
+        {
+          "label": "右边8。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "移项与同解变形",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D4-B",
+      "point": "M7-EQ-02",
+      "prompt": "3y+4=y−2移项写成3y−y=−2+4，找错。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "+4移到右边应为−4；右边−6。",
+      "criteria": [
+        {
+          "label": "+4移到右边应为−4",
+          "max": 1
+        },
+        {
+          "label": "右边−6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "移项与同解变形",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D5-A",
+      "point": "M7-EQ-02",
+      "prompt": "解3−2x=5x−11并说明移项依据。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "−7x=−14；x=2；两边同加减。",
+      "criteria": [
+        {
+          "label": "−7x=−14",
+          "max": 1
+        },
+        {
+          "label": "x=2",
+          "max": 1
+        },
+        {
+          "label": "两边同加减。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "移项与同解变形",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D5-B",
+      "point": "M7-EQ-02",
+      "prompt": "解7−3y=2y+12并说明依据。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "−5y=5；y=−1；等式性质1。",
+      "criteria": [
+        {
+          "label": "−5y=5",
+          "max": 1
+        },
+        {
+          "label": "y=−1",
+          "max": 1
+        },
+        {
+          "label": "等式性质1。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "移项与同解变形",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D7-A",
+      "point": "M7-EQ-02",
+      "prompt": "观察2x+3=2x+5、2x+3=2x+3、2x+3=3x+3，说明解的情况。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "无解；任意实数；x=0。",
+      "criteria": [
+        {
+          "label": "无解",
+          "max": 1
+        },
+        {
+          "label": "任意实数",
+          "max": 1
+        },
+        {
+          "label": "x=0。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "移项与同解变形",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-02b-D7-B",
+      "point": "M7-EQ-02",
+      "prompt": "观察3y−1=3y+2、3y−1=3y−1、3y−1=4y−1，说明解情况。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "无解；任意实数；y=0。",
+      "criteria": [
+        {
+          "label": "无解",
+          "max": 1
+        },
+        {
+          "label": "任意实数",
+          "max": 1
+        },
+        {
+          "label": "y=0。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "02b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "移项与同解变形",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：移项与同解变形；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03a-D2-A",
+      "point": "M7-EQ-03",
+      "prompt": "为什么−2(x−3)=−2x+6？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "分配律；−2分别乘x和−3。",
+      "criteria": [
+        {
+          "label": "分配律",
+          "max": 1
+        },
+        {
+          "label": "−2分别乘x和−3。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "去括号与符号",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：去括号与符号；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03a-D2-B",
+      "point": "M7-EQ-03",
+      "prompt": "为什么−3(y−2)=−3y+6？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "分配律；−3分别乘y和−2。",
+      "criteria": [
+        {
+          "label": "分配律",
+          "max": 1
+        },
+        {
+          "label": "−3分别乘y和−2。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "去括号与符号",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：去括号与符号；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03a-D3-A",
+      "point": "M7-EQ-03",
+      "prompt": "解3(x+4)=21。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "3x+12=21；x=3。",
+      "criteria": [
+        {
+          "label": "3x+12=21",
+          "max": 1
+        },
+        {
+          "label": "x=3。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "去括号与符号",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：去括号与符号；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03a-D3-B",
+      "point": "M7-EQ-03",
+      "prompt": "解4(y−2)=12。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "4y−8=12；y=5。",
+      "criteria": [
+        {
+          "label": "4y−8=12",
+          "max": 1
+        },
+        {
+          "label": "y=5。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "去括号与符号",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：去括号与符号；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03a-D4-A",
+      "point": "M7-EQ-03",
+      "prompt": "5−2(x+1)=9被写成5−2x+2=9，指出错误。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "−2乘+1应为−2；正确5−2x−2=9。",
+      "criteria": [
+        {
+          "label": "−2乘+1应为−2",
+          "max": 1
+        },
+        {
+          "label": "正确5−2x−2=9。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "去括号与符号",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：去括号与符号；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03a-D4-B",
+      "point": "M7-EQ-03",
+      "prompt": "7−3(y−2)=4被写成7−3y−6=4，指出错误。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "−3乘−2为+6；正确7−3y+6=4。",
+      "criteria": [
+        {
+          "label": "−3乘−2为+6",
+          "max": 1
+        },
+        {
+          "label": "正确7−3y+6=4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "去括号与符号",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：去括号与符号；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03a-D5-A",
+      "point": "M7-EQ-03",
+      "prompt": "解5−3(2−x)=2(x+4)−1并检验。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "−1+3x=2x+7；x=8；左右均23。",
+      "criteria": [
+        {
+          "label": "−1+3x=2x+7",
+          "max": 1
+        },
+        {
+          "label": "x=8",
+          "max": 1
+        },
+        {
+          "label": "左右均23。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "去括号与符号",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：去括号与符号；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03a-D5-B",
+      "point": "M7-EQ-03",
+      "prompt": "解4−2(3−y)=3(y−1)+5并检验。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "−2+2y=3y+2；y=−4；左右均−10。",
+      "criteria": [
+        {
+          "label": "−2+2y=3y+2",
+          "max": 1
+        },
+        {
+          "label": "y=−4",
+          "max": 1
+        },
+        {
+          "label": "左右均−10。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "去括号与符号",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：去括号与符号；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D2-A",
+      "point": "M7-EQ-03",
+      "prompt": "为什么4x−7x等于−3x而非−3？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "系数相减，字母部分保留。",
+      "criteria": [
+        {
+          "label": "系数相减，字母部分保留。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "合并未知项与常数",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D2-B",
+      "point": "M7-EQ-03",
+      "prompt": "为什么−2y+5y等于3y而非3y²？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "只合并系数，不改变字母指数。",
+      "criteria": [
+        {
+          "label": "只合并系数，不改变字母指数。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "合并未知项与常数",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D3-A",
+      "point": "M7-EQ-03",
+      "prompt": "解3x+2x−7=18。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "5x=25；x=5。",
+      "criteria": [
+        {
+          "label": "5x=25",
+          "max": 1
+        },
+        {
+          "label": "x=5。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "合并未知项与常数",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D3-B",
+      "point": "M7-EQ-03",
+      "prompt": "解4y−6y+3=11。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "−2y=8；y=−4。",
+      "criteria": [
+        {
+          "label": "−2y=8",
+          "max": 1
+        },
+        {
+          "label": "y=−4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "合并未知项与常数",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D4-A",
+      "point": "M7-EQ-03",
+      "prompt": "4x−x+2=11合并为4x=9，错在哪里？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "4x−x=3x；正确3x=9。",
+      "criteria": [
+        {
+          "label": "4x−x=3x",
+          "max": 1
+        },
+        {
+          "label": "正确3x=9。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "合并未知项与常数",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D4-B",
+      "point": "M7-EQ-03",
+      "prompt": "5y−2y−3=9合并为7y=12，错在哪里？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "5y−2y=3y；正确3y=12。",
+      "criteria": [
+        {
+          "label": "5y−2y=3y",
+          "max": 1
+        },
+        {
+          "label": "正确3y=12。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "合并未知项与常数",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D5-A",
+      "point": "M7-EQ-03",
+      "prompt": "解2(3x−1)−x=4x+7，写合并过程。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "6x−2−x=4x+7；5x−2=4x+7；x=9。",
+      "criteria": [
+        {
+          "label": "6x−2−x=4x+7",
+          "max": 1
+        },
+        {
+          "label": "5x−2=4x+7",
+          "max": 1
+        },
+        {
+          "label": "x=9。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "合并未知项与常数",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D5-B",
+      "point": "M7-EQ-03",
+      "prompt": "解3(2y+1)−2y=3y−4，写合并过程。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "6y+3−2y=3y−4；4y+3=3y−4；y=−7。",
+      "criteria": [
+        {
+          "label": "6y+3−2y=3y−4",
+          "max": 1
+        },
+        {
+          "label": "4y+3=3y−4",
+          "max": 1
+        },
+        {
+          "label": "y=−7。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "合并未知项与常数",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D7-A",
+      "point": "M7-EQ-03",
+      "prompt": "解5(x−2)+3(x−2)=24，给出整体法与展开法，比较。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "整体8(x−2)=24；展开8x−16=24；均x=5，整体更短。",
+      "criteria": [
+        {
+          "label": "整体8(x−2)=24",
+          "max": 1
+        },
+        {
+          "label": "展开8x−16=24",
+          "max": 1
+        },
+        {
+          "label": "均x=5，整体更短。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "合并未知项与常数",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-03b-D7-B",
+      "point": "M7-EQ-03",
+      "prompt": "解4(y+1)+2(y+1)=18，给出两法并比较。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "整体6(y+1)=18；展开6y+6=18；均y=2，整体更短。",
+      "criteria": [
+        {
+          "label": "整体6(y+1)=18",
+          "max": 1
+        },
+        {
+          "label": "展开6y+6=18",
+          "max": 1
+        },
+        {
+          "label": "均y=2，整体更短。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "03b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "合并未知项与常数",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：合并未知项与常数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04a-D2-A",
+      "point": "M7-EQ-04",
+      "prompt": "为何x/3+1=x/2去分母时1也乘6？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "两边同乘6；分配律作用于每项。",
+      "criteria": [
+        {
+          "label": "两边同乘6",
+          "max": 1
+        },
+        {
+          "label": "分配律作用于每项。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "公倍数与每项同乘",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：公倍数与每项同乘；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04a-D2-B",
+      "point": "M7-EQ-04",
+      "prompt": "为何y/4−2=y/6去分母时−2也乘12？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "同乘12作用于每项。",
+      "criteria": [
+        {
+          "label": "同乘12作用于每项。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "公倍数与每项同乘",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：公倍数与每项同乘；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04a-D3-A",
+      "point": "M7-EQ-04",
+      "prompt": "写x/4+x/6=5去分母的第一步并求解。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "3x+2x=60；x=12。",
+      "criteria": [
+        {
+          "label": "3x+2x=60",
+          "max": 1
+        },
+        {
+          "label": "x=12。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "公倍数与每项同乘",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：公倍数与每项同乘；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04a-D3-B",
+      "point": "M7-EQ-04",
+      "prompt": "写y/3+y/5=8去分母第一步并求解。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "5y+3y=120；y=15。",
+      "criteria": [
+        {
+          "label": "5y+3y=120",
+          "max": 1
+        },
+        {
+          "label": "y=15。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "公倍数与每项同乘",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：公倍数与每项同乘；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04a-D4-A",
+      "point": "M7-EQ-04",
+      "prompt": "x/2+1=3变为x+1=6，找错。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "1漏乘2；正确x+2=6。",
+      "criteria": [
+        {
+          "label": "1漏乘2",
+          "max": 1
+        },
+        {
+          "label": "正确x+2=6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "公倍数与每项同乘",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：公倍数与每项同乘；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04a-D4-B",
+      "point": "M7-EQ-04",
+      "prompt": "y/3−2=4变为y−2=12，找错。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "−2漏乘3；正确y−6=12。",
+      "criteria": [
+        {
+          "label": "−2漏乘3",
+          "max": 1
+        },
+        {
+          "label": "正确y−6=12。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "公倍数与每项同乘",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：公倍数与每项同乘；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04a-D5-A",
+      "point": "M7-EQ-04",
+      "prompt": "解x/3−1=x/2，并说明为什么选择6。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "6是3和2的最小公倍数；2x−6=3x；x=−6。",
+      "criteria": [
+        {
+          "label": "6是3和2的最小公倍数",
+          "max": 1
+        },
+        {
+          "label": "2x−6=3x",
+          "max": 1
+        },
+        {
+          "label": "x=−6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "公倍数与每项同乘",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：公倍数与每项同乘；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04a-D5-B",
+      "point": "M7-EQ-04",
+      "prompt": "解y/4+2=y/6，说明为什么选择12。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "12是4和6的最小公倍数；3y+24=2y；y=−24。",
+      "criteria": [
+        {
+          "label": "12是4和6的最小公倍数",
+          "max": 1
+        },
+        {
+          "label": "3y+24=2y",
+          "max": 1
+        },
+        {
+          "label": "y=−24。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "公倍数与每项同乘",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：公倍数与每项同乘；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D2-A",
+      "point": "M7-EQ-04",
+      "prompt": "为何(x−1)/3乘6得到2(x−1)，而非2x−1？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "分数线表示分子整体除3；2乘整个分子。",
+      "criteria": [
+        {
+          "label": "分数线表示分子整体除3",
+          "max": 1
+        },
+        {
+          "label": "2乘整个分子。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "分子整体与分数系数",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D2-B",
+      "point": "M7-EQ-04",
+      "prompt": "为何(y+2)/4乘12得到3(y+2)，而非3y+2？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "3作用于整个分子。",
+      "criteria": [
+        {
+          "label": "3作用于整个分子。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "分子整体与分数系数",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D3-A",
+      "point": "M7-EQ-04",
+      "prompt": "解(x+1)/2=5。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "x+1=10；x=9。",
+      "criteria": [
+        {
+          "label": "x+1=10",
+          "max": 1
+        },
+        {
+          "label": "x=9。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "分子整体与分数系数",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D3-B",
+      "point": "M7-EQ-04",
+      "prompt": "解(y−2)/3=4。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "y−2=12；y=14。",
+      "criteria": [
+        {
+          "label": "y−2=12",
+          "max": 1
+        },
+        {
+          "label": "y=14。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "分子整体与分数系数",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D4-A",
+      "point": "M7-EQ-04",
+      "prompt": "−(x+2)/4乘12写成−3x+2，纠正。",
+      "type": "rubric",
+      "max": 1,
+      "sample": "−3(x+2)=−3x−6。",
+      "criteria": [
+        {
+          "label": "−3(x+2)=−3x−6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "分子整体与分数系数",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D4-B",
+      "point": "M7-EQ-04",
+      "prompt": "−(y−1)/3乘6写成−2y−1，纠正。",
+      "type": "rubric",
+      "max": 1,
+      "sample": "−2(y−1)=−2y+2。",
+      "criteria": [
+        {
+          "label": "−2(y−1)=−2y+2。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "分子整体与分数系数",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D5-A",
+      "point": "M7-EQ-04",
+      "prompt": "解(2x−1)/3−(x+2)/4=1，写去分母步骤。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "4(2x−1)−3(x+2)=12；5x=22；x=22/5。",
+      "criteria": [
+        {
+          "label": "4(2x−1)−3(x+2)=12",
+          "max": 1
+        },
+        {
+          "label": "5x=22",
+          "max": 1
+        },
+        {
+          "label": "x=22/5。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "分子整体与分数系数",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D5-B",
+      "point": "M7-EQ-04",
+      "prompt": "解(3y+1)/4−(y−2)/6=2，写去分母步骤。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "3(3y+1)−2(y−2)=24；7y=17；y=17/7。",
+      "criteria": [
+        {
+          "label": "3(3y+1)−2(y−2)=24",
+          "max": 1
+        },
+        {
+          "label": "7y=17",
+          "max": 1
+        },
+        {
+          "label": "y=17/7。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "分子整体与分数系数",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D7-A",
+      "point": "M7-EQ-04",
+      "prompt": "解(2x−1)/3=(x+a)/2−1，右边−1漏乘6，误得x=2，求a及正确解。",
+      "type": "rubric",
+      "max": 4,
+      "sample": "误式4x−2=3x+3a−1；a=1/3；正确4x−2=3x+1−6；x=−3。",
+      "criteria": [
+        {
+          "label": "误式4x−2=3x+3a−1",
+          "max": 1
+        },
+        {
+          "label": "a=1/3",
+          "max": 1
+        },
+        {
+          "label": "正确4x−2=3x+1−6",
+          "max": 1
+        },
+        {
+          "label": "x=−3。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "分子整体与分数系数",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-04b-D7-B",
+      "point": "M7-EQ-04",
+      "prompt": "解(3y+1)/4=(y+b)/2−1，右边−1漏乘4，误得y=4，求b及正确解。",
+      "type": "rubric",
+      "max": 4,
+      "sample": "误式3y+1=2y+2b−1；b=3；正确3y+1=2y+6−4；y=1。",
+      "criteria": [
+        {
+          "label": "误式3y+1=2y+2b−1",
+          "max": 1
+        },
+        {
+          "label": "b=3",
+          "max": 1
+        },
+        {
+          "label": "正确3y+1=2y+6−4",
+          "max": 1
+        },
+        {
+          "label": "y=1。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "04b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "分子整体与分数系数",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：分子整体与分数系数；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05a-D2-A",
+      "point": "M7-EQ-05",
+      "prompt": "解4(x−2)=12为何可先同除4？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "4非零；整体除4保持同解。",
+      "criteria": [
+        {
+          "label": "4非零",
+          "max": 1
+        },
+        {
+          "label": "整体除4保持同解。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "方法选择与完整求解",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方法选择与完整求解；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05a-D2-B",
+      "point": "M7-EQ-05",
+      "prompt": "解−5(y+1)=20为何可先同除−5？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "−5非零；同除保持同解。",
+      "criteria": [
+        {
+          "label": "−5非零",
+          "max": 1
+        },
+        {
+          "label": "同除保持同解。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "方法选择与完整求解",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方法选择与完整求解；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05a-D3-A",
+      "point": "M7-EQ-05",
+      "prompt": "解0.3x−1.2=0.5x。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "3x−12=5x；x=−6。",
+      "criteria": [
+        {
+          "label": "3x−12=5x",
+          "max": 1
+        },
+        {
+          "label": "x=−6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "方法选择与完整求解",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方法选择与完整求解；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05a-D3-B",
+      "point": "M7-EQ-05",
+      "prompt": "解0.4y+1.5=0.7y。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "4y+15=7y；y=5。",
+      "criteria": [
+        {
+          "label": "4y+15=7y",
+          "max": 1
+        },
+        {
+          "label": "y=5。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "方法选择与完整求解",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方法选择与完整求解；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05a-D4-A",
+      "point": "M7-EQ-05",
+      "prompt": "5x=17被写成x=5/17，找错。",
+      "type": "rubric",
+      "max": 1,
+      "sample": "应右边除系数，x=17/5。",
+      "criteria": [
+        {
+          "label": "应右边除系数，x=17/5。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "方法选择与完整求解",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方法选择与完整求解；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05a-D4-B",
+      "point": "M7-EQ-05",
+      "prompt": "−4y=9被写成y=−4/9，找错。",
+      "type": "rubric",
+      "max": 1,
+      "sample": "应9÷(−4)，y=−9/4。",
+      "criteria": [
+        {
+          "label": "应9÷(−4)，y=−9/4。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "方法选择与完整求解",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：方法选择与完整求解；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05a-D5-A",
+      "point": "M7-EQ-05",
+      "prompt": "解(x−3)/2−(2x+1)/3=1−x，检验。",
+      "type": "rubric",
+      "max": 4,
+      "sample": "3(x−3)−2(2x+1)=6−6x；5x=17；x=17/5；两边均−12/5。",
+      "criteria": [
+        {
+          "label": "3(x−3)−2(2x+1)=6−6x",
+          "max": 1
+        },
+        {
+          "label": "5x=17",
+          "max": 1
+        },
+        {
+          "label": "x=17/5",
+          "max": 1
+        },
+        {
+          "label": "两边均−12/5。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "方法选择与完整求解",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：方法选择与完整求解；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05a-D5-B",
+      "point": "M7-EQ-05",
+      "prompt": "解(y+2)/3−(y−1)/2=2−y，检验。",
+      "type": "rubric",
+      "max": 4,
+      "sample": "2(y+2)−3(y−1)=12−6y；5y=5；y=1；两边均1。",
+      "criteria": [
+        {
+          "label": "2(y+2)−3(y−1)=12−6y",
+          "max": 1
+        },
+        {
+          "label": "5y=5",
+          "max": 1
+        },
+        {
+          "label": "y=1",
+          "max": 1
+        },
+        {
+          "label": "两边均1。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "方法选择与完整求解",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：方法选择与完整求解；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D2-A",
+      "point": "M7-EQ-05",
+      "prompt": "错误变形后代回新方程成立，能证明原解正确吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不能；变形可能改变解，须代回原式。",
+      "criteria": [
+        {
+          "label": "不能",
+          "max": 1
+        },
+        {
+          "label": "变形可能改变解，须代回原式。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "错误定位与原式检验",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D2-B",
+      "point": "M7-EQ-05",
+      "prompt": "为什么一个正确结果不能说明中间每步都正确？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不同错误可能抵消；每步须符合等价依据。",
+      "criteria": [
+        {
+          "label": "不同错误可能抵消",
+          "max": 1
+        },
+        {
+          "label": "每步须符合等价依据。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "错误定位与原式检验",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D3-A",
+      "point": "M7-EQ-05",
+      "prompt": "检验x=3是否为(x+1)/2=2的解。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "左2右2；是。",
+      "criteria": [
+        {
+          "label": "左2右2",
+          "max": 1
+        },
+        {
+          "label": "是。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "错误定位与原式检验",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D3-B",
+      "point": "M7-EQ-05",
+      "prompt": "检验y=−1是否为(y−2)/3=−1的解。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "左−1右−1；是。",
+      "criteria": [
+        {
+          "label": "左−1右−1",
+          "max": 1
+        },
+        {
+          "label": "是。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "错误定位与原式检验",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D4-A",
+      "point": "M7-EQ-05",
+      "prompt": "解(x−1)/3=2时写成x−1=2，找错并改正。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "右边漏乘3；x−1=6；x=7。",
+      "criteria": [
+        {
+          "label": "右边漏乘3",
+          "max": 1
+        },
+        {
+          "label": "x−1=6",
+          "max": 1
+        },
+        {
+          "label": "x=7。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "错误定位与原式检验",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D4-B",
+      "point": "M7-EQ-05",
+      "prompt": "解(y+2)/4=3时写成y+2=3，找错并改正。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "右边漏乘4；y+2=12；y=10。",
+      "criteria": [
+        {
+          "label": "右边漏乘4",
+          "max": 1
+        },
+        {
+          "label": "y+2=12",
+          "max": 1
+        },
+        {
+          "label": "y=10。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "错误定位与原式检验",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D5-A",
+      "point": "M7-EQ-05",
+      "prompt": "解(x−1)/3−(x+1)/6=1，第一步写成2(x−1)−x+1=1。找两处错误并求解。",
+      "type": "rubric",
+      "max": 4,
+      "sample": "右边应6；减分子应为−(x+1)；正确2(x−1)−(x+1)=6；x=9。",
+      "criteria": [
+        {
+          "label": "右边应6",
+          "max": 1
+        },
+        {
+          "label": "减分子应为−(x+1)",
+          "max": 1
+        },
+        {
+          "label": "正确2(x−1)−(x+1)=6",
+          "max": 1
+        },
+        {
+          "label": "x=9。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "错误定位与原式检验",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D5-B",
+      "point": "M7-EQ-05",
+      "prompt": "解(y+1)/2−(y−2)/3=2，写成3(y+1)−2y−4=2。找两处错误并解。",
+      "type": "rubric",
+      "max": 4,
+      "sample": "右边应12；−2(y−2)=−2y+4；正确3(y+1)−2(y−2)=12；y=5。",
+      "criteria": [
+        {
+          "label": "右边应12",
+          "max": 1
+        },
+        {
+          "label": "−2(y−2)=−2y+4",
+          "max": 1
+        },
+        {
+          "label": "正确3(y+1)−2(y−2)=12",
+          "max": 1
+        },
+        {
+          "label": "y=5。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "错误定位与原式检验",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D7-A",
+      "point": "M7-EQ-05",
+      "prompt": "已知2(x−1)=x+1与(k−x)/2=x+k同解，求k。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "首式x=3；代入得k=−9。",
+      "criteria": [
+        {
+          "label": "首式x=3",
+          "max": 1
+        },
+        {
+          "label": "代入得k=−9。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "错误定位与原式检验",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-05b-D7-B",
+      "point": "M7-EQ-05",
+      "prompt": "已知3(y+1)=2y+5与(m−y)/2=y+m同解，求m。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "首式y=2；代入m=−6。",
+      "criteria": [
+        {
+          "label": "首式y=2",
+          "max": 1
+        },
+        {
+          "label": "代入m=−6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "05b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "错误定位与原式检验",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：错误定位与原式检验；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06a-D2-A",
+      "point": "M7-EQ-06",
+      "prompt": "为何用x+(20−x)=20无法求两类物品数量？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "只是重复总数关系；需要另一个独立条件。",
+      "criteria": [
+        {
+          "label": "只是重复总数关系",
+          "max": 1
+        },
+        {
+          "label": "需要另一个独立条件。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "设未知数与列等量关系",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：设未知数与列等量关系；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06a-D2-B",
+      "point": "M7-EQ-06",
+      "prompt": "甲x人、乙30−x人，为何x+30−x=30不能确定x？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "恒等式；未使用其他数量条件。",
+      "criteria": [
+        {
+          "label": "恒等式",
+          "max": 1
+        },
+        {
+          "label": "未使用其他数量条件。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "设未知数与列等量关系",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：设未知数与列等量关系；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06a-D3-A",
+      "point": "M7-EQ-06",
+      "prompt": "带60元买4本同价本子剩12元，设元列方程并解。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "设单价x元；60−4x=12；x=12。",
+      "criteria": [
+        {
+          "label": "设单价x元",
+          "max": 1
+        },
+        {
+          "label": "60−4x=12",
+          "max": 1
+        },
+        {
+          "label": "x=12。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "设未知数与列等量关系",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：设未知数与列等量关系；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06a-D3-B",
+      "point": "M7-EQ-06",
+      "prompt": "带80元买5件同价物品剩15元，设元列式并解。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "设单价x元；80−5x=15；x=13。",
+      "criteria": [
+        {
+          "label": "设单价x元",
+          "max": 1
+        },
+        {
+          "label": "80−5x=15",
+          "max": 1
+        },
+        {
+          "label": "x=13。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "设未知数与列等量关系",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：设未知数与列等量关系；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06a-D4-A",
+      "point": "M7-EQ-06",
+      "prompt": "买3件单价x元的物品加一次运费5元，总价35元。3(x+5)=35对吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不对；运费只付一次，应3x+5=35。",
+      "criteria": [
+        {
+          "label": "不对",
+          "max": 1
+        },
+        {
+          "label": "运费只付一次，应3x+5=35。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "设未知数与列等量关系",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：设未知数与列等量关系；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06a-D4-B",
+      "point": "M7-EQ-06",
+      "prompt": "买4件单价x元物品加一次包装费2元，共42元，4(x+2)=42对吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不对；应4x+2=42。",
+      "criteria": [
+        {
+          "label": "不对",
+          "max": 1
+        },
+        {
+          "label": "应4x+2=42。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "设未知数与列等量关系",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：设未知数与列等量关系；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06a-D5-A",
+      "point": "M7-EQ-06",
+      "prompt": "苹果单价x元/千克，梨每千克便宜2元，买3千克苹果和2千克梨共31元。求单价。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "3x+2(x−2)=31；苹果7元/千克；梨5元/千克。",
+      "criteria": [
+        {
+          "label": "3x+2(x−2)=31",
+          "max": 1
+        },
+        {
+          "label": "苹果7元/千克",
+          "max": 1
+        },
+        {
+          "label": "梨5元/千克。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "设未知数与列等量关系",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：设未知数与列等量关系；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06a-D5-B",
+      "point": "M7-EQ-06",
+      "prompt": "甲商品单价x元，乙贵3元，买2件甲和3件乙共44元。求单价。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "2x+3(x+3)=44；甲7元；乙10元。",
+      "criteria": [
+        {
+          "label": "2x+3(x+3)=44",
+          "max": 1
+        },
+        {
+          "label": "甲7元",
+          "max": 1
+        },
+        {
+          "label": "乙10元。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "设未知数与列等量关系",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：设未知数与列等量关系；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D2-A",
+      "point": "M7-EQ-06",
+      "prompt": "为什么人数方程得到2.5不能直接写3人？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "3不一定满足原等量关系；须区分恰好与至少。",
+      "criteria": [
+        {
+          "label": "3不一定满足原等量关系",
+          "max": 1
+        },
+        {
+          "label": "须区分恰好与至少。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "整数约束与实际意义",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D2-B",
+      "point": "M7-EQ-06",
+      "prompt": "为什么求车辆数出现7.5不能总是四舍五入？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "满载与至少容纳是不同约束；至少需向上取整。",
+      "criteria": [
+        {
+          "label": "满载与至少容纳是不同约束",
+          "max": 1
+        },
+        {
+          "label": "至少需向上取整。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "整数约束与实际意义",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D3-A",
+      "point": "M7-EQ-06",
+      "prompt": "30人每车坐4人，允许最后一车不满，最少几车？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "7车仅28人；8车足够。",
+      "criteria": [
+        {
+          "label": "7车仅28人",
+          "max": 1
+        },
+        {
+          "label": "8车足够。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "整数约束与实际意义",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D3-B",
+      "point": "M7-EQ-06",
+      "prompt": "26人每车坐5人，允许末车不满，最少几车？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "5车仅25人；6车足够。",
+      "criteria": [
+        {
+          "label": "5车仅25人",
+          "max": 1
+        },
+        {
+          "label": "6车足够。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "整数约束与实际意义",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D4-A",
+      "point": "M7-EQ-06",
+      "prompt": "两队总人数31，甲比乙多4人，是否可行？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "2x+4=31得x=13.5；非整数，不可行。",
+      "criteria": [
+        {
+          "label": "2x+4=31得x=13.5",
+          "max": 1
+        },
+        {
+          "label": "非整数，不可行。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "整数约束与实际意义",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D4-B",
+      "point": "M7-EQ-06",
+      "prompt": "两组总人数35，甲比乙少6人，是否可行？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "2x+6=35得x=14.5；不可行。",
+      "criteria": [
+        {
+          "label": "2x+6=35得x=14.5",
+          "max": 1
+        },
+        {
+          "label": "不可行。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "整数约束与实际意义",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D5-A",
+      "point": "M7-EQ-06",
+      "prompt": "每盒6个球，有43个。恰好装满可行吗？末盒可不满最少几盒？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "6x=43无整数解；最少8盒。",
+      "criteria": [
+        {
+          "label": "6x=43无整数解",
+          "max": 1
+        },
+        {
+          "label": "最少8盒。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "整数约束与实际意义",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D5-B",
+      "point": "M7-EQ-06",
+      "prompt": "每袋8本书，有51本。恰好装满可行吗？末袋可不满最少几袋？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "8x=51无整数解；最少7袋。",
+      "criteria": [
+        {
+          "label": "8x=51无整数解",
+          "max": 1
+        },
+        {
+          "label": "最少7袋。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "整数约束与实际意义",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D7-A",
+      "point": "M7-EQ-06",
+      "prompt": "30人每车4座，恰好满载是否可能？允许空座最少几车，余几座？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "4x=30无整数解；8车，余2座。",
+      "criteria": [
+        {
+          "label": "4x=30无整数解",
+          "max": 1
+        },
+        {
+          "label": "8车，余2座。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "整数约束与实际意义",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-06b-D7-B",
+      "point": "M7-EQ-06",
+      "prompt": "26人每车5座，恰好满载是否可能？允许空座最少几车，余几座？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "5x=26无整数解；6车，余4座。",
+      "criteria": [
+        {
+          "label": "5x=26无整数解",
+          "max": 1
+        },
+        {
+          "label": "6车，余4座。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "06b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "整数约束与实际意义",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：整数约束与实际意义；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07a-D2-A",
+      "point": "M7-EQ-07",
+      "prompt": "为何三个连续奇数中间为x，另两个是x±2？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "相邻奇数差2；对称表达简化合并。",
+      "criteria": [
+        {
+          "label": "相邻奇数差2",
+          "max": 1
+        },
+        {
+          "label": "对称表达简化合并。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "和差倍分、连续数与年龄",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：和差倍分、连续数与年龄；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07a-D2-B",
+      "point": "M7-EQ-07",
+      "prompt": "为何三个连续偶数中间为y，另两个是y±2？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "相邻偶数差2；对称表达便于合并。",
+      "criteria": [
+        {
+          "label": "相邻偶数差2",
+          "max": 1
+        },
+        {
+          "label": "对称表达便于合并。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "和差倍分、连续数与年龄",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：和差倍分、连续数与年龄；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07a-D3-A",
+      "point": "M7-EQ-07",
+      "prompt": "两数和72，大数比小数多12，求两数。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "x+(x+12)=72；30、42。",
+      "criteria": [
+        {
+          "label": "x+(x+12)=72",
+          "max": 1
+        },
+        {
+          "label": "30、42。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "和差倍分、连续数与年龄",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：和差倍分、连续数与年龄；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07a-D3-B",
+      "point": "M7-EQ-07",
+      "prompt": "两数和84，大数比小数多16，求两数。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "x+(x+16)=84；34、50。",
+      "criteria": [
+        {
+          "label": "x+(x+16)=84",
+          "max": 1
+        },
+        {
+          "label": "34、50。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "和差倍分、连续数与年龄",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：和差倍分、连续数与年龄；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07a-D4-A",
+      "point": "M7-EQ-07",
+      "prompt": "父亲36岁、孩子12岁，x年后父亲是孩子2倍，36+x=2×12对吗？",
+      "type": "rubric",
+      "max": 3,
+      "sample": "错；两人都增长x岁；36+x=2(12+x)。",
+      "criteria": [
+        {
+          "label": "错",
+          "max": 1
+        },
+        {
+          "label": "两人都增长x岁",
+          "max": 1
+        },
+        {
+          "label": "36+x=2(12+x)。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "和差倍分、连续数与年龄",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：和差倍分、连续数与年龄；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07a-D4-B",
+      "point": "M7-EQ-07",
+      "prompt": "甲40岁、乙10岁，x年后甲是乙2倍，40+x=2×10对吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "错；40+x=2(10+x)。",
+      "criteria": [
+        {
+          "label": "错",
+          "max": 1
+        },
+        {
+          "label": "40+x=2(10+x)。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "和差倍分、连续数与年龄",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：和差倍分、连续数与年龄；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07a-D5-A",
+      "point": "M7-EQ-07",
+      "prompt": "妈妈38岁、孩子10岁，几年后妈妈是孩子3倍？",
+      "type": "rubric",
+      "max": 3,
+      "sample": "38+x=3(10+x)；x=4；42与14。",
+      "criteria": [
+        {
+          "label": "38+x=3(10+x)",
+          "max": 1
+        },
+        {
+          "label": "x=4",
+          "max": 1
+        },
+        {
+          "label": "42与14。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "和差倍分、连续数与年龄",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：和差倍分、连续数与年龄；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07a-D5-B",
+      "point": "M7-EQ-07",
+      "prompt": "父亲42岁、孩子12岁，几年后父亲是孩子2倍？",
+      "type": "rubric",
+      "max": 3,
+      "sample": "42+x=2(12+x)；x=18；60与30。",
+      "criteria": [
+        {
+          "label": "42+x=2(12+x)",
+          "max": 1
+        },
+        {
+          "label": "x=18",
+          "max": 1
+        },
+        {
+          "label": "60与30。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "和差倍分、连续数与年龄",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：和差倍分、连续数与年龄；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D2-A",
+      "point": "M7-EQ-07",
+      "prompt": "甲给乙10件，为什么甲减10而乙加10？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "同一批物品转移；总量守恒。",
+      "criteria": [
+        {
+          "label": "同一批物品转移",
+          "max": 1
+        },
+        {
+          "label": "总量守恒。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "调配与总量不变",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D2-B",
+      "point": "M7-EQ-07",
+      "prompt": "A库调15吨到B库，为什么总量不变？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "A减15，B加15；变化抵消。",
+      "criteria": [
+        {
+          "label": "A减15，B加15",
+          "max": 1
+        },
+        {
+          "label": "变化抵消。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "调配与总量不变",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D3-A",
+      "point": "M7-EQ-07",
+      "prompt": "甲有80件、乙40件，甲给乙多少后相等？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "80−x=40+x；x=20。",
+      "criteria": [
+        {
+          "label": "80−x=40+x",
+          "max": 1
+        },
+        {
+          "label": "x=20。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "调配与总量不变",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D3-B",
+      "point": "M7-EQ-07",
+      "prompt": "甲有90件、乙50件，甲给乙多少后相等？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "90−x=50+x；x=20。",
+      "criteria": [
+        {
+          "label": "90−x=50+x",
+          "max": 1
+        },
+        {
+          "label": "x=20。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "调配与总量不变",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D4-A",
+      "point": "M7-EQ-07",
+      "prompt": "甲为乙2倍，给乙12件后相等，列2x−12=x正确吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不正确；2x−12=x+12。",
+      "criteria": [
+        {
+          "label": "不正确",
+          "max": 1
+        },
+        {
+          "label": "2x−12=x+12。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "调配与总量不变",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D4-B",
+      "point": "M7-EQ-07",
+      "prompt": "甲为乙3倍，给乙20件后相等，3x−20=x对吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不对；3x−20=x+20。",
+      "criteria": [
+        {
+          "label": "不对",
+          "max": 1
+        },
+        {
+          "label": "3x−20=x+20。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "调配与总量不变",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D5-A",
+      "point": "M7-EQ-07",
+      "prompt": "甲仓库存是乙3倍，调20吨给乙后相等，求原量。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "3x−20=x+20；乙20吨；甲60吨。",
+      "criteria": [
+        {
+          "label": "3x−20=x+20",
+          "max": 1
+        },
+        {
+          "label": "乙20吨",
+          "max": 1
+        },
+        {
+          "label": "甲60吨。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "调配与总量不变",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D5-B",
+      "point": "M7-EQ-07",
+      "prompt": "甲仓库为乙2倍，调18吨给乙后相等，求原量。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "2x−18=x+18；乙36吨；甲72吨。",
+      "criteria": [
+        {
+          "label": "2x−18=x+18",
+          "max": 1
+        },
+        {
+          "label": "乙36吨",
+          "max": 1
+        },
+        {
+          "label": "甲72吨。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "调配与总量不变",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D7-A",
+      "point": "M7-EQ-07",
+      "prompt": "甲乙原有同样多的书，甲给乙12本后乙是甲3倍，求原量。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "x+12=3(x−12)；各24本。",
+      "criteria": [
+        {
+          "label": "x+12=3(x−12)",
+          "max": 1
+        },
+        {
+          "label": "各24本。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "调配与总量不变",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-07b-D7-B",
+      "point": "M7-EQ-07",
+      "prompt": "甲乙原有同样多的物品，甲给乙15件后乙是甲4倍，求原量。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "x+15=4(x−15)；各25件。",
+      "criteria": [
+        {
+          "label": "x+15=4(x−15)",
+          "max": 1
+        },
+        {
+          "label": "各25件。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "07b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "调配与总量不变",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：调配与总量不变；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08a-D2-A",
+      "point": "M7-EQ-08",
+      "prompt": "为何两人同时相向相遇时两路程之和等于初距？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "相遇点分割全程；两段拼成初距。",
+      "criteria": [
+        {
+          "label": "相遇点分割全程",
+          "max": 1
+        },
+        {
+          "label": "两段拼成初距。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "速度、时间、路程与相遇",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：速度、时间、路程与相遇；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08a-D2-B",
+      "point": "M7-EQ-08",
+      "prompt": "同地反向出发，为何两人距离等于所走路程之和？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "相反方向的两段距离相加。",
+      "criteria": [
+        {
+          "label": "相反方向的两段距离相加。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "速度、时间、路程与相遇",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：速度、时间、路程与相遇；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08a-D3-A",
+      "point": "M7-EQ-08",
+      "prompt": "两地相距45千米，两人同时相向，速度4、5千米/时，多久相遇？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(4+5)t=45；5小时。",
+      "criteria": [
+        {
+          "label": "(4+5)t=45",
+          "max": 1
+        },
+        {
+          "label": "5小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "速度、时间、路程与相遇",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：速度、时间、路程与相遇；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08a-D3-B",
+      "point": "M7-EQ-08",
+      "prompt": "相距56千米，速度6、8千米/时同时相向，多久相遇？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(6+8)t=56；4小时。",
+      "criteria": [
+        {
+          "label": "(6+8)t=56",
+          "max": 1
+        },
+        {
+          "label": "4小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "速度、时间、路程与相遇",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：速度、时间、路程与相遇；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08a-D4-A",
+      "point": "M7-EQ-08",
+      "prompt": "速度12千米/时走30分钟，有人算12×30=360千米，纠正。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "30分=0.5小时；6千米。",
+      "criteria": [
+        {
+          "label": "30分=0.5小时",
+          "max": 1
+        },
+        {
+          "label": "6千米。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "速度、时间、路程与相遇",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：速度、时间、路程与相遇；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08a-D4-B",
+      "point": "M7-EQ-08",
+      "prompt": "速度18千米/时走20分钟，有人算18×20=360千米，纠正。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "20分=1/3小时；6千米。",
+      "criteria": [
+        {
+          "label": "20分=1/3小时",
+          "max": 1
+        },
+        {
+          "label": "6千米。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "速度、时间、路程与相遇",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：速度、时间、路程与相遇；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08a-D5-A",
+      "point": "M7-EQ-08",
+      "prompt": "相距72千米，甲先以6千米/时走2小时，乙以9千米/时迎面出发。乙多久相遇？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "6(2+t)+9t=72；t=4小时。",
+      "criteria": [
+        {
+          "label": "6(2+t)+9t=72",
+          "max": 1
+        },
+        {
+          "label": "t=4小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "速度、时间、路程与相遇",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：速度、时间、路程与相遇；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08a-D5-B",
+      "point": "M7-EQ-08",
+      "prompt": "相距90千米，甲以8千米/时先走1小时，乙以12千米/时迎面出发。乙多久相遇？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "8(1+t)+12t=90；t=4.1小时。",
+      "criteria": [
+        {
+          "label": "8(1+t)+12t=90",
+          "max": 1
+        },
+        {
+          "label": "t=4.1小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "速度、时间、路程与相遇",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：速度、时间、路程与相遇；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D2-A",
+      "point": "M7-EQ-08",
+      "prompt": "同向追及时为何用速度差而非速度和？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "快者多走路程等于初距。",
+      "criteria": [
+        {
+          "label": "快者多走路程等于初距。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "追及与相遇前后分类",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D2-B",
+      "point": "M7-EQ-08",
+      "prompt": "相向相遇后继续前行，为何距离用合走路程减初距？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "超过相遇点的路程和就是距离。",
+      "criteria": [
+        {
+          "label": "超过相遇点的路程和就是距离。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "追及与相遇前后分类",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D3-A",
+      "point": "M7-EQ-08",
+      "prompt": "同向骑行前者12、后者18千米/时，初距3千米，多久追上？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(18−12)t=3；0.5小时。",
+      "criteria": [
+        {
+          "label": "(18−12)t=3",
+          "max": 1
+        },
+        {
+          "label": "0.5小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "追及与相遇前后分类",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D3-B",
+      "point": "M7-EQ-08",
+      "prompt": "同向行走前者4、后者6千米/时，初距1.5千米，多久追上？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(6−4)t=1.5；0.75小时。",
+      "criteria": [
+        {
+          "label": "(6−4)t=1.5",
+          "max": 1
+        },
+        {
+          "label": "0.75小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "追及与相遇前后分类",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D4-A",
+      "point": "M7-EQ-08",
+      "prompt": "快者速度10、慢者6，初距8，同向追及用(10+6)t=8对吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不对；(10−6)t=8。",
+      "criteria": [
+        {
+          "label": "不对",
+          "max": 1
+        },
+        {
+          "label": "(10−6)t=8。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "追及与相遇前后分类",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D4-B",
+      "point": "M7-EQ-08",
+      "prompt": "快者15、慢者9，初距12，同向追及用(15+9)t=12对吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不对；(15−9)t=12。",
+      "criteria": [
+        {
+          "label": "不对",
+          "max": 1
+        },
+        {
+          "label": "(15−9)t=12。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "追及与相遇前后分类",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D5-A",
+      "point": "M7-EQ-08",
+      "prompt": "甲速60米/分先走5分，乙速210米/分同地追赶，乙几分追上？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "210t=60(t+5)；t=2分钟。",
+      "criteria": [
+        {
+          "label": "210t=60(t+5)",
+          "max": 1
+        },
+        {
+          "label": "t=2分钟。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "追及与相遇前后分类",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D5-B",
+      "point": "M7-EQ-08",
+      "prompt": "甲速80米/分先走6分，乙速200米/分同地追赶，乙几分追上？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "200t=80(t+6)；t=4分钟。",
+      "criteria": [
+        {
+          "label": "200t=80(t+6)",
+          "max": 1
+        },
+        {
+          "label": "t=4分钟。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "追及与相遇前后分类",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D7-A",
+      "point": "M7-EQ-08",
+      "prompt": "相距90千米，两车相向速度20、25千米/时，相遇后继续。何时相距9千米？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "相遇前1.8小时；相遇后2.2小时。",
+      "criteria": [
+        {
+          "label": "相遇前1.8小时",
+          "max": 1
+        },
+        {
+          "label": "相遇后2.2小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "追及与相遇前后分类",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-08b-D7-B",
+      "point": "M7-EQ-08",
+      "prompt": "相距100千米，速度30、20千米/时相向并继续，何时相距10千米？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "相遇前1.8小时；相遇后2.2小时。",
+      "criteria": [
+        {
+          "label": "相遇前1.8小时",
+          "max": 1
+        },
+        {
+          "label": "相遇后2.2小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "08b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "追及与相遇前后分类",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：追及与相遇前后分类；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09a-D2-A",
+      "point": "M7-EQ-09",
+      "prompt": "独做6天，为何效率是1/6而不是6？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "总任务记1；每天完成1/6。",
+      "criteria": [
+        {
+          "label": "总任务记1",
+          "max": 1
+        },
+        {
+          "label": "每天完成1/6。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "工作量、效率及合作",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：工作量、效率及合作；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09a-D2-B",
+      "point": "M7-EQ-09",
+      "prompt": "独做8小时注满，为何每小时注入1/8？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "总量记1；平均每小时1/8。",
+      "criteria": [
+        {
+          "label": "总量记1",
+          "max": 1
+        },
+        {
+          "label": "平均每小时1/8。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "工作量、效率及合作",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：工作量、效率及合作；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09a-D3-A",
+      "point": "M7-EQ-09",
+      "prompt": "甲单独6天、乙3天，合作几天？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(1/6+1/3)t=1；2天。",
+      "criteria": [
+        {
+          "label": "(1/6+1/3)t=1",
+          "max": 1
+        },
+        {
+          "label": "2天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "工作量、效率及合作",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：工作量、效率及合作；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09a-D3-B",
+      "point": "M7-EQ-09",
+      "prompt": "甲单独8天、乙8天，合作几天？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(1/8+1/8)t=1；4天。",
+      "criteria": [
+        {
+          "label": "(1/8+1/8)t=1",
+          "max": 1
+        },
+        {
+          "label": "4天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "工作量、效率及合作",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：工作量、效率及合作；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09a-D4-A",
+      "point": "M7-EQ-09",
+      "prompt": "甲独做4天、乙6天，合作时间能取平均5天吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不能；相加效率，合作12/5天。",
+      "criteria": [
+        {
+          "label": "不能",
+          "max": 1
+        },
+        {
+          "label": "相加效率，合作12/5天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "工作量、效率及合作",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：工作量、效率及合作；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09a-D4-B",
+      "point": "M7-EQ-09",
+      "prompt": "甲独做3天、乙6天，合作时间能相加为9天吗？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "不能；相加效率，合作2天。",
+      "criteria": [
+        {
+          "label": "不能",
+          "max": 1
+        },
+        {
+          "label": "相加效率，合作2天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "工作量、效率及合作",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：工作量、效率及合作；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09a-D5-A",
+      "point": "M7-EQ-09",
+      "prompt": "甲独做10天、乙15天，合作3天完成多少？继续合作还需几天？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "3(1/10+1/15)=1/2；还需3天。",
+      "criteria": [
+        {
+          "label": "3(1/10+1/15)=1/2",
+          "max": 1
+        },
+        {
+          "label": "还需3天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "工作量、效率及合作",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：工作量、效率及合作；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09a-D5-B",
+      "point": "M7-EQ-09",
+      "prompt": "甲独做12天、乙6天，合作2天完成多少？还需多久？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "2(1/12+1/6)=1/2；还需2天。",
+      "criteria": [
+        {
+          "label": "2(1/12+1/6)=1/2",
+          "max": 1
+        },
+        {
+          "label": "还需2天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "工作量、效率及合作",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：工作量、效率及合作；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D2-A",
+      "point": "M7-EQ-09",
+      "prompt": "进水管与排水管同开为何效率相减？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "一个增加、一个减少；取净变化。",
+      "criteria": [
+        {
+          "label": "一个增加、一个减少",
+          "max": 1
+        },
+        {
+          "label": "取净变化。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "分段与净效率",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D2-B",
+      "point": "M7-EQ-09",
+      "prompt": "甲先独做再合作，为何各阶段工作量相加？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "各阶段完成量组成总任务。",
+      "criteria": [
+        {
+          "label": "各阶段完成量组成总任务。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "分段与净效率",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D3-A",
+      "point": "M7-EQ-09",
+      "prompt": "进水4小时注满，排水12小时排空，空池同开多久注满？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(1/4−1/12)t=1；6小时。",
+      "criteria": [
+        {
+          "label": "(1/4−1/12)t=1",
+          "max": 1
+        },
+        {
+          "label": "6小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "分段与净效率",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D3-B",
+      "point": "M7-EQ-09",
+      "prompt": "进水6小时注满，排水18小时排空，空池同开多久注满？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(1/6−1/18)t=1；9小时。",
+      "criteria": [
+        {
+          "label": "(1/6−1/18)t=1",
+          "max": 1
+        },
+        {
+          "label": "9小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "分段与净效率",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D4-A",
+      "point": "M7-EQ-09",
+      "prompt": "甲先做2天再与乙合作，列(甲效率+乙效率)t=1遗漏什么？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "漏甲先做的2天工作量；应加2×甲效率。",
+      "criteria": [
+        {
+          "label": "漏甲先做的2天工作量",
+          "max": 1
+        },
+        {
+          "label": "应加2×甲效率。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "分段与净效率",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D4-B",
+      "point": "M7-EQ-09",
+      "prompt": "先进水1小时再开排水，只用净效率乘时间等于1遗漏什么？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "漏先进水1小时的水量。",
+      "criteria": [
+        {
+          "label": "漏先进水1小时的水量。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "分段与净效率",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D5-A",
+      "point": "M7-EQ-09",
+      "prompt": "甲独做12天、乙6天，甲先做3天再合作，还需几天？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "3/12+(1/12+1/6)t=1；t=3天。",
+      "criteria": [
+        {
+          "label": "3/12+(1/12+1/6)t=1",
+          "max": 1
+        },
+        {
+          "label": "t=3天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "分段与净效率",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D5-B",
+      "point": "M7-EQ-09",
+      "prompt": "甲独做15天、乙10天，甲先做5天再合作，还需几天？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "5/15+(1/15+1/10)t=1；t=4天。",
+      "criteria": [
+        {
+          "label": "5/15+(1/15+1/10)t=1",
+          "max": 1
+        },
+        {
+          "label": "t=4天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "分段与净效率",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D7-A",
+      "point": "M7-EQ-09",
+      "prompt": "甲独做12天、乙18天，合作中甲离开3天，乙不停，求总天数。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(t−3)/12+t/18=1；t=9天。",
+      "criteria": [
+        {
+          "label": "(t−3)/12+t/18=1",
+          "max": 1
+        },
+        {
+          "label": "t=9天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "分段与净效率",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-09b-D7-B",
+      "point": "M7-EQ-09",
+      "prompt": "甲独做10天、乙15天，合作中甲离开2天，乙不停，求总天数。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "(t−2)/10+t/15=1；t=36/5天。",
+      "criteria": [
+        {
+          "label": "(t−2)/10+t/15=1",
+          "max": 1
+        },
+        {
+          "label": "t=36/5天。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "09b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "分段与净效率",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：分段与净效率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10a-D2-A",
+      "point": "M7-EQ-10",
+      "prompt": "为何利润率用利润除以成本而非售价？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "利润率衡量相对投入成本的收益。",
+      "criteria": [
+        {
+          "label": "利润率衡量相对投入成本的收益。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10a",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "折扣、利润率与百分率",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：折扣、利润率与百分率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10a-D2-B",
+      "point": "M7-EQ-10",
+      "prompt": "为何先提价40%再八折不能直接算提价20%？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "比例基准不同；应乘1.4×0.8。",
+      "criteria": [
+        {
+          "label": "比例基准不同",
+          "max": 1
+        },
+        {
+          "label": "应乘1.4×0.8。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10a",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "折扣、利润率与百分率",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：折扣、利润率与百分率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10a-D3-A",
+      "point": "M7-EQ-10",
+      "prompt": "成本80元，售价100元，求利润及利润率。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "20元；25%。",
+      "criteria": [
+        {
+          "label": "20元",
+          "max": 1
+        },
+        {
+          "label": "25%。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10a",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "折扣、利润率与百分率",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：折扣、利润率与百分率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10a-D3-B",
+      "point": "M7-EQ-10",
+      "prompt": "成本120元，售价150元，求利润及利润率。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "30元；25%。",
+      "criteria": [
+        {
+          "label": "30元",
+          "max": 1
+        },
+        {
+          "label": "25%。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10a",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "折扣、利润率与百分率",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：折扣、利润率与百分率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10a-D4-A",
+      "point": "M7-EQ-10",
+      "prompt": "标价100元八折，售价被写为20元，纠正。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "八折是原价80%；80元，20元为减少额。",
+      "criteria": [
+        {
+          "label": "八折是原价80%",
+          "max": 1
+        },
+        {
+          "label": "80元，20元为减少额。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10a",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "折扣、利润率与百分率",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：折扣、利润率与百分率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10a-D4-B",
+      "point": "M7-EQ-10",
+      "prompt": "标价200元七折，售价被写为60元，纠正。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "售价140元；60元为减少额。",
+      "criteria": [
+        {
+          "label": "售价140元",
+          "max": 1
+        },
+        {
+          "label": "60元为减少额。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10a",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "折扣、利润率与百分率",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：折扣、利润率与百分率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10a-D5-A",
+      "point": "M7-EQ-10",
+      "prompt": "按成本提价50%再八折，利润30元，求成本。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "1.5×0.8x−x=30；x=150元。",
+      "criteria": [
+        {
+          "label": "1.5×0.8x−x=30",
+          "max": 1
+        },
+        {
+          "label": "x=150元。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10a",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "折扣、利润率与百分率",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：折扣、利润率与百分率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10a-D5-B",
+      "point": "M7-EQ-10",
+      "prompt": "按成本提价25%再九折，利润50元，求成本。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "1.25×0.9x−x=50；x=400元。",
+      "criteria": [
+        {
+          "label": "1.25×0.9x−x=50",
+          "max": 1
+        },
+        {
+          "label": "x=400元。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10a",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "折扣、利润率与百分率",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：折扣、利润率与百分率；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D2-A",
+      "point": "M7-EQ-10",
+      "prompt": "为何阶梯计费不能把全部数量按最高档单价计算？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "各档适用对应区间；之前各档费用保留。",
+      "criteria": [
+        {
+          "label": "各档适用对应区间",
+          "max": 1
+        },
+        {
+          "label": "之前各档费用保留。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D2",
+      "side": "A",
+      "focus": "分段费用与方案选择",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D2-B",
+      "point": "M7-EQ-10",
+      "prompt": "为何比较有固定费的方案不能只比较单次价格？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "须比较包含固定费的完整费用。",
+      "criteria": [
+        {
+          "label": "须比较包含固定费的完整费用。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D2",
+      "side": "B",
+      "focus": "分段费用与方案选择",
+      "level": "L2",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D3-A",
+      "point": "M7-EQ-10",
+      "prompt": "前2小时每小时5元，之后8元，停3小时多少钱？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "2×5+1×8=18元。",
+      "criteria": [
+        {
+          "label": "2×5+1×8=18元。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D3",
+      "side": "A",
+      "focus": "分段费用与方案选择",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D3-B",
+      "point": "M7-EQ-10",
+      "prompt": "前3小时每小时4元，之后6元，停5小时多少钱？",
+      "type": "rubric",
+      "max": 1,
+      "sample": "3×4+2×6=24元。",
+      "criteria": [
+        {
+          "label": "3×4+2×6=24元。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D3",
+      "side": "B",
+      "focus": "分段费用与方案选择",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D4-A",
+      "point": "M7-EQ-10",
+      "prompt": "前2小时5元/小时，之后8元，付22元，有人列8t=22，纠正。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "前2小时10元；10+8(t−2)=22。",
+      "criteria": [
+        {
+          "label": "前2小时10元",
+          "max": 1
+        },
+        {
+          "label": "10+8(t−2)=22。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D4",
+      "side": "A",
+      "focus": "分段费用与方案选择",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D4-B",
+      "point": "M7-EQ-10",
+      "prompt": "前3小时4元/小时，之后6元，付30元，有人列6t=30，纠正。",
+      "type": "rubric",
+      "max": 2,
+      "sample": "前3小时12元；12+6(t−3)=30。",
+      "criteria": [
+        {
+          "label": "前3小时12元",
+          "max": 1
+        },
+        {
+          "label": "12+6(t−3)=30。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D4",
+      "side": "B",
+      "focus": "分段费用与方案选择",
+      "level": "L2–L3",
+      "difficulty": "基础/常规",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D5-A",
+      "point": "M7-EQ-10",
+      "prompt": "前2小时5元/小时，之后8元，连续计费，付26元停多久？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "10+8(t−2)=26；t=4小时。",
+      "criteria": [
+        {
+          "label": "10+8(t−2)=26",
+          "max": 1
+        },
+        {
+          "label": "t=4小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D5",
+      "side": "A",
+      "focus": "分段费用与方案选择",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D5-B",
+      "point": "M7-EQ-10",
+      "prompt": "前3小时4元/小时，之后6元，连续计费，付36元停多久？",
+      "type": "rubric",
+      "max": 2,
+      "sample": "12+6(t−3)=36；t=7小时。",
+      "criteria": [
+        {
+          "label": "12+6(t−3)=36",
+          "max": 1
+        },
+        {
+          "label": "t=7小时。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D5",
+      "side": "B",
+      "focus": "分段费用与方案选择",
+      "level": "L3–L4",
+      "difficulty": "灵活",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D7-A",
+      "point": "M7-EQ-10",
+      "prompt": "方案A固定30元加每次8元，B每次13元。求同价及哪种便宜。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "30+8n=13n；n=6；少于6次B便宜，多于6次A便宜。",
+      "criteria": [
+        {
+          "label": "30+8n=13n",
+          "max": 1
+        },
+        {
+          "label": "n=6",
+          "max": 1
+        },
+        {
+          "label": "少于6次B便宜，多于6次A便宜。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D7",
+      "side": "A",
+      "focus": "分段费用与方案选择",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-10b-D7-B",
+      "point": "M7-EQ-10",
+      "prompt": "方案P固定24元加每次6元，Q每次10元，求同价及比较。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "24+6n=10n；n=6；少于6次Q便宜，多于6次P便宜。",
+      "criteria": [
+        {
+          "label": "24+6n=10n",
+          "max": 1
+        },
+        {
+          "label": "n=6",
+          "max": 1
+        },
+        {
+          "label": "少于6次Q便宜，多于6次P便宜。",
+          "max": 1
+        }
+      ],
+      "diagnostic": true,
+      "unit": "10b",
+      "dimensionV2": "D7",
+      "side": "B",
+      "focus": "分段费用与方案选择",
+      "level": "L4–L5",
+      "difficulty": "综合",
+      "manualOnly": true,
+      "explanation": "错因追问：分段费用与方案选择；检查数量关系、等价依据、运算或实际约束。"
+    },
+    {
+      "id": "M7-EQ-01-C01",
+      "point": "M7-EQ-01",
+      "title": "从解反推条件",
+      "prompt": "已知x=−3是2(x+a)=x−1的解。①求a；②代回求解；③说明唯一性。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①a=1；②2(x+1)=x−1，x=−3；③一次项系数非零。",
+      "criteria": [
+        {
+          "label": "①a=1",
+          "max": 1
+        },
+        {
+          "label": "②2(x+1)=x−1，x=−3",
+          "max": 1
+        },
+        {
+          "label": "③一次项系数非零。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "01a",
+        "01b"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-02-C01",
+      "point": "M7-EQ-02",
+      "title": "同解变形与反例",
+      "prompt": "解−4(x−2)=12。①整体同除；②展开法；③说明为何同乘0不是同解变形。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①x−2=−3，x=−1；②−4x+8=12，x=−1；③0=0允许任意x。",
+      "criteria": [
+        {
+          "label": "①x−2=−3，x=−1",
+          "max": 1
+        },
+        {
+          "label": "②−4x+8=12，x=−1",
+          "max": 1
+        },
+        {
+          "label": "③0=0允许任意x。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "02a",
+        "02b"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-03-C01",
+      "point": "M7-EQ-03",
+      "title": "两条路径比较",
+      "prompt": "解3(2x−1)+2(2x−1)=35。①整体法；②展开法；③右边改−10，选简便法求解。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①5(2x−1)=35，x=4；②10x−5=35，x=4；③5(2x−1)=−10，x=−1/2。",
+      "criteria": [
+        {
+          "label": "①5(2x−1)=35，x=4",
+          "max": 1
+        },
+        {
+          "label": "②10x−5=35，x=4",
+          "max": 1
+        },
+        {
+          "label": "③5(2x−1)=−10，x=−1/2。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "03a",
+        "03b",
+        "02a"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-04-C01",
+      "point": "M7-EQ-04",
+      "title": "去分母与错误定位",
+      "prompt": "解(2x+1)/3−(x−2)/4=2。①第一步；②有人写成4(2x+1)−3x−6=24，指出错误；③求解检验。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①4(2x+1)−3(x−2)=24；②应−3x+6；③5x+10=24，x=14/5，左2右2。",
+      "criteria": [
+        {
+          "label": "①4(2x+1)−3(x−2)=24",
+          "max": 1
+        },
+        {
+          "label": "②应−3x+6",
+          "max": 1
+        },
+        {
+          "label": "③5x+10=24，x=14/5，左2右2。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "04a",
+        "04b",
+        "05b"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-05-C01",
+      "point": "M7-EQ-05",
+      "title": "错解反推",
+      "prompt": "解2(x−a)=3x+4时误展开为2x−a，误得x=−6。①求a；②求正确解；③检验。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①−x=a+4，a=2；②2x−4=3x+4，x=−8；③两边均−20。",
+      "criteria": [
+        {
+          "label": "①−x=a+4，a=2",
+          "max": 1
+        },
+        {
+          "label": "②2x−4=3x+4，x=−8",
+          "max": 1
+        },
+        {
+          "label": "③两边均−20。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "05a",
+        "05b",
+        "01b"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-06-C01",
+      "point": "M7-EQ-06",
+      "title": "配套与整数约束",
+      "prompt": "30人分做桌面与桌腿，每人每天做6桌面或16桌腿，每桌需1面4腿。①列方程；②求分工及配套数；③总人数31能否完全配套？",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①设桌面x人，24x=16(30−x)；②x=12，桌腿18人，72桌；③40x=496，x=12.4非整数，不可行。",
+      "criteria": [
+        {
+          "label": "①设桌面x人，24x=16(30−x)",
+          "max": 1
+        },
+        {
+          "label": "②x=12，桌腿18人，72桌",
+          "max": 1
+        },
+        {
+          "label": "③40x=496，x=12.4非整数，不可行。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "06a",
+        "06b"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-07-C01",
+      "point": "M7-EQ-07",
+      "title": "调配与倍数变化",
+      "prompt": "甲仓原为乙2倍，甲给乙24吨后乙为甲2倍。①求原量；②检验总量和调后关系；③若调后相等，应转多少？",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①x+24=2(2x−24)，乙24、甲48；②调后甲24、乙48，总72；③(48−t)=(24+t)，t=12。",
+      "criteria": [
+        {
+          "label": "①x+24=2(2x−24)，乙24、甲48",
+          "max": 1
+        },
+        {
+          "label": "②调后甲24、乙48，总72",
+          "max": 1
+        },
+        {
+          "label": "③(48−t)=(24+t)，t=12。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "07a",
+        "07b"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-08-C01",
+      "point": "M7-EQ-08",
+      "title": "相遇前后分类",
+      "prompt": "相距120千米，甲乙同时相向，速度30、50千米/时，相遇后继续。①何时相遇；②何时相距40千米；③为何两解均合理？",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①1.5小时；②1小时及2小时；③分别为相遇前后。",
+      "criteria": [
+        {
+          "label": "①1.5小时",
+          "max": 1
+        },
+        {
+          "label": "②1小时及2小时",
+          "max": 1
+        },
+        {
+          "label": "③分别为相遇前后。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "08a",
+        "08b"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-09-C01",
+      "point": "M7-EQ-09",
+      "title": "工程分段",
+      "prompt": "甲独做12天、乙18天，甲先做3天再合作2天，乙离开后甲独做剩余。①前3天工作量；②合作2天工作量；③甲还需多久及总天数。",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①1/4；②5/18；③剩17/36，甲还需17/3天，总32/3天。",
+      "criteria": [
+        {
+          "label": "①1/4",
+          "max": 1
+        },
+        {
+          "label": "②5/18",
+          "max": 1
+        },
+        {
+          "label": "③剩17/36，甲还需17/3天，总32/3天。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "09a",
+        "09b"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    },
+    {
+      "id": "M7-EQ-10-C01",
+      "point": "M7-EQ-10",
+      "title": "阶梯费用与方案",
+      "prompt": "停车A前2小时每小时5元，之后8元；B每小时6元，连续计费。①3小时费用；②付26元在A停多久；③超过2小时何时同价，哪种便宜？",
+      "type": "rubric",
+      "max": 3,
+      "sample": "①A18、B18；②4小时；③t=3，2<t<3时A便宜，t>3时B便宜。",
+      "criteria": [
+        {
+          "label": "①A18、B18",
+          "max": 1
+        },
+        {
+          "label": "②4小时",
+          "max": 1
+        },
+        {
+          "label": "③t=3，2<t<3时A便宜，t>3时B便宜。",
+          "max": 1
+        }
+      ],
+      "comprehensive": true,
+      "manualOnly": true,
+      "relatedUnits": [
+        "10a",
+        "10b",
+        "06a"
+      ],
+      "level": "L4",
+      "difficulty": "综合",
+      "explanation": "按小问核对，接受不同正确方法。"
+    }
+  ],
+  "diagnosticUnits": {
+    "01a": "方程识别",
+    "01b": "解的含义与检验",
+    "02a": "等式性质及非零条件",
+    "02b": "移项与同解变形",
+    "03a": "去括号与符号",
+    "03b": "合并未知项与常数",
+    "04a": "公倍数与每项同乘",
+    "04b": "分子整体与分数系数",
+    "05a": "方法选择与完整求解",
+    "05b": "错误定位与原式检验",
+    "06a": "设未知数与列等量关系",
+    "06b": "整数约束与实际意义",
+    "07a": "和差倍分、连续数与年龄",
+    "07b": "调配与总量不变",
+    "08a": "速度、时间、路程与相遇",
+    "08b": "追及与相遇前后分类",
+    "09a": "工作量、效率及合作",
+    "09b": "分段与净效率",
+    "10a": "折扣、利润率与百分率",
+    "10b": "分段费用与方案选择"
+  },
+  "quickHeight": {
+    "M7-EQ-01": "M7-EQ-01b-D5",
+    "M7-EQ-02": "M7-EQ-02b-D5",
+    "M7-EQ-03": "M7-EQ-03b-D5",
+    "M7-EQ-04": "M7-EQ-04b-D5",
+    "M7-EQ-05": "M7-EQ-05b-D5",
+    "M7-EQ-06": "M7-EQ-06b-D5",
+    "M7-EQ-07": "M7-EQ-07b-D5",
+    "M7-EQ-08": "M7-EQ-08b-D5",
+    "M7-EQ-09": "M7-EQ-09b-D5",
+    "M7-EQ-10": "M7-EQ-10b-D5"
+  },
+  "quickChallenge": {
+    "M7-EQ-01": "M7-EQ-01b-D7",
+    "M7-EQ-02": "M7-EQ-02b-D7",
+    "M7-EQ-03": "M7-EQ-03b-D7",
+    "M7-EQ-04": "M7-EQ-04b-D7",
+    "M7-EQ-05": "M7-EQ-05b-D7",
+    "M7-EQ-06": "M7-EQ-06b-D7",
+    "M7-EQ-07": "M7-EQ-07b-D7",
+    "M7-EQ-08": "M7-EQ-08b-D7",
+    "M7-EQ-09": "M7-EQ-09b-D7",
+    "M7-EQ-10": "M7-EQ-10b-D7"
+  },
+  "comprehensiveSets": {
+    "M7-EQ-01": {
+      "title": "方程与解 · 综合评测",
+      "ids": [
+        "M7-EQ-01-C01",
+        "M7-EQ-01b-D5-A",
+        "M7-EQ-01b-D7-A"
+      ]
+    },
+    "M7-EQ-02": {
+      "title": "等式性质与移项 · 综合评测",
+      "ids": [
+        "M7-EQ-02-C01",
+        "M7-EQ-02b-D5-A",
+        "M7-EQ-02b-D7-A"
+      ]
+    },
+    "M7-EQ-03": {
+      "title": "括号与合并 · 综合评测",
+      "ids": [
+        "M7-EQ-03-C01",
+        "M7-EQ-03b-D5-A",
+        "M7-EQ-03b-D7-A"
+      ]
+    },
+    "M7-EQ-04": {
+      "title": "去分母与分数方程 · 综合评测",
+      "ids": [
+        "M7-EQ-04-C01",
+        "M7-EQ-04b-D5-A",
+        "M7-EQ-04b-D7-A"
+      ]
+    },
+    "M7-EQ-05": {
+      "title": "综合求解与纠错 · 综合评测",
+      "ids": [
+        "M7-EQ-05-C01",
+        "M7-EQ-05b-D5-A",
+        "M7-EQ-05b-D7-A"
+      ]
+    },
+    "M7-EQ-06": {
+      "title": "设元、等量关系与实际检验 · 综合评测",
+      "ids": [
+        "M7-EQ-06-C01",
+        "M7-EQ-06b-D5-A",
+        "M7-EQ-06b-D7-A"
+      ]
+    },
+    "M7-EQ-07": {
+      "title": "和差倍分与调配 · 综合评测",
+      "ids": [
+        "M7-EQ-07-C01",
+        "M7-EQ-07b-D5-A",
+        "M7-EQ-07b-D7-A"
+      ]
+    },
+    "M7-EQ-08": {
+      "title": "行程问题 · 综合评测",
+      "ids": [
+        "M7-EQ-08-C01",
+        "M7-EQ-08b-D5-A",
+        "M7-EQ-08b-D7-A"
+      ]
+    },
+    "M7-EQ-09": {
+      "title": "工程与效率 · 综合评测",
+      "ids": [
+        "M7-EQ-09-C01",
+        "M7-EQ-09b-D5-A",
+        "M7-EQ-09b-D7-A"
+      ]
+    },
+    "M7-EQ-10": {
+      "title": "售价利润与分段计费 · 综合评测",
+      "ids": [
+        "M7-EQ-10-C01",
+        "M7-EQ-10b-D5-A",
+        "M7-EQ-10b-D7-A"
+      ]
+    },
+    "chapter": {
+      "title": "一元一次方程 · 章节综合评测",
+      "ids": [
+        "M7-EQ-01-C01",
+        "M7-EQ-02-C01",
+        "M7-EQ-03-C01",
+        "M7-EQ-04-C01",
+        "M7-EQ-05-C01",
+        "M7-EQ-06-C01",
+        "M7-EQ-07-C01",
+        "M7-EQ-08-C01",
+        "M7-EQ-09-C01",
+        "M7-EQ-10-C01"
+      ]
+    }
+  },
+  "lessonByPoint": {
+    "M7-EQ-07": "七年级/数学/一元一次方程/方程应用题.md",
+    "M7-EQ-08": "七年级/数学/一元一次方程/方程应用题.md",
+    "M7-EQ-09": "七年级/数学/一元一次方程/方程应用题.md",
+    "M7-EQ-10": "七年级/数学/一元一次方程/方程应用题.md"
+  }
+}
