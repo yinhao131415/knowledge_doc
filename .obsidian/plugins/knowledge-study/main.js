@@ -483,7 +483,9 @@ function action(parent, label, callback, primary = false) {
 }
 
 function lessonLink(topic, point) {
-  return topic.lesson + (point ? "#" + point + " " + topic.points[point] : "");
+  if (!point) return topic.lesson;
+  // lessonHeadings "title": the lesson keeps point ids in HTML comments, headings show the title only.
+  return topic.lesson + "#" + (topic.lessonHeadings === "title" ? "" : point + " ") + topic.points[point];
 }
 
 class StudyBlock extends MarkdownRenderChild {

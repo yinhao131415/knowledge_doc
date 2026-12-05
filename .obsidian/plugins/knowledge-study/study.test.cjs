@@ -12,7 +12,7 @@ function loadStudy(requestUrl) {
   const obsidian = {MarkdownRenderChild: class {}, Modal: class {}, Plugin: class {}, PluginSettingTab: class {}, Platform: {}, requestUrl};
   const context = {require: () => obsidian, module: {}, setTimeout, clearTimeout, crypto: {randomUUID}};
   return vm.runInNewContext(pluginSource +
-    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, quickLayers, sessionLabel, thinkingSuggestions})", context);
+    "\n;({validateBank, grade, studyPlan, makeAttempt, makeSession, scoreObjective, LocalAssessment, groupBySubject, diagnosticEvidence, diagnosticGroups, quickSummary, quickLayers, sessionLabel, thinkingSuggestions, lessonLink})", context);
 }
 const core = loadStudy();
 const topics = core.validateBank(JSON.parse(fs.readFileSync(path.join(__dirname, "bank.json"), "utf8")));
@@ -74,6 +74,16 @@ test("A paper recommends the lost knowledge point, then B after targeted practic
   assert.equal(plan.point, "M7-RAT-05");
   const practice = submit(topic, "practice", "2026-12-01", plan);
   assert.equal(core.studyPlan(topic, [a, practice], "2026-12-01").kind, "b");
+});
+
+test("rational lesson hides point ids but plugin links still reach each section", () => {
+  const topic = topics.rat;
+  const lesson = fs.readFileSync(path.join(__dirname, "../../..", topic.lesson), "utf8");
+  assert.doesNotMatch(lesson.replace(/<!--[\s\S]*?-->/g, "").replace(/\]\([^)]*\)/g, "]"), /M7-RAT-/, "讲义正文仍显示题号");
+  for (const point of Object.keys(topic.points)) {
+    assert.ok(lesson.includes("## " + topic.points[point] + "\n<!-- " + point + " -->"), "讲义缺少章节 " + point);
+    assert.equal(core.lessonLink(topic, point), topic.lesson + "#" + topic.points[point]);
+  }
 });
 
 test("Chinese papers cover all six lesson sections and offer independent review variants", () => {
