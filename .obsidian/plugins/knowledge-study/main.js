@@ -236,7 +236,7 @@ function studyPlan(topic, attempts, day = today()) {
 
 function diagnosticPlan(topic, attempts) {
   const records = attempts.filter(record => record.topic === topic.key && record.kind === "diagnostic");
-  const pending = records.findLast(record => grade(record).pending && record.items.some(item => item.questionSnapshot && item.answer && !record.marks[item.id]));
+  const pending = records.findLast(record => grade(record).pending);
   if (pending) return {kind: "result", record: pending, detail: "上次诊断还有主观题等待核对，核对后就能看到证据。"};
   if (!records.length) return {kind: "start", detail: "先选一个主题做快速诊断，看看哪些小知识点需要补学。"};
   return {kind: "continue", detail: "按上次诊断补学没过的小知识点，隔几天再用复测题独立检验。"};
@@ -367,7 +367,7 @@ function makeAttempt(spec, answers) {
   const items = spec.questions.map(question => {
     const {id, point, dimension, dimensionV2, unit, max} = question;
     const layer = spec.layers?.[id];
-    return {id, point, dimension, dimensionV2, unit, max, ...(layer ? {layer} : {}), ...(spec.kind === "diagnostic" ? {questionSnapshot: JSON.parse(JSON.stringify(question))} : {}), answer: answers[id]?.trim() || ""};
+    return {id, point, dimension, dimensionV2, unit, max, ...(layer ? {layer} : {}), answer: answers[id]?.trim() || ""};
   });
   const marks = {};
   for (const item of items) {
@@ -768,7 +768,7 @@ class StudySession extends Modal {
     contentEl.createEl("h3", {text: "逐题反馈"});
     const review = contentEl.createDiv({cls: "ks-questions"});
     record.items.forEach((item, index) => {
-      const question = item.questionSnapshot || topic.questions[item.id];
+      const question = topic.questions[item.id];
       const mark = record.marks[item.id];
       const label = {ai: " · AI 初评", manual: " · 已按细则核对", blank: " · 留空"}[mark?.source] || "";
       const detail = review.createEl("details", {cls: "ks-question ks-answer"});
@@ -784,9 +784,7 @@ class StudySession extends Modal {
       body.createEl("blockquote", {text: reference(question)});
       if (question.explanation) body.createEl("p", {text: question.explanation});
       if (mark?.feedback) body.createEl("p", {text: mark.feedback});
-      if (record.kind === "diagnostic" && !item.questionSnapshot) {
-        body.createEl("p", {text: "历史记录未保存原题快照；当前题库可能已修订。保留原分数，不使用新细则重判。", cls: "ks-muted"});
-      } else if (question.type === "rubric" && item.answer) this.renderReview(body, record, question, mark);
+      if (question.type === "rubric" && item.answer) this.renderReview(body, record, question, mark);
     });
     const buttons = contentEl.createDiv({cls: "ks-actions"});
     action(buttons, "返回学习空间", () => this.close(), true);

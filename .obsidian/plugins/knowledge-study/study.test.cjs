@@ -447,16 +447,6 @@ test("result suggests DeepMind only for reviewed questions that were missed", ()
 });
 
 
-test("diagnostic records preserve the question and scoring snapshot", () => {
-  const spec = core.makeSession(topics.rat, "diagnostic", {unit: "03b", side: "A", dim: "D4"});
-  const record = core.makeAttempt(spec, {[spec.questions[0].id]: "作答"});
-  const item = record.items[0];
-  assert.ok(item.questionSnapshot);
-  assert.equal(item.questionSnapshot.prompt, spec.questions[0].prompt);
-  assert.equal(item.questionSnapshot.max, item.max);
-  assert.notEqual(item.questionSnapshot, spec.questions[0]);
-});
-
 test("unanswered quick diagnosis is not mistaken for a knowledge gap", () => {
   const spec = core.makeSession(topics.rat, "diagnostic", {unit: "quick", group: "M7-RAT-03", side: "A"});
   const record = core.makeAttempt(spec, {});
