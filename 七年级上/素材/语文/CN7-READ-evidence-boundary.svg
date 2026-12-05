@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="证书案例的事实、合理推断和证据不足的猜测">
+<rect width="760" height="330" rx="12" fill="#f8fafc"/>
+<g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#203247" text-anchor="middle">
+<text x="380" y="28" font-size="19" font-weight="bold">同一行为，怎样判断解释是否可靠？</text>
+<rect x="140" y="46" width="480" height="62" rx="9" fill="#e1ebf5" stroke="#6485a8"/>
+<text x="380" y="69" font-size="16" font-weight="bold">原文事实</text><text x="380" y="92" font-size="15">收起证书；听同桌说没获奖后，把话咽了回去</text>
+<g fill="none" stroke="#60758c" stroke-width="2"><path d="M380 108 V130 H194 V151"/><path d="M380 130 H566 V151"/></g>
+<path d="M188 144 L194 153 L200 144" fill="#60758c"/><path d="M560 144 L566 153 L572 144" fill="#60758c"/>
+<rect x="20" y="155" width="348" height="80" rx="9" fill="#e5f2e9" stroke="#52866a"/><rect x="392" y="155" width="348" height="80" rx="9" fill="#fff2e3" stroke="#b38851"/>
+<text x="194" y="180" font-weight="bold" font-size="17">合理推断</text><text x="194" y="205" font-size="15">可能顾及同桌的失落</text><text x="194" y="224" font-size="13">与动作和前后语境相符</text>
+<text x="566" y="180" font-weight="bold" font-size="17">证据不足</text><text x="566" y="205" font-size="15">一定不喜欢获奖</text><text x="566" y="224" font-size="13">现有文字不能排除其他解释</text>
+<path d="M194 235 V259 H380 M566 235 V259 H380 V271" stroke="#60758c" stroke-width="2" fill="none"/><path d="M374 264 L380 273 L386 264" fill="#60758c"/>
+<rect x="110" y="275" width="540" height="39" rx="8" fill="#e1ebf5" stroke="#6485a8"/><text x="380" y="300" font-size="15">找后续证据，检验不同解释；没有证据就保留不确定性</text>
+</g></svg>
