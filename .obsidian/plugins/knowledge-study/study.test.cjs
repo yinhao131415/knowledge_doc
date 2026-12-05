@@ -494,3 +494,12 @@ test("real number diagnostics have independent pairs, complete core dimensions a
   const paper=fs.readFileSync(path.join(__dirname,"../../..",topic.paper),"utf8");
   assert.match(paper,/real-diagnostic/); assert.match(paper,/real-comprehensive/);
 });
+
+
+test("real-number matrix and rubric answers match the bank", () => {
+  const topic=topics.real;
+  const matrix=fs.readFileSync(path.join(__dirname,"../../..","七年级/数学/08-实数-评测矩阵.md"),"utf8");
+  const answers=fs.readFileSync(path.join(__dirname,"../../..","七年级/答案/数学/实数-多维评测答案.md"),"utf8");
+  for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.id));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
+  for(const group of core.diagnosticGroups(topic))for(const side of ["A","B"]){const spec=core.makeSession(topic,"diagnostic",{unit:"quick",group:group.point,side});assert.equal(spec.questions.length,group.units.length*2+2);assert.equal(new Set(spec.questions.map(q=>q.id)).size,spec.questions.length);}
+});
