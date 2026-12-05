@@ -6582,17 +6582,21 @@
         {
           "id": "M7-RAT-02a-D1-B",
           "point": "M7-RAT-02",
-          "prompt": "下面三种画法各缺了数轴的哪个要素？①画了直线和等距刻度，但没标出0；②标了0和等距刻度，但没画箭头；③标了0、画了箭头，但没标出1的位置。再画一条以2厘米为单位长度的合法数轴。",
+          "prompt": "下面三种画法各缺了数轴的哪个要素？①画了直线和等距刻度，但没标出0；②标了0和等距刻度，但未标明正方向；③标了0和正方向，但没有刻度、单位长度或任何能确定单位长度的标记。",
           "type": "rubric",
-          "max": 2,
-          "sample": "①缺原点；②缺正方向；③缺单位长度。所画数轴有原点、向右箭头，0到1、1到2等间隔均为2厘米。纸上绘图由人工核对。",
+          "max": 3,
+          "sample": "①原点；②正方向；③单位长度。",
           "criteria": [
             {
-              "label": "三处所缺要素均正确",
+              "label": "原点",
               "max": 1
             },
             {
-              "label": "实际绘图符合要求",
+              "label": "正方向",
+              "max": 1
+            },
+            {
+              "label": "单位长度",
               "max": 1
             }
           ],
@@ -6606,18 +6610,27 @@
           "estimatedMinutes": "2",
           "explanation": "考查：要素或单位遗漏。错因追问：要素或单位遗漏",
           "manualOnly": true,
-          "sourceRef": "2026-12-05新编，替换与诊断题重叠的复测题"
+          "sourceRef": "2026-12-05新编，替换与诊断题重叠的复测题",
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-02a-D2-A",
           "point": "M7-RAT-02",
           "prompt": "解释为什么数轴上0、1、2相邻点间距必须一致；若保持每个点的数值不变、把单位长度加倍并重新描点，数学距离与纸面距离分别怎样变化？",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "同一数轴上单位长度固定，0到1、1到2都相差1个单位，纸面间距必须相等；单位长度加倍后重新描点，各点数值不变，两点间数学距离不变，纸面距离变为原来的2倍。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "说明相邻整数相差一个单位，单位长度一致",
+              "max": 1
+            },
+            {
+              "label": "数学距离不变",
+              "max": 1
+            },
+            {
+              "label": "纸面距离加倍",
               "max": 1
             }
           ],
@@ -6630,18 +6643,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：图纸长度与数学单位。错因追问：图纸长度与数学单位",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-02a-D2-B",
           "point": "M7-RAT-02",
           "prompt": "同一个数轴上从0到2的纸面长度为6厘米，单位长度是多少？如果改用1厘米作为单位并重新描点，数2与原点的数学距离、纸面距离分别是多少？",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "原单位3厘米；新数学距离仍2单位、纸面距离2厘米。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "原单位长度3厘米",
+              "max": 1
+            },
+            {
+              "label": "数学距离仍为2个单位",
+              "max": 1
+            },
+            {
+              "label": "纸面距离为2厘米",
               "max": 1
             }
           ],
@@ -6654,7 +6676,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：图纸长度与数学单位。错因追问：图纸长度与数学单位",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-02a-D4-B",
@@ -6694,11 +6717,15 @@
           "point": "M7-RAT-02",
           "prompt": "数轴上A、B分别为-2、3，把原点改到A而正方向、单位长度不变，求旧原点、B的新坐标。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "旧原点的新坐标为2，B的新坐标为5。旧原点在A右侧2个单位，B在A右侧5个单位；即新坐标=旧坐标+2。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "旧原点新坐标2",
+              "max": 1
+            },
+            {
+              "label": "B的新坐标5",
               "max": 1
             }
           ],
@@ -6711,7 +6738,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：坐标系改变。错因追问：坐标系改变",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-02a-D5-B",
@@ -6746,11 +6774,15 @@
           "point": "M7-RAT-02",
           "prompt": "复述数轴上两个不同数的左右位置与大小关系，以及两个负数比较大小的规则。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "数轴上右边的数总比左边的数大；两个负数比较，绝对值大的反而小。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "右边的数比左边大",
+              "max": 1
+            },
+            {
+              "label": "两个负数绝对值大的反而小",
               "max": 1
             }
           ],
@@ -6763,7 +6795,8 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：识记比较规则，区别于直接计算。错因追问：识记比较规则，区别于直接计算",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-02b-D1-B",
@@ -6797,17 +6830,25 @@
         {
           "id": "M7-RAT-02b-D4-B",
           "point": "M7-RAT-02",
-          "prompt": "有人说：比较两个数的大小，只要比较它们的绝对值即可。举一个正数与负数比较的反例、一个0与负数比较的反例，并说明在什么情况下这个说法成立。",
+          "prompt": "有人说：若两个数的绝对值不同，绝对值较大的数一定较大。分别用一正一负、零与负数举反例；再说明两个数均非负、均为负时的比较规则。",
           "type": "rubric",
-          "max": 2,
-          "sample": "错误。反例：|-5|>|2|，但-5<2；|-3|>|0|，但-3<0。只有两个数都是非负数（正数或0）时，绝对值大的数才大。",
+          "max": 4,
+          "sample": "反例：|-5|>|2|，但-5<2；|-3|>|0|，但-3<0。两数均非负时绝对值大的数较大；两数均为负时绝对值大的数较小。",
           "criteria": [
             {
-              "label": "两个反例正确",
+              "label": "一正一负的反例",
               "max": 1
             },
             {
-              "label": "说明成立条件：两数都非负",
+              "label": "零与负数的反例",
+              "max": 1
+            },
+            {
+              "label": "非负数比较规则",
+              "max": 1
+            },
+            {
+              "label": "负数比较规则",
               "max": 1
             }
           ],
@@ -6821,18 +6862,23 @@
           "estimatedMinutes": "2–3",
           "explanation": "考查：比较规则的适用边界。错因追问：比较规则的适用边界",
           "manualOnly": true,
-          "sourceRef": "2026-12-05新编，替换与诊断题重叠的复测题"
+          "sourceRef": "2026-12-05新编，替换与诊断题重叠的复测题",
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-02b-D5-B",
           "point": "M7-RAT-02",
           "prompt": "某温度计以整数摄氏度显示，规定温度高于-3℃且不高于1℃。写出所有可能读数，再判断-3℃、1℃能否出现。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "-2,-1,0,1，-3不含、1含。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "列全-2、-1、0、1",
+              "max": 1
+            },
+            {
+              "label": "正确判断两个端点",
               "max": 1
             }
           ],
@@ -6845,18 +6891,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：不等关系与文字条件互换；端点判断。错因追问：不等关系与文字条件互换；端点判断",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-03a-D1-A",
           "point": "M7-RAT-03",
           "prompt": "用文字给出相反数的定义，并写出a的相反数的符号表示。",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "只有符号不同的两个数互为相反数，0的相反数为0；a的相反数为-a",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "非零相反数定义正确",
+              "max": 1
+            },
+            {
+              "label": "说明0的相反数为0",
+              "max": 1
+            },
+            {
+              "label": "写出-a",
               "max": 1
             }
           ],
@@ -6869,7 +6924,8 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：识记定义，区别于求相反数。错因追问：识记定义，区别于求相反数",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-03a-D1-B",
@@ -6909,11 +6965,15 @@
           "point": "M7-RAT-03",
           "prompt": "为什么a与-a在数轴上关于原点对称？零是什么情况？",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "a与-a只有符号不同，表示的点在原点两侧且到原点距离相同，所以关于原点对称；a=0时-a=0，两点重合于原点。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "非零时同距且方向相反",
+              "max": 1
+            },
+            {
+              "label": "零时重合于原点",
               "max": 1
             }
           ],
@@ -6926,22 +6986,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：相反数本质。错因追问：相反数本质",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-03a-D2-B",
           "point": "M7-RAT-03",
-          "prompt": "若两点关于原点对称，说明它们表示的数的关系；若两点重合在哪里？",
+          "prompt": "若数轴上两个点关于原点对称，为什么它们表示的数互为相反数？如果两点重合，说明重合位置及理由。",
           "type": "rubric",
-          "max": 2,
-          "sample": "互为相反数；重合时只能在原点。",
+          "max": 3,
+          "sample": "不同的对称点到原点距离相等且方向相反，故互为相反数；重合时点到原点距离为0，只能在原点。",
           "criteria": [
             {
-              "label": "相反数关系",
+              "label": "同距且方向相反",
               "max": 1
             },
             {
-              "label": "重合条件",
+              "label": "互为相反数",
+              "max": 1
+            },
+            {
+              "label": "重合在原点并解释",
               "max": 1
             }
           ],
@@ -6954,7 +7019,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "2–3",
           "explanation": "考查：相反数本质。错因追问：相反数本质",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-03a-D4-B",
@@ -6985,11 +7051,15 @@
           "point": "M7-RAT-03",
           "prompt": "已知a<0，判断a、-a、0从小到大的顺序，并解释。",
           "type": "rubric",
-          "max": 1,
+          "max": 2,
           "sample": "a<0<-a。a为负数，在原点左侧；-a是a的相反数，为正数，在原点右侧；负数<0<正数。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "顺序正确",
+              "max": 1
+            },
+            {
+              "label": "解释符号或数轴位置",
               "max": 1
             }
           ],
@@ -7002,18 +7072,27 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：字母关系与坐标方向转换。错因追问：字母关系与坐标方向转换",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-03a-D5-B",
           "point": "M7-RAT-03",
           "prompt": "数轴正方向反转而原点、单位不变。原坐标为p的点新坐标是什么？原坐标互为相反数的两点，新坐标仍互为相反数吗？",
           "type": "rubric",
-          "max": 1,
+          "max": 3,
           "sample": "-p，仍互为相反数，因为两个坐标同时变号。",
           "criteria": [
             {
-              "label": "完整、正确体现本题要求的所有关键结果及理由；参考答案中的另一侧内容不计入评分。",
+              "label": "新坐标-p",
+              "max": 1
+            },
+            {
+              "label": "仍互为相反数",
+              "max": 1
+            },
+            {
+              "label": "说明同时变号的依据",
               "max": 1
             }
           ],
@@ -7026,7 +7105,8 @@
           "difficulty": "中等",
           "estimatedMinutes": "3–4",
           "explanation": "考查：字母关系与坐标方向转换。错因追问：字母关系与坐标方向转换",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-03b-D1-A",
@@ -7067,17 +7147,25 @@
         {
           "id": "M7-RAT-03b-D1-B",
           "point": "M7-RAT-03",
-          "prompt": "将绝对值的定义改用数轴描述，并解释为何零的绝对值是零。",
+          "prompt": "用数轴上的距离解释绝对值，并分别写出4.5、-4.5、0的绝对值，说明各自遵循的规则。",
           "type": "rubric",
-          "max": 2,
-          "sample": "数轴上表示该数的点到原点的距离；原点到自身距离为0。",
+          "max": 4,
+          "sample": "绝对值是表示该数的点到原点的距离。4.5、4.5、0；正数取自身，负数取相反数，零取零。",
           "criteria": [
             {
-              "label": "明确到原点的距离",
+              "label": "距离定义",
               "max": 1
             },
             {
-              "label": "解释零的距离",
+              "label": "正数及规则",
+              "max": 1
+            },
+            {
+              "label": "负数及规则",
+              "max": 1
+            },
+            {
+              "label": "零及规则",
               "max": 1
             }
           ],
@@ -7090,7 +7178,8 @@
           "difficulty": "基础",
           "estimatedMinutes": "1",
           "explanation": "考查：定义。错因追问：定义",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-03b-D2-A",
@@ -7267,25 +7356,17 @@
         {
           "id": "M7-RAT-03b-D5-B",
           "point": "M7-RAT-03",
-          "prompt": "把 |m| 表示成不含绝对值符号的式子，按m为正、零、负分别说明；当m=-6时检验。",
+          "prompt": "已知m>0、n<0，化简|m|+|n|；若m=4、n=-7，代入检验。",
           "type": "rubric",
-          "max": 4,
-          "sample": "m>0时为m，m=0时为0，m<0时为-m；代入-6得6。",
+          "max": 2,
+          "sample": "m-n；代入得11。",
           "criteria": [
             {
-              "label": "正数情况",
+              "label": "化简为m-n",
               "max": 1
             },
             {
-              "label": "零的情况",
-              "max": 1
-            },
-            {
-              "label": "负数情况",
-              "max": 1
-            },
-            {
-              "label": "代入正确",
+              "label": "代入计算正确",
               "max": 1
             }
           ],
@@ -7298,7 +7379,8 @@
           "difficulty": "提高",
           "estimatedMinutes": "3–4",
           "explanation": "考查：字母及外部符号。错因追问：字母及外部符号",
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-03b-D6-B",
@@ -7357,8 +7439,9 @@
           "level": "L5",
           "difficulty": "挑战",
           "estimatedMinutes": "8–10",
-          "explanation": "考查：一般化（进阶）。错因追问：一般化（进阶）",
-          "manualOnly": true
+          "explanation": "考查：一般化（进阶）。错因追问：一般化（进阶）；选做迁移任务，不作为等价平行复测或课内掌握证据。",
+          "manualOnly": true,
+          "comparison": "transfer"
         },
         {
           "id": "M7-RAT-03c-D2-A",
@@ -9726,7 +9809,7 @@
           "difficulty": "提高",
           "estimatedMinutes": "5–8",
           "sourceRef": "T1",
-          "explanation": "综合迁移（进阶）",
+          "explanation": "综合迁移（进阶）；选做迁移任务，不作为等价平行复测或课内掌握证据。",
           "type": "rubric",
           "sample": "和为5时在[-3,2]任一点；为7时-4或3。区间内和固定5，外部每远离1单位增加2。",
           "criteria": [
@@ -9743,7 +9826,8 @@
               "max": 1
             }
           ],
-          "manualOnly": true
+          "manualOnly": true,
+          "comparison": "transfer"
         },
         {
           "id": "M7-RAT-03b-D7-B",
@@ -9759,7 +9843,7 @@
           "difficulty": "提高",
           "estimatedMinutes": "5–8",
           "sourceRef": "T2",
-          "explanation": "综合迁移（进阶）",
+          "explanation": "综合迁移（进阶）；选做迁移任务，不作为等价平行复测或课内掌握证据。",
           "type": "rubric",
           "sample": "位置1，最小和10；两外点距离和至少10，再加到1的距离，仅在1同时取等。",
           "criteria": [
@@ -9776,7 +9860,8 @@
               "max": 1
             }
           ],
-          "manualOnly": true
+          "manualOnly": true,
+          "comparison": "transfer"
         },
         {
           "id": "M7-RAT-03b-D8-A",
@@ -9792,7 +9877,7 @@
           "difficulty": "挑战",
           "estimatedMinutes": "8–10",
           "sourceRef": "T3",
-          "explanation": "一般化（进阶）",
+          "explanation": "一般化（进阶）；选做迁移任务，不作为等价平行复测或课内掌握证据。",
           "type": "rubric",
           "sample": "不唯一，为[1,6]，最小和18。一般a<b<c<d，在[b,c]取最小(d-a)+(c-b)，外内配对下界同时取等。",
           "criteria": [
@@ -9809,7 +9894,8 @@
               "max": 1
             }
           ],
-          "manualOnly": true
+          "manualOnly": true,
+          "comparison": "transfer"
         },
         {
           "id": "M7-RAT-03c-D3-A",
@@ -9870,7 +9956,7 @@
         {
           "id": "M7-RAT-03c-D6-A",
           "point": "M7-RAT-03",
-          "prompt": "数轴上两点互为相反数且距离12，求两点坐标。",
+          "prompt": "数轴上两点表示的数互为相反数且距离12，求两点坐标，并说明为什么没有其他坐标。",
           "max": 2,
           "diagnostic": true,
           "unit": "03c",
@@ -9883,18 +9969,19 @@
           "sourceRef": "M7-RAT-03-P13",
           "explanation": "逆向完整性",
           "type": "rubric",
-          "sample": "-6、6；各距原点6。",
+          "sample": "-6和6；两点关于原点对称，各距原点6，故只有这一对。",
           "criteria": [
             {
-              "label": "两个坐标",
+              "label": "两个坐标正确",
               "max": 1
             },
             {
-              "label": "对称距离依据",
+              "label": "对称及唯一性依据",
               "max": 1
             }
           ],
-          "manualOnly": true
+          "manualOnly": true,
+          "revision": "2026-12-05-qc2"
         },
         {
           "id": "M7-RAT-04a-D3-A",
