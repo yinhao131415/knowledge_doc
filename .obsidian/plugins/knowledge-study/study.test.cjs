@@ -245,7 +245,7 @@ test("diagnostic reference answers never reveal the other side", () => {
 });
 
 test("rational matrix section 6 and the plugin bank describe the same cells", () => {
-  const matrix = fs.readFileSync(path.join(ROOT, "七年级/数学/有理数/有理数-评测矩阵.md"), "utf8");
+  const matrix = fs.readFileSync(path.join(ROOT, "七年级上/数学/有理数/有理数-评测矩阵.md"), "utf8");
   const section = matrix.slice(matrix.indexOf("## 6."), matrix.indexOf("## 7."));
   const documented = new Set();
   for (const line of section.split("\n")) {
@@ -256,7 +256,7 @@ test("rational matrix section 6 and the plugin bank describe the same cells", ()
   }
   assert.deepEqual([...documented].sort(), [...cells().keys()].sort());
   for (const id of new Set(matrix.match(/M7-RAT-\d{2}[a-c]-D[1-8]-[AB]/g))) assert.ok(topics.rat.questions[id], "矩阵引用了题库中不存在的题号 " + id);
-  const answers = fs.readFileSync(path.join(ROOT, "七年级/答案/数学/有理数-试点评测答案.md"), "utf8");
+  const answers = fs.readFileSync(path.join(ROOT, "七年级上/答案/数学/有理数-试点评测答案.md"), "utf8");
   for (const unit of Object.keys(topics.rat.diagnosticUnits)) assert.match(answers, new RegExp("^### " + unit + " ", "m"), "答案缺少单元 " + unit);
 });
 
@@ -313,7 +313,7 @@ test("evidence report distinguishes untested, blank, pending, passed, partial an
 });
 
 test("students can open the V2 diagnostic from the rational assessment page", () => {
-  const page = fs.readFileSync(path.join(ROOT, "七年级/数学/有理数/有理数-专项测评.md"), "utf8");
+  const page = fs.readFileSync(path.join(ROOT, "七年级上/数学/有理数/有理数-专项测评.md"), "utf8");
   assert.match(page, /```knowledge-study\nrat-diagnostic\n```/);
   assert.match(pluginSource, /key === "rat-diagnostic"/);
 });
@@ -498,8 +498,8 @@ test("real number diagnostics have independent pairs, complete core dimensions a
 
 test("real-number matrix and rubric answers match the bank", () => {
   const topic=topics.real;
-  const matrix=fs.readFileSync(path.join(__dirname,"../../..","七年级/数学/实数/实数-评测矩阵.md"),"utf8");
-  const answers=fs.readFileSync(path.join(__dirname,"../../..","七年级/答案/数学/实数-多维评测答案.md"),"utf8");
+  const matrix=fs.readFileSync(path.join(__dirname,"../../..","七年级上/数学/实数/实数-评测矩阵.md"),"utf8");
+  const answers=fs.readFileSync(path.join(__dirname,"../../..","七年级上/答案/数学/实数-多维评测答案.md"),"utf8");
   for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.id));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
   for(const group of core.diagnosticGroups(topic))for(const side of ["A","B"]){const spec=core.makeSession(topic,"diagnostic",{unit:"quick",group:group.point,side});assert.equal(spec.questions.length,group.units.length*2+2);assert.equal(new Set(spec.questions.map(q=>q.id)).size,spec.questions.length);}
 });
@@ -507,9 +507,9 @@ test("real-number matrix and rubric answers match the bank", () => {
 
 test("real-number documents follow the rational-number chapter layout", () => {
   const topic=topics.real, root=path.join(__dirname,"../../..");
-  assert.equal(topic.lesson,"七年级/数学/实数/实数.md");
-  assert.equal(topic.paper,"七年级/数学/实数/实数-专项测评.md");
-  for(const name of ["实数.md","实数-评测矩阵.md","实数-专项测评.md","实数-分层训练.md"]) assert.ok(fs.existsSync(path.join(root,"七年级/数学/实数",name)));
+  assert.equal(topic.lesson,"七年级上/数学/实数/实数.md");
+  assert.equal(topic.paper,"七年级上/数学/实数/实数-专项测评.md");
+  for(const name of ["实数.md","实数-评测矩阵.md","实数-专项测评.md","实数-分层训练.md"]) assert.ok(fs.existsSync(path.join(root,"七年级上/数学/实数",name)));
 });
 
 
@@ -518,7 +518,7 @@ test("algebra diagnostic pairs, quick layers and chapter comprehensive are conne
  for(const unit of Object.keys(topic.diagnosticUnits))for(const dim of ["D2","D3","D4","D5"])for(const side of ["A","B"])assert.equal(core.makeSession(topic,"diagnostic",{unit,dim,side}).questions.length,1);
  for(const group of core.diagnosticGroups(topic))for(const side of ["A","B"]){const spec=core.makeSession(topic,"diagnostic",{unit:"quick",group:group.point,side});assert.equal(spec.questions.length,group.units.length*2+2);assert.ok(spec.questions.every(q=>q.side===side));}
  assert.equal(core.makeSession(topic,"comprehensive",{group:"chapter"}).questions.length,5);
- const root=path.join(__dirname,"../../..");const matrix=fs.readFileSync(path.join(root,"七年级/数学/代数式/代数式-评测矩阵.md"),"utf8");const answers=fs.readFileSync(path.join(root,"七年级/答案/数学/代数式-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
+ const root=path.join(__dirname,"../../..");const matrix=fs.readFileSync(path.join(root,"七年级上/数学/代数式/代数式-评测矩阵.md"),"utf8");const answers=fs.readFileSync(path.join(root,"七年级上/答案/数学/代数式-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
 });
 
 
@@ -528,7 +528,7 @@ test("equation chapter has unified diagnosis and both lesson links",()=>{
  for(const group of core.diagnosticGroups(topic))for(const side of ["A","B"]){const spec=core.makeSession(topic,"diagnostic",{unit:"quick",group:group.point,side});assert.equal(spec.questions.length,group.units.length*2+2);assert.ok(spec.questions.every(q=>q.side===side));}
  assert.equal(core.makeSession(topic,"comprehensive",{group:"chapter"}).questions.length,10);
  const root=path.join(__dirname,"../../..");for(const point of Object.keys(topic.points)){const [file,heading]=core.lessonLink(topic,point).split("#");assert.ok(fs.readFileSync(path.join(root,file),"utf8").includes("## "+heading));}
- const matrix=fs.readFileSync(path.join(root,"七年级/数学/一元一次方程/一元一次方程-评测矩阵.md"),"utf8"),answers=fs.readFileSync(path.join(root,"七年级/答案/数学/一元一次方程-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
+ const matrix=fs.readFileSync(path.join(root,"七年级上/数学/一元一次方程/一元一次方程-评测矩阵.md"),"utf8"),answers=fs.readFileSync(path.join(root,"七年级上/答案/数学/一元一次方程-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
 });
 
 
@@ -538,5 +538,5 @@ test("geometry chapter has independent diagnostic pairs and comprehensive entry"
  for(const group of core.diagnosticGroups(topic))for(const side of ["A","B"]){const spec=core.makeSession(topic,"diagnostic",{unit:"quick",group:group.point,side});assert.equal(spec.questions.length,group.units.length*2+2);assert.ok(spec.questions.every(q=>q.side===side));}
  assert.equal(core.makeSession(topic,"comprehensive",{group:"chapter"}).questions.length,6);
  const root=path.join(__dirname,"../../..");const lesson=fs.readFileSync(path.join(root,topic.lesson),"utf8");for(const point of Object.keys(topic.points))assert.ok(lesson.includes("## "+topic.points[point]));
- const matrix=fs.readFileSync(path.join(root,"七年级/数学/图形的初步知识/图形的初步知识-评测矩阵.md"),"utf8"),answers=fs.readFileSync(path.join(root,"七年级/答案/数学/图形的初步知识-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
+ const matrix=fs.readFileSync(path.join(root,"七年级上/数学/图形的初步知识/图形的初步知识-评测矩阵.md"),"utf8"),answers=fs.readFileSync(path.join(root,"七年级上/答案/数学/图形的初步知识-多维评测答案.md"),"utf8");for(const q of topic.practice){assert.ok(matrix.includes(q.id));assert.ok(matrix.includes(q.prompt));assert.ok(answers.includes(q.sample));assert.equal(q.criteria.reduce((s,c)=>s+c.max,0),q.max);}
 });
