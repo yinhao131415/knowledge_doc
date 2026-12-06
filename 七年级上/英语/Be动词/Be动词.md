@@ -2,7 +2,7 @@
 
 > 本专题用于七年级课内补弱与运用。先检查已有能力，已会的内容可跳过；按学校已学范围使用，不把整套启蒙课设为前置。
 
-[返回学科导航](00-学习导航.md)
+[返回学科导航](../00-学习导航.md)
 
 每次学一节，先读情境、理解原理，再遮住例题独立完成练习。不会时回到对应小节。
 
@@ -21,15 +21,15 @@
 2. <!-- question_id: EN7-BE-IN2 --> 把 Tom and I 换成一个主语代词；把 my two books 换成一个主语代词。
 3. <!-- question_id: EN7-BE-IN3 --> 比较 She is kind. / She likes music.，哪句描述状态，哪句表达喜欢？
 
-能说明三题的意思，就直接试做课内达标 A。主语或单复数有问题时，只回看本课“主语决定 am/is/are”；仅不认识核心词时查词。只有简单主语词也认不出时才进入[按需补漏](00-英语基础起步课.md)，无需从打招呼重学。
+能说明三题的意思，就直接试做课内达标 A。主语或单复数有问题时，只回看本课“主语决定 am/is/are”；仅不认识核心词时查词。只有简单主语词也认不出时才进入[按需补漏](../按需补漏/基础句型与词汇.md#怎么选择起点)，无需从打招呼重学。
 
-[独立检查后核对起点](../答案/英语/Be动词-学习解析.md#起点检查参考)
+[独立检查后核对起点](../../答案/英语/Be动词-学习解析.md#起点检查参考)
 
 ## 全局图：be 动词句长什么样
 
-![be 动词句公式](../素材/英语/EN7-BE-1.svg)
+![be 动词句公式](../../素材/英语/EN7-BE-1.svg)
 
-![核心思路](../素材/英语/EN7-BE.svg)
+![核心思路](../../素材/英语/EN7-BE.svg)
 
 be 动词句只有一个公式：**主语 + am / is / are + 表语**。表语是放在 be 后面、说明主语“是什么、几岁、怎么样、在哪里”的部分。
 
@@ -44,7 +44,7 @@ be 动词句只有一个公式：**主语 + am / is / are + 表语**。表语是
 
 先判断表达的是身份、状态、位置，还是动作。She is quiet 与 She speaks quietly 都是完整句；前者描述状态，后者说明动作方式。主语核心词不因介词短语改变。be 作系动词时直接否定和提前，不借 do。疑问词作主语时不用机械倒装。
 
-[按需专项诊断与独立复测](Be动词/Be动词-专项诊断与复测.md) · [建设者评测矩阵](Be动词/Be动词-评测矩阵.md)
+[按需专项诊断与独立复测](Be动词-专项诊断与复测.md) · [建设者评测矩阵](Be动词-评测矩阵.md)
 
 ## 选择学习起点
 
@@ -64,7 +64,7 @@ be动词连接主语与身份、状态或位置。I am a student. 我是学生�
 | 形容词 | 状态、特征 | The room is clean. —— 房间很干净。 | 不译 |
 | 介词短语 | 位置 | The cat is under the bed. —— 猫在床下。 | 在 |
 
-**适用边界**：be 句的谓语就是 be 本身。如果句中已经有 like、go、play 这样的实义动词，就不再加 be（详见本课第五节和 [一般现在时](一般现在时/一般现在时.md)）。
+**适用边界**：be 句的谓语就是 be 本身。如果句中已经有 like、go、play 这样的实义动词，就不再加 be（详见本课第五节和 [一般现在时](../一般现在时/一般现在时.md)）。
 
 ### 跟着例题学
 不能把中文的‘是’逐字翻译到所有句子：I am hungry. 我饿了。
@@ -95,7 +95,7 @@ be动词连接主语与身份、状态或位置。I am a student. 我是学生�
 
 ## EN7-BE-02 主语决定am/is/are
 
-![选 be 三步](../素材/英语/EN7-BE-2.svg)
+![选 be 三步](../../素材/英语/EN7-BE-2.svg)
 
 ### 理解概念
 I用am；he/she/it及单数名词用is；you/we/they及复数名词用are。
@@ -118,7 +118,7 @@ I用am；he/she/it及单数名词用is；you/we/they及复数名词用are。
 
 - 名词前有 my、the、this 等词，不改变单复数：my brother → is，my brothers → are。
 - hair 一般作不可数名词：My hair is long.
-- There is / There are 句型中，be 和后面的名词一致，这属于另一种句型，见 [常用句型与疑问词](08-常用句型与疑问词.md)。
+- There is / There are 句型中，be 和后面的名词一致，这属于另一种句型，见 [常用句型与疑问词](../常用句型与疑问词/常用句型与疑问词.md)。
 
 ### 跟着例题学
 My brother is tall. My brothers are tall. 注意主语单复数变化。
@@ -149,7 +149,7 @@ My brother is tall. My brothers are tall. 注意主语单复数变化。
 
 ## EN7-BE-03 否定句与缩写
 
-![否定句与缩写](../素材/英语/EN7-BE-3.svg)
+![否定句与缩写](../../素材/英语/EN7-BE-3.svg)
 
 ### 理解概念
 be后加not：am not、is not、are not。isn't和aren't是常见缩写。
@@ -194,7 +194,7 @@ He is a doctor. → He isn't a doctor. I am not late. 常用I'm not。
 
 ## EN7-BE-04 一般疑问句
 
-![一般疑问句变换](../素材/英语/EN7-BE-4.svg)
+![一般疑问句变换](../../素材/英语/EN7-BE-4.svg)
 
 ### 理解概念
 把be移到主语前，句末加问号；回答时主语用相应代词。
@@ -247,7 +247,7 @@ She is happy. → Is she happy? → Yes, she is. / No, she isn't. Are you ready?
 
 ## EN7-BE-05 特殊疑问句与真实表达
 
-![特殊疑问句](../素材/英语/EN7-BE-5.svg)
+![特殊疑问句](../../素材/英语/EN7-BE-5.svg)
 
 ### 理解概念
 疑问词+be+主语：Where are you? How old is he? What is this?
@@ -267,7 +267,7 @@ She is happy. → Is she happy? → Yes, she is. / No, she isn't. Are you ready?
 
 **对划线部分提问三步法**：① 根据划线内容选疑问词；② 把剩下的部分变成一般疑问句（be 提前、my 改 your）；③ 疑问词放句首，划线部分删掉。
 
-![be 动词与实义动词二选一](../素材/英语/EN7-BE-6.svg)
+![be 动词与实义动词二选一](../../素材/英语/EN7-BE-6.svg)
 
 **适用边界——be 和实义动词不能叠用**：一个简单句只需要一个谓语。like、go、play 是实义动词，本身就能当谓语，前面不能再加 am / is / are。
 
@@ -277,7 +277,7 @@ She is happy. → Is she happy? → Yes, she is. / No, she isn't. Are you ready?
 | 他去上学 | He is go to school. | He goes to school. |
 | 她弹钢琴 | She is play the piano. | She plays the piano. |
 
-注意：I am playing ... 是现在进行时“be + doing”，是另一种结构，见 [现在进行时](06-现在进行时.md)。
+注意：I am playing ... 是现在进行时“be + doing”，是另一种结构，见 [现在进行时](../现在进行时/现在进行时.md)。
 
 ### 跟着例题学
 A: Where are your keys? B: They are in my bag. A: Are they new? B: No, they aren't.
@@ -396,7 +396,7 @@ A: Where are your keys? B: They are in my bag. A: Are they new? B: No, they aren
 1. The photos of our bridge is on the board.
 2. Is Ada at school? — No, she doesn't.
 
-[完成后核对达标任务与评分](../答案/英语/Be动词-学习解析.md#课内达标任务解析)
+[完成后核对达标任务与评分](../../答案/英语/Be动词-学习解析.md#课内达标任务解析)
 
 ## 课内综合巩固与选做拓展
 
@@ -404,7 +404,7 @@ A: Where are your keys? B: They are in my bag. A: Are they new? B: No, they aren
 
 ### 思路方法
 
-![选 be 先找谁说了算](../素材/英语/EN7-BE-7.svg)
+![选 be 先找谁说了算](../../素材/英语/EN7-BE-7.svg)
 
 - **找主语核心词**：with、in、on、of 引出的短语只是修饰，不决定 be。例：The books on the desk ___ mine. → 核心词 books，用 are。
 - **并列主语看人数**：A and B 是两个人或物，用 are。例：Tom and I ___ classmates. → are。
@@ -508,7 +508,7 @@ A: Where are your keys? B: They are in my bag. A: Are they new? B: No, they aren
 
    语言要求：至少 6 个 be 动词句，am、is、are 各至少用一次；至少一个否定句和一个 there be 句；不出现 be 与实义动词叠用。
 
-[提高与拓展解析](../答案/英语/Be动词-学习解析.md#提高与拓展解析)
+[提高与拓展解析](../../答案/英语/Be动词-学习解析.md#提高与拓展解析)
 
 ## 快速诊断（不计总分）
 以下旧题保留原 ID，仅用于快速检查单个规则；不换算为100分，不作为课内达标结论，也不是插件自动评分题库。
@@ -525,6 +525,6 @@ A: Where are your keys? B: They are in my bag. A: Are they new? B: No, they aren
 
 6. <!-- question_id: EN7-BE-A6 --> （迁移）：用三个be句介绍自己的年龄、身份和心情。
 
-[答案与学习解析](../答案/英语/Be动词-学习解析.md)
+[答案与学习解析](../../答案/英语/Be动词-学习解析.md)
 
 按实际掌握安排间隔回忆与新情境复测，不固定轮次。
