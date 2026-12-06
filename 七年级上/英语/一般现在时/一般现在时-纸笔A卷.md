@@ -8,7 +8,7 @@
 
 ## 一、语境用词（20分）
 
-**E7-PS-AP-C01—C04**：用括号中词的恰当形式完成校园广播社的介绍，每空5分。
+<!-- question_id: E7-PS-AP-C01—C04 --> 用括号中词的恰当形式完成校园广播社的介绍，每空5分。
 
 Our radio club (C01) ___ (have) twelve members. Nina and Jack (C02) ___ (work) together. Nina (C03) ___ (not read) stories on Friday. (C04) ___ (do) Jack choose the music?
 
@@ -20,15 +20,15 @@ Our radio club (C01) ___ (have) twelve members. Nina and Jack (C02) ___ (work) t
 
 词汇提示：radio 广播；member 成员；choose 选择；nervous 紧张的；programme 节目。
 
-1. **E7-PS-AP-R01（5分）** How does Nina go to school on school days?
-2. **E7-PS-AP-R02（5分）** What does Jack do for the radio club?
-3. **E7-PS-AP-R03（6分）** How often does the club meet? 写出频率，并列出文中的两个日期名称作为依据。
-4. **E7-PS-AP-R04（7分）** 有同学说：“Jack doesn't like stories.” 文中信息足以支持这个判断吗？说明理由并指出依据，可中英结合。
-5. **E7-PS-AP-R05（7分）** Why do they probably check the names and times before the programme? 给出一个合理原因和相关原文依据；区分自己的推断与文中明说的事实。
+1. <!-- question_id: E7-PS-AP-R01 --> **（5分）** How does Nina go to school on school days?
+2. <!-- question_id: E7-PS-AP-R02 --> **（5分）** What does Jack do for the radio club?
+3. <!-- question_id: E7-PS-AP-R03 --> **（6分）** How often does the club meet? 写出频率，并列出文中的两个日期名称作为依据。
+4. <!-- question_id: E7-PS-AP-R04 --> **（7分）** 有同学说：“Jack doesn't like stories.” 文中信息足以支持这个判断吗？说明理由并指出依据，可中英结合。
+5. <!-- question_id: E7-PS-AP-R05 --> **（7分）** Why do they probably check the names and times before the programme? 给出一个合理原因和相关原文依据；区分自己的推断与文中明说的事实。
 
 ## 三、连贯表达（40分）
 
-**E7-PS-AP-W01**：学校英文墙介绍“身边的同学”。从下面信息中选择一位虚构同学，写一段完整介绍。可以补充合理信息，但不得与表格矛盾。
+<!-- question_id: E7-PS-AP-W01 --> 学校英文墙介绍“身边的同学”。从下面信息中选择一位虚构同学，写一段完整介绍。可以补充合理信息，但不得与表格矛盾。
 
 | 信息 | Amy | Ben |
 |---|---|---|
@@ -48,8 +48,8 @@ Our radio club (C01) ___ (have) twelve members. Nina and Jack (C02) ___ (work) t
 
 每题5分：改正3，说明关键原因2。保持原意。
 
-1. **E7-PS-AP-E01** My cousin don't reads stories on the radio.
-2. **E7-PS-AP-E02** Does your friends walk to school?
+1. <!-- question_id: E7-PS-AP-E01 --> My cousin don't reads stories on the radio.
+2. <!-- question_id: E7-PS-AP-E02 --> Does your friends walk to school?
 
 ## 独立核对后再判断
 

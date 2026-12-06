@@ -6,7 +6,7 @@
 
 ## 一、语境用词（20分）
 
-**E7-PS-BP-C01—C04**：补全学校园艺组的一段介绍，每空5分。
+<!-- question_id: E7-PS-BP-C01—C04 --> 补全学校园艺组的一段介绍，每空5分。
 
 Leo and May (C01) ___ (help) in the school garden. May (C02) ___ (draw) plants every Friday. The group (C03) ___ (not work) outside on rainy days. What (C04) ___ (do) Leo usually do on Monday?
 
@@ -18,15 +18,15 @@ Leo and May (C01) ___ (help) in the school garden. May (C02) ___ (draw) plants e
 
 词汇提示：garden 花园；water 给……浇水；plant 植物；share 分享；vegetable 蔬菜；each other 互相。
 
-1. **E7-PS-BP-R01（5分）** Where is the garden?
-2. **E7-PS-BP-R02（5分）** What does May do on Friday? 写出两项活动。
-3. **E7-PS-BP-R03（6分）** How often do the students work in the garden in a normal school week without rain? 写出频率和文中对应日期。
-4. **E7-PS-BP-R04（7分）** 有同学说：“The group has no learning activities on rainy days.” 这个判断对吗？说明理由并指出文中依据。
-5. **E7-PS-BP-R05（7分）** Why does the teacher call the garden a classroom? 用两条材料信息支持你的解释，可中英结合。
+1. <!-- question_id: E7-PS-BP-R01 --> **（5分）** Where is the garden?
+2. <!-- question_id: E7-PS-BP-R02 --> **（5分）** What does May do on Friday? 写出两项活动。
+3. <!-- question_id: E7-PS-BP-R03 --> **（6分）** How often do the students work in the garden in a normal school week without rain? 写出频率和文中对应日期。
+4. <!-- question_id: E7-PS-BP-R04 --> **（7分）** 有同学说：“The group has no learning activities on rainy days.” 这个判断对吗？说明理由并指出文中依据。
+5. <!-- question_id: E7-PS-BP-R05 --> **（7分）** Why does the teacher call the garden a classroom? 用两条材料信息支持你的解释，可中英结合。
 
 ## 三、连贯表达（40分）
 
-**E7-PS-BP-W01**：你参加学校周末图书服务，请给新同学写一段介绍，帮助他/她了解并决定是否参加。
+<!-- question_id: E7-PS-BP-W01 --> 你参加学校周末图书服务，请给新同学写一段介绍，帮助他/她了解并决定是否参加。
 
 | 项目 | 安排 |
 |---|---|
@@ -47,8 +47,8 @@ Leo and May (C01) ___ (help) in the school garden. May (C02) ___ (draw) plants e
 
 每题5分：改正3，说明关键原因2。保持原意。
 
-1. **E7-PS-BP-E01** These students waters the plants every Monday.
-2. **E7-PS-BP-E02** Does May draws the plants on Friday?
+1. <!-- question_id: E7-PS-BP-E01 --> These students waters the plants every Monday.
+2. <!-- question_id: E7-PS-BP-E02 --> Does May draws the plants on Friday?
 
 ## 独立核对后再判断
 
